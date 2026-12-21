@@ -946,6 +946,75 @@ fieldset.opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap
   .ad-xyz{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){.kf-spin{animation:none}}
+/* ---------- Kamioni i prikolice ---------- */
+.vz{padding-bottom:90px}
+.vz-top{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:26px}
+.vz-art{width:100%;height:auto;overflow:visible}
+.vz-art.big{width:min(420px,42vw);flex:none}
+.vz-art .b{fill:#2a3142;stroke:#46506a;stroke-width:1.2}
+.vz-art .c{fill:var(--red)}
+.vz-art .g{fill:#0b0f18}
+.vz-art .g2{fill:rgba(207,227,255,.55)}
+.vz-art .d{fill:#0e121b;stroke:#39425a;stroke-width:1}
+.vz-art .m{fill:#76809a}
+.vz-art .r{fill:var(--red)}
+.vz-art .w{fill:#07090e;stroke:#566079;stroke-width:1.6}
+.vz-art .h{fill:#8e98b0}
+.vz-art .l{fill:none;stroke:#46506a;stroke-width:1.4}
+.vz-art .rl{fill:none;stroke:#8e98b0;stroke-width:2.6;stroke-linecap:round}
+.vz-art .log{fill:none;stroke:#a9764a;stroke-width:8.5;stroke-linecap:round}
+.vz-art .slot{fill:none;stroke:#0b0f18;stroke-width:4;stroke-dasharray:14 5}
+.vz-tools{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.vz-seg{display:flex;flex:none;padding:4px;border-radius:999px;background:var(--asphalt);border:1px solid var(--line)}
+.vz-seg a{display:flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;font-weight:600;color:var(--muted)}
+.vz-seg a[aria-current]{background:#f2f4f7;color:#0d1016}
+.vz-q{position:relative;flex:1}
+.vz-q svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.vz-q input{width:100%;height:52px;padding:0 18px 0 48px;border-radius:999px;background:#080a10;border:1px solid var(--line-2);font-size:16px}
+.vz-q input:focus{outline:none;border-color:var(--red-hi);box-shadow:0 0 0 3px rgba(255,51,72,.2)}
+.vz-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.vz-chips .chip{height:44px;padding:0 16px}
+#vzOut{padding-top:18px}
+.vz-brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.vz-brand{display:flex;flex-direction:column;justify-content:flex-end;min-height:104px;padding:16px 18px;border-radius:var(--r);background:var(--asphalt);border:1px solid var(--line);transition:border-color .25s,background .25s}
+.vz-brand:hover,.vz-tile:hover,.vz-row:hover{border-color:rgba(255,255,255,.3);background:var(--asphalt-2)}
+.vz-brand b{font-family:var(--display);font-weight:800;font-size:28px;line-height:1;text-transform:uppercase}
+.vz-brand small,.vz-row small,.vz-tile small{color:var(--muted);font-size:14.5px}
+.vz-brand small{margin-top:6px}
+.vz-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.vz-tile{display:flex;flex-direction:column;gap:12px;padding:20px 18px 16px;border-radius:var(--r);background:var(--asphalt);border:1px solid var(--line);transition:border-color .25s,background .25s}
+.vz-tile h2,.vz-tile h3{font-family:var(--display);font-weight:800;font-size:25px;line-height:1.05;text-transform:uppercase}
+.vz-brand,.vz-tile,.vz-tile span{min-width:0}
+.vz-brand b,.vz-tile h2,.vz-tile h3{overflow-wrap:anywhere}
+.hlink,.hbtn .lbl{white-space:nowrap}
+@media (max-width:1480px){.hnav .hlink.opt2{display:none}}
+@media (max-width:1080px){.hnav .hlink{padding:0 8px;font-size:15px}.hdr-in{gap:12px}.hnav{margin-left:0;gap:0}}
+@media (max-width:1300px){.hbtn .lbl,.hbtn kbd{display:none}.cartb .lbl{display:inline}}
+.vz-tile small{display:block;margin-top:3px;line-height:1.35}
+.vz-group{margin-bottom:40px}
+.vz-group h2{display:flex;align-items:baseline;gap:12px;font-family:var(--display);font-weight:800;font-size:32px;line-height:1;text-transform:uppercase;margin-bottom:14px}
+.vz-group h2 span{font-family:var(--body);font-weight:500;font-size:15px;color:var(--muted);text-transform:none}
+.vz-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}
+.vz-row{display:flex;align-items:center;gap:12px;min-height:66px;padding:10px 16px;border-radius:12px;background:var(--asphalt);border:1px solid var(--line);transition:border-color .25s,background .25s}
+.vz-t{flex:1;min-width:0;display:flex;flex-direction:column}
+.vz-t b{font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.vz-row svg.ui{width:17px;height:17px;color:var(--dim)}
+.vz-tag{flex:none;font-size:13px;font-weight:600;color:var(--ok);border:1px solid rgba(60,207,142,.4);border-radius:999px;padding:2px 9px}
+.vz-note{margin-top:34px;color:var(--muted);font-size:14.5px;max-width:78ch}
+.vz-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;margin-bottom:70px}
+.vz-hero figure{margin:0;padding:34px 30px 18px;border-radius:var(--r);background:var(--asphalt);border:1px solid var(--line)}
+.vz-hero figcaption{margin-top:16px;color:var(--muted);font-size:14px}
+.vz-spec{margin:26px 0 30px}
+.vz-spec div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+.vz-spec dt{color:var(--muted)}
+.vz-spec dd{margin:0;font-weight:500}
+.vz-more{margin-top:60px}
+@media (max-width:900px){.vz-hero{grid-template-columns:1fr;gap:28px;margin-bottom:50px}.vz-hero figure{order:-1}.vz-tools{flex-wrap:wrap}.vz-q{flex:1 1 100%}.vz-top{align-items:center}}
+@media (max-width:560px){.vz-seg{width:100%}.vz-seg a{flex:1;justify-content:center}.vz-top{flex-direction:column-reverse;align-items:flex-start;gap:16px}.vz-art.big{width:78%}.vz-brands,.vz-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.vz-brand{min-height:88px;padding:14px}.vz-brand b{font-size:23px}.vz-tile{padding:16px 12px 13px}.vz-tile h2,.vz-tile h3{font-size:21px}.vz-tile small{font-size:13.5px}.vz-list{grid-template-columns:minmax(0,1fr)}.vz-spec div{grid-template-columns:104px minmax(0,1fr)}.vz-hero .btn{width:100%;padding:0 14px}}
+
+.kf-h+.kf-f{margin-top:12px}
+@media (min-width:1181px){.brands{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pal-veh .vz-art{width:86%}
 </style>
 </head>
 <body>
@@ -959,9 +1028,10 @@ fieldset.opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap
         <button type="button" class="hlink" id="ddBtn" aria-expanded="false" aria-controls="ddPanel"></button>
         <div class="dd-panel" id="ddPanel" hidden></div>
       </div>
-      <a class="hlink" href="#marke">Marke kamiona</a>
+      <a class="hlink" href="#kamioni">Kamioni</a>
+      <a class="hlink" href="#prikolice">Prikolice</a>
       <a class="hlink" href="#garaza">Garaža</a>
-      <a class="hlink" href="#konfigurator">3D konfigurator</a>
+      <a class="hlink" href="#konfigurator">Konfigurator</a>
       <a class="hlink opt2" href="#pitanja">Pomoć</a>
     </nav>
     <div class="hact">
@@ -1346,7 +1416,9 @@ const BRANDS = [
   {id:'volvo', name:'Volvo', model:'FH Aero', fit:'Volvo FH Aero', fits:'Volvo FH Aero i FH16 Aero (2024–)', about:'FH Aero je Volvov tegljač za duge relacije, sa produženim prednjim delom kabine i kamerama umesto retrovizora.', color:'#E9ECEF', hi:'#FFFFFF', shade:'#A9B0B7', roof:40, nose:8, off:300},
   {id:'man', name:'MAN', model:'TGX', fit:'MAN TGX', fits:'MAN TGX nove generacije (2020–), uključujući modele iz 2026.', about:'TGX je MAN-ov tegljač za duge relacije, a najnovije verzije pokreće D30 PowerLion motor.', color:'#8FA6BE', hi:'#B9CBDC', shade:'#55697E', roof:44, nose:0, off:0},
   {id:'daf', name:'DAF', model:'XG', fit:'DAF XG i XG+', fits:'DAF XG i XG+ (2021–), uključujući modelsku 2025. godinu', about:'XG je DAF-ov tegljač nove generacije, sa dugom kabinom i mnogo prostora za život na putu.', color:'#DDA621', hi:'#F4C44D', shade:'#9A7110', roof:38, nose:2, off:200},
-  {id:'renault', name:'Renault Trucks', model:'T', fit:'Renault T', fits:'Renault Trucks T i T High (2021–), uključujući modelsku 2025. godinu', about:'Renault Trucks T je francuski tegljač za duge relacije. Model 2025 donosi kamere umesto retrovizora i manju potrošnju goriva.', color:'#DB6430', hi:'#F48553', shade:'#983F18', roof:56, nose:0, off:-200}
+  {id:'renault', name:'Renault Trucks', model:'T', fit:'Renault T', fits:'Renault Trucks T i T High (2021–), uključujući modelsku 2025. godinu', about:'Renault Trucks T je francuski tegljač za duge relacije. Model 2025 donosi kamere umesto retrovizora i manju potrošnju goriva.', color:'#DB6430', hi:'#F48553', shade:'#983F18', roof:56, nose:0, off:-200},
+  {id:'iveco', name:'Iveco', model:'S-Way', fit:'Iveco S-Way', fits:'Iveco S-Way (2019–), uključujući osveženi model iz 2024.', about:'S-Way je Ivecov tegljač za duge relacije, naslednik Stralisa, sa prostranom kabinom i izborom dizel ili gasnog pogona.', color:'#2F6FB5', hi:'#5F9BDC', shade:'#1B4677', roof:44, nose:0, off:0},
+  {id:'ford', name:'Ford Trucks', model:'F-MAX', fit:'Ford F-MAX', fits:'Ford Trucks F-MAX (2018–)', about:'F-MAX je Fordov tegljač za duge relacije, sa kabinom širokom 2,5 metra i ravnim podom.', color:'#3C4A63', hi:'#7488AC', shade:'#222B3C', roof:42, nose:0, off:0}
 ];
 
 const P = [
@@ -3024,7 +3096,7 @@ const CX = {
   kabina: {short: 'Kabina', title: ['Izgled', 'kabine'], mood: 'Zavese navučene, jastuk mekan. Laku noć, kolega.', cta: 'Pogledaj opremu za kabinu', km: 467, tint: ['#05040a', '#160c1c', '#3a0f22', '#ff4d6d'], scene: 'parking', holo: ['curtain', 'pillow', 'steering']},
   spoljasnjost: {short: 'Spolja', title: ['Kamion i', 'prikolica'], mood: 'Hrom, natpisi i blatobrani koji se pamte na svakoj granici.', cta: 'Pogledaj opremu za kamion', km: 590, tint: ['#03050a', '#0d1320', '#1d2532', '#cfe3ff'], scene: 'station', holo: ['visor', 'nutcaps', 'horn']}
 };
-const BRAND_SHORT = {mercedes: 'Mercedes', scania: 'Scania', volvo: 'Volvo', man: 'MAN', daf: 'DAF', renault: 'Renault'};
+const BRAND_SHORT = {mercedes: 'Mercedes', scania: 'Scania', volvo: 'Volvo', man: 'MAN', daf: 'DAF', renault: 'Renault', iveco: 'Iveco', ford: 'Ford'};
 const darken = (hex, f) => '#' + [1, 3, 5].map(i => Math.round(parseInt(hex.slice(i, i + 2), 16) * f).toString(16).padStart(2, '0')).join('');
 const brandColors = b => ({tb: b.color, hi: b.hi, lo: b.shade, stripe: ['volvo', 'mercedes', 'man'].includes(b.id) ? '#c8142c' : '#16181d'});
 const STOPS = [
@@ -3033,7 +3105,7 @@ const STOPS = [
   ...BRANDS.map(b => ({kind: 'brand', id: b.id, label: BRAND_SHORT[b.id], scene: 'billboard', tint: ['#03050a', '#0b111d', darken(b.shade, .32), b.hi], truck: brandColors(b)}))
 ];
 const STOP_OF = Object.fromEntries(STOPS.map((s, i) => [s.id, i]));
-const HOME_SECTIONS = ['izdvojeno', 'garaza', 'marke', 'kako-kupujem', 'pitanja', 'kontakt'];
+const HOME_SECTIONS = ['izdvojeno', 'garaza', 'marke', 'vozila', 'kako-kupujem', 'pitanja', 'kontakt'];
 
 function signTitle(lines, tag, cls, base) {
   let k = 0;
@@ -3144,6 +3216,11 @@ function viewHome() {
   '<section class="sec" id="marke"><div class="wrap">' +
     '<div class="sec-head"><div><h2 class="h2">Izaberi svoj kamion</h2><p class="sub">Patosnice, presvlake, zavese, štitnici i svetla krojeni po meri kabine. Svaka marka ima svoj parking na putu.</p></div></div>' +
     '<div class="brands">' + BRANDS.map(brandCard).join('') + '</div>' +
+  '</div></section>' +
+  '<section class="sec" id="vozila"><div class="wrap">' +
+    '<div class="sec-head"><div><h2 class="h2">Kamioni i prikolice</h2><p class="sub">Katalog evropskog tržišta: ' + Konfig.stats().trucks + ' modela kamiona i ' + Konfig.stats().trailers + ' prikolica. Nađi svoje vozilo i vidi opremu za njega.</p></div><a class="more" href="#kamioni">Svi kamioni ' + UI.arrow + '</a></div>' +
+    Vozila.tiles('h3', ['kiper', 'cerada', 'frigo', 'labudica', 'cisterna', 'silos', 'skeleton', 'autotransporter']) +
+    '<div class="cta-row" style="margin-top:26px"><a class="btn btn-red btn-lg" href="#prikolice">Sve vrste prikolica</a><a class="btn btn-ghost btn-lg" href="#kamioni">Kamioni po marki</a></div>' +
   '</div></section>' +
   '<section class="sec" id="kako-kupujem"><div class="wrap"><div class="howgrid">' +
     '<div><h2 class="h2" style="margin-bottom:34px">Kako kupuješ</h2><ol class="steps">' +
@@ -3414,6 +3491,7 @@ function palSearch(q) {
   return {
     cats: CATS.filter(c => hit(c.name + ' ' + CX[c.id].short + ' ' + c.blurb)).slice(0, 3),
     brands: BRANDS.filter(b => hit(b.name + ' ' + b.model)).slice(0, 3),
+    vehs: Vozila.find(q),
     prods: P.filter(p => hit(p.name + ' ' + CAT[p.cat].name + ' ' + (p.brand ? BRAND[p.brand].name + ' ' + BRAND[p.brand].model : 'univerzalno') + ' ' + p.fits)).slice(0, 8)
   };
 }
@@ -3422,11 +3500,12 @@ function palRender() {
   let h = '', n = 0;
   const opt = (href, art, title, sub, right) => '<a class="pal-opt" role="option" id="po' + (n++) + '" href="' + href + '" data-close>' + art + '<span class="t"><b>' + title + '</b><small>' + sub + '</small></span>' + (right ? '<span class="p">' + right + '</span>' : '') + '</a>';
   if (!r) {
-    h += '<p class="pal-h">Često traženo</p><div class="pal-sug">' + ['frižider', 'LED bar', 'zavese', 'kafa', 'Scania', 'kapice'].map(s => '<button type="button" class="chip" data-q="' + s + '">' + s + '</button>').join('') + '</div>';
+    h += '<p class="pal-h">Često traženo</p><div class="pal-sug">' + ['frižider', 'LED bar', 'zavese', 'Scania', 'kiper', 'labudica'].map(s => '<button type="button" class="chip" data-q="' + s + '">' + s + '</button>').join('') + '</div>';
     h += '<p class="pal-h">Stanice</p>' + CATS.map(c => opt('#' + c.id, '<span class="art t-' + c.id + '">' + ic(c.icon) + '</span>', esc(c.name), esc(c.blurb))).join('');
   } else {
     if (r.cats.length) h += '<p class="pal-h">Stanice</p>' + r.cats.map(c => opt('#' + c.id, '<span class="art t-' + c.id + '">' + ic(c.icon) + '</span>', esc(c.name), esc(c.blurb))).join('');
     if (r.brands.length) h += '<p class="pal-h">Marke kamiona</p>' + r.brands.map(b => opt('#' + b.id, '<span class="art t-spoljasnjost">' + ic('visor') + '</span>', esc(b.name), 'Najnoviji model: ' + esc(b.model))).join('');
+    if (r.vehs.length) h += '<p class="pal-h">Kamioni i prikolice</p>' + r.vehs.map(v => opt('#v-' + v.id, '<span class="art t-spoljasnjost pal-veh">' + Vozila.art(v) + '</span>', esc(Vozila.name(v)), esc(Vozila.line(v)))).join('');
     if (r.prods.length) h += '<p class="pal-h">Artikli</p>' + r.prods.map(p => opt('#p-' + p.id, '<span class="art t-' + p.cat + '">' + ic(p.img) + '</span>', esc(p.name), esc(catLine(p)), fmt(p.price))).join('');
     if (!n) h = '<div class="pal-empty">Nismo našli „' + esc(q) + '“. Probaj kraće, npr. „svetlo“ ili „zavese“.</div>';
   }
@@ -3766,6 +3845,64 @@ const Konfig = (() => {
       ['re-kerax', 'Kerax', 1997, 2013, 'gen'], ['re-t', 'Trucks T', 2013, null, 'reT'], ['re-t-high', 'Trucks T High', 2013, null, null, {c: 'High Sleeper Cab'}],
       ['re-t-evo', 'Trucks T Evolution', 2021, null, 'reT'], ['re-t-etech', 'Trucks T E-Tech', 2023, null, 'reT', {e: 1}], ['re-c', 'Trucks C', 2013, null, 'gen'], ['re-k', 'Trucks K', 2013, null, 'gen']]]
   ];
+  /* --- Dopuna kataloga: ostali modeli i marke sa evropskog tržišta. Godine su okvirne; null znači da nisu potvrđene.
+     s: namena (g građevina, d distribucija, k komunalno, v specijalno; bez oznake: daljinski transport) --- */
+  const TB_ADD = {
+    mercedes: [['mb-arocs', 'Arocs', 2013, null, 'gen', {s: 'g'}], ['mb-arocs-slt', 'Arocs SLT', 2014, null, 'gen', {s: 'v'}], ['mb-actros-slt', 'Actros SLT', 2013, null, 'gen', {s: 'v'}], ['mb-antos', 'Antos', 2012, 2020, 'gen', {s: 'd'}],
+      ['mb-econic', 'Econic', 1998, null, 'gen', {s: 'k'}], ['mb-eeconic', 'eEconic', 2022, null, 'gen', {s: 'k', e: 1}], ['mb-earocs-400', 'eArocs 400', null, null, 'gen', {s: 'g', e: 1}], ['mb-zetros', 'Zetros', 2008, null, 'gen', {s: 'g'}],
+      ['mb-unimog', 'Unimog', null, null, 'gen', {s: 'k'}], ['mb-vario', 'Vario', 1996, 2013, 'gen', {s: 'd'}], ['mb-ng', 'NG', 1973, 1988, 'gen']],
+    man: [['man-f90', 'F90', 1986, 1994, 'gen'], ['man-l2000', 'L2000', 1993, 2005, 'gen', {s: 'd'}], ['man-m2000', 'M2000', 1995, 2005, 'gen', {s: 'd'}], ['man-tgl-1', 'TGL prva generacija', 2005, 2020, 'gen', {s: 'd'}], ['man-tgm-1', 'TGM prva generacija', 2005, 2020, 'gen', {s: 'd'}],
+      ['man-tgl-ng', 'TGL nova generacija 2020+', 2020, null, 'gen', {s: 'd'}], ['man-tgm-ng', 'TGM nova generacija 2020+', 2020, null, 'gen', {s: 'd'}], ['man-etgl', 'eTGL', null, null, 'gen', {s: 'd', e: 1}], ['man-htgx', 'hTGX (vodonik)', null, null, 'tgxNg']],
+    scania: [['sc-2', 'Serija 2', 1980, 1988, 'gen'], ['sc-3', 'Serija 3', 1987, 1997, 'sc4'], ['sc-t', 'T serija (sa haubom)', 2004, 2005, 'gen'], ['sc-l', 'L serija', 2017, null, 'gen', {s: 'k'}], ['sc-p-ng', 'P serija Next Generation', 2017, null, 'scP', {s: 'd'}],
+      ['sc-g-ng', 'G serija Next Generation', 2017, null, 'scP'], ['sc-s-770', 'S 770 V8', 2020, null, 'scS', {v: 'sc-s'}]],
+    iveco: [['iv-turbostar', 'TurboStar', 1984, 1993, 'gen'], ['iv-eurocargo', 'Eurocargo', 1991, null, 'gen', {s: 'd'}], ['iv-trakker', 'Trakker', 2004, 2021, 'gen', {s: 'g'}], ['iv-daily-7', 'Daily (do 7,2 t)', null, null, 'gen', {s: 'd'}], ['iv-astra-hd9', 'Astra HD9', null, null, 'gen', {s: 'g'}]],
+    ford: [['fo-transcontinental', 'Transcontinental', 1975, 1984, 'gen'], ['fo-f-line-e', 'F-LINE E', null, null, 'gen', {s: 'd', e: 1}]],
+    volvo: [['vo-f10-f12', 'F10 i F12', 1977, 1993, 'vo'], ['vo-f16', 'F16', 1987, 1993, 'vo'], ['vo-fl6', 'FL6', null, null, 'gen', {s: 'd'}], ['vo-fl', 'FL', 2006, null, 'gen', {s: 'd'}], ['vo-fe', 'FE', 2006, null, 'gen', {s: 'd'}],
+      ['vo-fmx-ng', 'FMX nova generacija', 2020, null, 'vo', {s: 'g'}], ['vo-fl-electric', 'FL Electric', 2019, null, 'gen', {s: 'd', e: 1}], ['vo-fe-electric', 'FE Electric', 2019, null, 'gen', {s: 'd', e: 1}], ['vo-fmx-electric', 'FMX Electric', 2022, null, 'vo', {s: 'g', e: 1}],
+      ['vo-fh-aero-electric', 'FH Aero Electric', 2024, null, 'voNew', {e: 1}], ['vo-fm-low-entry', 'FM Low Entry', null, null, 'gen', {s: 'k', e: 1}]],
+    daf: [['daf-45-55', '45 i 55', 1991, 2001, 'gen', {s: 'd'}], ['daf-65-75-85', '65, 75 i 85', 1992, 2001, 'gen'], ['daf-95', '95', 1987, 1997, 'dafXf'], ['daf-lf', 'LF', 2001, 2023, 'gen', {s: 'd'}], ['daf-xb', 'XB', 2023, null, 'gen', {s: 'd'}],
+      ['daf-xb-electric', 'XB Electric', 2023, null, 'gen', {s: 'd', e: 1}], ['daf-cf-electric', 'CF Electric', 2018, 2022, 'dafCf', {s: 'd', e: 1}]],
+    renault: [['re-midliner', 'Midliner', 1983, 2000, 'gen', {s: 'd'}], ['re-major', 'Major', null, null, 'gen'], ['re-midlum', 'Midlum', 2000, 2013, 'gen', {s: 'd'}], ['re-premium-distribution', 'Premium Distribution', 1996, 2013, 'gen', {s: 'd'}], ['re-mascott', 'Mascott', null, null, 'gen', {s: 'd'}], ['re-maxity', 'Maxity', null, null, 'gen', {s: 'd'}],
+      ['re-d', 'Trucks D', 2013, null, 'gen', {s: 'd'}], ['re-d-wide', 'Trucks D Wide', 2013, null, 'gen', {s: 'd'}], ['re-d-etech', 'Trucks D E-Tech', null, null, 'gen', {s: 'd', e: 1}], ['re-d-wide-etech', 'Trucks D Wide E-Tech', null, null, 'gen', {s: 'd', e: 1}], ['re-c-etech', 'Trucks C E-Tech', 2023, null, 'gen', {s: 'g', e: 1}]]
+  };
+  const G = (id, name, from, to, o) => [id, name, from || null, to || null, 'gen', o || {}];
+  const TB_NEW = [
+    ['fap', 'FAP', [G('fap-1318', '1318', 0, 0, {s: 'g'}), G('fap-1921', '1921', 0, 0, {s: 'g'}), G('fap-2026', '2026 BS/AV', 0, 0, {s: 'v'}), G('fap-1118', '1118 BS/AV', 0, 0, {s: 'v'}), G('fap-2228', '2228 BS/AV', 0, 0, {s: 'v'})]],
+    ['zastava', 'Zastava', [G('za-640', '640', 0, 0, {s: 'd'}), G('za-rival', 'Rival', 0, 0, {s: 'd'})]],
+    ['tam', 'TAM', [G('tam-110', '110 T 7', 0, 0, {s: 'g'}), G('tam-130', '130 T 10', 0, 0, {s: 'g'}), G('tam-190', '190 T 15', 0, 0, {s: 'g'}), G('tam-260', '260 T 26', 0, 0, {s: 'g'})]],
+    ['tatra', 'Tatra', [G('ta-815', 'T 815', 1983, 0, {s: 'g'}), G('ta-phoenix', 'Phoenix', 2011, 0, {s: 'g'}), G('ta-force', 'Force', 0, 0, {s: 'v'}), G('ta-terra', 'Terra', 0, 0, {s: 'g'})]],
+    ['fuso', 'Fuso', [G('fu-canter', 'Canter', 0, 0, {s: 'd'}), G('fu-ecanter', 'eCanter', 2017, 0, {s: 'd', e: 1})]],
+    ['isuzu', 'Isuzu', [G('is-n', 'N serija', 0, 0, {s: 'd'}), G('is-f', 'F serija', 0, 0, {s: 'd'}), G('is-n-ev', 'N serija EV', 0, 0, {s: 'd', e: 1})]],
+    ['bmc', 'BMC', [G('bmc-tugra', 'Tuğra', 2018), G('bmc-professional', 'Professional')]],
+    ['otokar', 'Otokar', [G('ot-atlas', 'Atlas', 0, 0, {s: 'd'})]],
+    ['kamaz', 'KAMAZ', [G('ka-5490', '5490'), G('ka-54901', '54901'), G('ka-6520', '6520', 0, 0, {s: 'g'}), G('ka-65115', '65115', 0, 0, {s: 'g'})]],
+    ['maz', 'MAZ', [G('maz-5440', '5440'), G('maz-6501', '6501', 0, 0, {s: 'g'}), G('maz-5550', '5550', 0, 0, {s: 'g'})]],
+    ['sisu', 'Sisu', [G('si-polar', 'Polar', 0, 0, {s: 'g'})]],
+    ['ginaf', 'GINAF', [G('gi-hd', 'HD serija', 0, 0, {s: 'g'})]],
+    ['dennis-eagle', 'Dennis Eagle', [G('de-elite', 'Elite', 0, 0, {s: 'k'}), G('de-ecollect', 'eCollect', 0, 0, {s: 'k', e: 1})]],
+    ['terberg', 'Terberg', [G('te-yt', 'YT serija (terminalski tegljač)', 0, 0, {s: 'v'}), G('te-rt', 'RT serija (Ro-Ro tegljač)', 0, 0, {s: 'v'})]],
+    ['byd', 'BYD', [G('byd-ett44', 'ETT 44', 2026, 0, {e: 1}), G('byd-eth8', 'ETH8', 0, 0, {s: 'd', e: 1}), G('byd-etm6', 'ETM6', 0, 0, {s: 'd', e: 1})]],
+    ['sany', 'SANY', [G('sany-e263', 'e263', 2026, 0, {e: 1})]],
+    ['windrose', 'Windrose', [G('wi-e700', 'Global E700', 2026, 0, {e: 1})]],
+    ['superpanther', 'SuperPanther', [G('sp-etopas', 'eTopas 600', 2026, 0, {e: 1})]],
+    ['sinotruk', 'Sinotruk', [G('sn-sitrak', 'SITRAK')]],
+    ['steyr', 'Steyr', [G('st-91', '91 serija'), G('st-92', '92 serija')]],
+    ['magirus', 'Magirus-Deutz', [G('ma-d', 'D serija', 0, 0, {s: 'g'})]],
+    ['pegaso', 'Pegaso', [G('pe-troner', 'Troner', 1987, 1994)]],
+    ['erf', 'ERF', [G('erf-ecs', 'ECS'), G('erf-ect', 'ECT')]],
+    ['foden', 'Foden', [G('fd-alpha', 'Alpha')]],
+    ['liaz', 'LIAZ', [G('li-110', '110')]],
+    ['avia', 'Avia', [G('av-a31', 'A31', 0, 0, {s: 'd'}), G('av-d', 'D serija', 0, 0, {s: 'd'})]],
+    ['star', 'Star', [G('sr-200', '200', 0, 0, {s: 'd'}), G('sr-1142', '1142', 0, 0, {s: 'd'})]],
+    ['jelcz', 'Jelcz', [G('je-442', '442.32', 0, 0, {s: 'v'})]]
+  ];
+  TB.forEach(b => { if (TB_ADD[b[0]]) b[2].push(...TB_ADD[b[0]]); });
+  TB.push(...TB_NEW);
+  // Namena za modele iz osnovnog kataloga (ostali su daljinski transport)
+  const SEG_OF = {};
+  [['d', 'mb-atego mb-axor mb-eactros-300 mb-eactros-400 sc-p daf-cf65 daf-cf75 daf-cf-e6 daf-xd daf-xd-electric fo-cargo iv-stralis-hi-street vo-fm7 vo-fm-electric'],
+    ['g', 'man-tgs-1 man-tgs-ng man-etgs sc-xt iv-eurotrakker iv-x-way iv-t-way vo-fmx daf-xdc daf-xfc re-premium-lander re-kerax re-c re-k']].forEach(([s, l]) => l.split(' ').forEach(id => { SEG_OF[id] = s; }));
+  const SEGS = {r: 'Daljinski transport', d: 'Distribucija', g: 'Građevina i teren', k: 'Komunalna vozila', v: 'Specijalna vozila'};
   /* --- Katalog poluprikolica. k: naziv poznat kao fabrička oznaka (još nepotvrđen), p: privremeni opisni naziv, e: oprema --- */
   const TCATS = [
     {id: 'frigo', name: 'Frigo', sub: 'Hladnjača', feat: ['Rashladni agregat', 'Zadnja vrata', 'Bočna poziciona svetla']},
@@ -3785,6 +3922,50 @@ const Konfig = (() => {
     sanducar: [['Schmitz Cargobull', 'S.KO EXPRESS', 'k'], ['Krone', 'Dry Liner', 'k'], ['Kögel', 'Box', 'k'], ['Schmitz Cargobull', 'S.KO CITY', 'k'], ['Krone', 'Dry Liner Duoplex Steel', 'p'], ['Kögel', 'Box PurFerro', 'k'], ['Wielton', 'Dry Van', 'p'], ['Fruehauf', 'Fourgon', 'p'], ['SDC', 'Box Van', 'p'], ['Lecitrailer', 'Furgón', 'p']],
     skeleton: [['Schmitz Cargobull', 'S.CF', 'k'], ['Krone', 'Box Liner', 'k'], ['Kögel', 'Port 40', 'k'], ['Kässbohrer', 'K.SHG', 'k'], ['Wielton', 'Container Chassis', 'p'], ['Fliegl', 'SDS Container', 'p'], ['Broshuis', 'Multifunctional Container Chassis', 'p'], ['D-TEC', 'Flexitrailer', 'k'], ['Renders', 'Container Chassis', 'p'], ['Van Hool', 'Container Chassis', 'p']]
   };
+  /* --- Dopuna kataloga prikolica: nove vrste i proizvođači prisutni na evropskom tržištu --- */
+  TCATS.push(
+    {id: 'mega', name: 'Mega i jumbo', sub: 'Cerada povećane zapremine', feat: ['Niska sedla i 3 m visine', 'Podizni krov gde postoji', 'Natpis firme']},
+    {id: 'plato', name: 'Plato', sub: 'Otvorena i sa stranicama', feat: ['Stranice i stubovi', 'Izvlačni ram gde postoji', 'Uške za vezivanje']},
+    {id: 'coil', name: 'Koil mulda', sub: 'Prevoz čeličnih kotura', feat: ['Mulda u podu', 'Stubovi za koture', 'Cerada']},
+    {id: 'cisterna', name: 'Cisterna', sub: 'Gorivo, hrana, hemikalije, gas', feat: ['Komore', 'ADR oprema', 'Bočna svetla']},
+    {id: 'silos', name: 'Silos', sub: 'Cement, brašno, granulat', feat: ['Levkovi ili kiper silos', 'Kompresor na tegljaču', 'Bočna svetla']},
+    {id: 'labudica', name: 'Labudica', sub: 'Niskonoseća za mašine', feat: ['Rampe', 'Upravljive osovine', 'Table i rotacije za vanredni prevoz']},
+    {id: 'modularna', name: 'Modularna', sub: 'Najteži vanredni tereti', feat: ['Moduli osovina', 'Hidraulično oslanjanje', 'Table za vanredni prevoz']},
+    {id: 'autotransporter', name: 'Autotransporter', sub: 'Prevoz vozila', feat: ['Dva nivoa', 'Hidraulične platforme', 'Trake za točkove']},
+    {id: 'stoka', name: 'Stočna', sub: 'Prevoz životinja', feat: ['Više nivoa', 'Ventilacija i pojenje', 'Zadnja rampa']},
+    {id: 'staklo', name: 'Inloader', sub: 'Staklo i betonski elementi', feat: ['Samoutovar', 'Nizak pod', 'Pritezanje paleta']},
+    {id: 'beton', name: 'Mikser', sub: 'Mešalica za beton', feat: ['Bubanj', 'Sopstveni pogon gde postoji', 'Zadnji levak']},
+    {id: 'tandem', name: 'Tandem i zglobna', sub: 'Prikolice sa rudom i dolly', feat: ['Ruda ili dolly', 'BDF izmenjivi sanduci', 'Zadnja svetla']},
+    {id: 'agro', name: 'Poljoprivredna', sub: 'Žito, silaža, balirka', feat: ['Kiper ili pokretni pod', 'Široke gume', 'Cerada za žito']},
+    {id: 'laka', name: 'Laka do 3,5 t', sub: 'Za kombi i džip', feat: ['Kočena ili nekočena', 'Kiper, plato ili auto', '12 V svetla']}
+  );
+  // p: opisni naziv vrste za proizvođače čiji tačan model još nije unet
+  const pr = (name, list) => list.split(',').map(m => [m.trim(), name, 'p']);
+  const TL_ADD = {
+    frigo: [['Kässbohrer', 'K.SRI', 'k'], ['Wielton', 'Cool Master', 'k'], ...pr('Hladnjača', 'Schwarzmüller, Samro, Montracon, Gray & Adams, Ekeri, HFR, HRD, Närko, Rohr, Tırsan, Fruehauf, Sor Ibérica')],
+    sticar: [...pr('Poluprikolica za drvo', 'Kilafors, Pavic, Hüttner, Briab')],
+    klizni: [['Kraker', 'K-Force', 'k'], ['Knapen', 'K502', 'k'], ...pr('Klizni pod', 'Kel-Berg, AMT, Vlastuin, Jumbo')],
+    cerada: [['Krone', 'Paper Liner', 'k'], ['Kögel', 'Multi', 'k'], ['Wielton', 'Curtain Master', 'k'], ...pr('Cerada', 'Fruehauf, Lecitrailer, Samro, Tırsan, Lider Trailer, Panav, Kel-Berg, Leciñena, Montenegro, General Trailers, Pacton, Montracon, SDC, Fliegl, LAG, Van Hool, Trailor, Zasław, Özgül, Serin')],
+    mega: [['Fliegl', 'Mega Runner', 'k'], ['Schwarzmüller', 'Mega', 'p'], ...pr('Mega cerada', 'Wielton, Kässbohrer, Berger, Fruehauf, Lecitrailer, Van Eck, Tırsan, Turbo\u2019s Hoet, Kel-Berg')],
+    plato: [['Schmitz Cargobull', 'S.PR', 'k'], ['Faymonville', 'TeleMAX', 'k'], ['Nooteboom', 'Teletrailer', 'k'], ...pr('Plato', 'Krone, Kögel, Schwarzmüller, Kässbohrer, Wielton, Lecitrailer, Fliegl, Kel-Berg, Fruehauf, Broshuis, Doll, Meusburger, Pacton, Van Hool, Montracon, Lider Trailer, Tırsan, MAX Trailer, Groenewegen, Dinkel')],
+    coil: [['Krone', 'Coil Liner', 'k'], ['Kögel', 'Cargo Coil', 'k'], ...pr('Koil mulda', 'Schmitz Cargobull, Schwarzmüller, Wielton, Kässbohrer, Berger, Lecitrailer, Tırsan')],
+    cisterna: [...pr('Cisterna za gorivo', 'LAG, OMSP Macola, Menci, Acerbi, Stokota, Kässbohrer, Schwarzmüller, Isisan, Rohr, Lakeland, Cobo'), ...pr('Cisterna za hranu i mleko', 'Magyar, ETA, Maisonneuve, Clayton, Crossland, Menci, Schwarte'), ...pr('Cisterna za hemikalije', 'Van Hool, Feldbinder, Schrader, Burg, Parcisa, Dijkstra, Kässbohrer, Magyar'), ...pr('Cisterna za gas', 'Gofa, Cobo, Messer Griesheim'), ['Kässbohrer', 'Cisterna za bitumen', 'p']],
+    silos: [['Feldbinder', 'EUT', 'k'], ['Feldbinder', 'KIP', 'k'], ['Feldbinder', 'TEUT', 'k'], ['Spitzer', 'SF', 'k'], ['Spitzer', 'SK', 'k'], ['Kässbohrer', 'K.SSL', 'k'], ['Kässbohrer', 'K.SSK', 'k'], ...pr('Silos', 'Van Hool, LAG, Heitling, Lider Trailer, Özgül, Piacenza'), ...pr('Silos za stočnu hranu', 'Welgro, Tracon')],
+    labudica: [['Faymonville', 'MegaMAX', 'k'], ['Faymonville', 'MultiMAX', 'k'], ['Faymonville', 'VarioMAX', 'k'], ['Faymonville', 'GigaMAX', 'k'], ['MAX Trailer', 'MAX100', 'k'], ['Goldhofer', 'STZ', 'k'], ['Goldhofer', 'STEPSTAR', 'k'], ['Nooteboom', 'OSDS', 'k'], ['Nooteboom', 'MCO', 'k'], ['Nooteboom', 'EURO', 'k'], ['Nooteboom', 'MANOOVR', 'k'],
+      ['Doll', 'Panther', 'k'], ['Scheuerle', 'EuroCompact', 'k'], ['Langendorf', 'TÜ 30', 'k'], ['Müller Mitteltal', 'TS3', 'k'], ['Meusburger', 'MTS', 'k'], ['Kässbohrer', 'K.SLL', 'k'], ['Rojo', 'KT3', 'k'], ...pr('Labudica', 'Broshuis, Schwarzmüller, Fliegl, Humbaur, ES-GE, Lider Trailer, Özgül, Kaiser, King, Invepe, ACTM, Gheysen & Verpoort, Castera, Donat, GVN Trailer, Verem, Zorzi, Lecitrailer, Wellmeyer, Emtech')],
+    modularna: [['Goldhofer', 'THP', 'k'], ['Goldhofer', 'ADDRIVE', 'k'], ['Goldhofer', 'PST', 'k'], ['Scheuerle', 'InterCombi', 'k'], ['Scheuerle', 'SPMT', 'k'], ['Faymonville', 'ModulMAX', 'k'], ['Faymonville', 'CombiMAX', 'k'], ['Faymonville', 'DualMAX', 'k'], ['Cometto', 'MSPE', 'k'], ['Nooteboom', 'ASDS', 'k'], ...pr('Modularna prikolica', 'Nicolas, Kamag, Broshuis')],
+    autotransporter: [['Lohr', 'Eurolohr', 'k'], ['Kässbohrer Transport Technik', 'Metago', 'k'], ['Kässbohrer Transport Technik', 'Supertrans', 'k'], ...pr('Autotransporter', 'Rolfo, FVG, Vega, OVA')],
+    stoka: [['Pezzaioli', 'SBA', 'k'], ...pr('Poluprikolica za stoku', 'Cuppers, Berdex, Finkl, Michieletto, Menke-Janzen, Guitton')],
+    staklo: [['Faymonville', 'FloatMAX', 'k'], ['Faymonville', 'PrefaMAX', 'k'], ['Langendorf', 'Flatliner', 'k'], ['Langendorf', 'Inloader za betonske elemente', 'p']],
+    beton: [['Liebherr', 'HTM', 'k'], ...pr('Mikser poluprikolica', 'Stetter, De Buf, MOL, Karrena, Imer, Lider Trailer')],
+    tandem: [['Schmitz Cargobull', 'Z.WF', 'k'], ['Schmitz Cargobull', 'A.WF', 'k'], ['Müller Mitteltal', 'ETÜ-TA', 'k'], ...pr('BDF prikolica za izmenjive sanduke', 'Krone, Kögel, Wecon, Sommer, Spier, Wielton'), ...pr('Tandem kiper', 'Möslein, Humbaur, Meiller, Kempf, Schwarzmüller, Fliegl, Zasław, Müller Mitteltal'), ...pr('Tandem labudica', 'Humbaur, Goldhofer, Fliegl, Schwarzmüller, Obermaier, Blomenröhr'), ...pr('Prikolica za rolo kontejnere', 'Hüffermann, Meiller, Schmitz Gotha'), ...pr('Dolly', 'Närko, Kel-Berg, Ekeri, Krone')],
+    agro: [['Fliegl', 'Gigant', 'k'], ['Joskin', 'Trans-CAP', 'k'], ['Joskin', 'Trans-SPACE', 'k'], ['Krampe', 'Big Body', 'k'], ...pr('Poljoprivredni kiper', 'Pronar, Wielton, Zasław, Tehnostroj, Farmtech, Strautmann, Kröger, Oehler, Metaltech')],
+    laka: [['Humbaur', 'HA', 'k'], ['Humbaur', 'HTK', 'k'], ['Ifor Williams', 'LM', 'k'], ['Ifor Williams', 'TT', 'k'], ['Saris', 'McAlu', 'k'], ['Böckmann', 'Big Portax', 'k'], ...pr('Laka prikolica', 'Brian James, Eduard, Unsinn, Pongratz, Tema, Niewiadów, Stema, Agados, Vezeko, WM Meyer, Koch, Brenderup, Anssems, Hapert')],
+    kiper: [['Schmitz Cargobull', 'S.KI SOLID', 'k'], ['Wielton', 'Strong Master', 'k'], ['Wielton', 'Weight Master', 'k'], ['Wielton', 'Bulk Master', 'k'], ['Kässbohrer', 'K.SKS', 'k'], ...pr('Kiper kada', 'Kögel, Kempf, Reisch, Bodex, Mega, Zasław, Janmil, Kel-Berg, Galtrailer, Lider Trailer, Özgül, Serin, Sinan, AMT, Cardi, Zorzi, General Trailers, TecnoKar, Fruehauf, Granalu, ATM, Feber, Lecitrailer, Yalçın, Emirsan, Tırsan, Wilcox, Weightlifter, Fesan')],
+    sanducar: [['Talson', 'Sandučar za avio teret', 'p'], ...pr('Sandučar', 'Spier, Ackermann, Van Eck, Don-Bur, Montracon, Gray & Adams, Trouillet, Kel-Berg, Fliegl, Samro, General Trailers, Schwarzmüller')],
+    skeleton: [['Kögel', 'Port 45', 'k'], ['Hammar', 'Sidelifter', 'p'], ...pr('Kontejnerska šasija', 'Nooteboom, Burg, Pacton, LAG, Lecitrailer, Asca, Dennison, Lider Trailer, Schwarzmüller, Kel-Berg, Fruehauf, Özgül, Turbo\u2019s Hoet, SDC, Steelbro')]
+  };
+  Object.entries(TL_ADD).forEach(([c, l]) => { TL[c] = (TL[c] || []).concat(l); });
   const VS = {known: 'Naziv poznat kao fabrička oznaka · nije potvrđen', provisional: 'Privremeni naziv u katalogu', equipment: 'Oprema, nije model prikolice', verified: 'Potvrđeno'};
   const TCAT = Object.fromEntries(TCATS.map(c => [c.id, c]));
 
@@ -3800,7 +3981,7 @@ const Konfig = (() => {
     TB.forEach(([bid, bname, list]) => {
       TRUCK_BRANDS.push({id: bid, name: bname});
       list.forEach(([id, name, from, to, cab, o = {}]) => {
-        VEH[id] = {id, type: 'truck', brand: bid, brandName: bname, name, from, to, cabs: o.c ? [o.c] : (CABS[cab] || GEN).slice(), variantOf: o.v || null, electric: !!o.e, vs: 'unconfirmed', builtin: true};
+        VEH[id] = {id, type: 'truck', brand: bid, brandName: bname, name, from, to, cabs: o.c ? [o.c] : (CABS[cab] || GEN).slice(), variantOf: o.v || null, electric: !!o.e, seg: o.s || SEG_OF[id] || 'r', vs: 'unconfirmed', builtin: true};
       });
     });
     Object.entries(TL).forEach(([cat, list]) => list.forEach(([maker, name, vs]) => {
@@ -3810,7 +3991,7 @@ const Konfig = (() => {
     A.custom.forEach(c => {
       if (!c || !/^[a-z0-9-]{3,60}$/.test(c.id || '') || VEH[c.id]) return;
       const t = c.type === 'trailer' ? 'trailer' : 'truck', bn = String(c.brandName || 'Ostalo').slice(0, 40);
-      VEH[c.id] = {id: c.id, type: t, cat: TCAT[c.cat] ? c.cat : 'cerada', brand: slug(bn), brandName: bn, name: String(c.name || c.id).slice(0, 60), from: null, to: null, cabs: GEN.slice(), vs: 'provisional', custom: true};
+      VEH[c.id] = {id: c.id, type: t, cat: TCAT[c.cat] ? c.cat : 'cerada', brand: slug(bn), brandName: bn, name: String(c.name || c.id).slice(0, 60), from: null, to: null, cabs: GEN.slice(), seg: 'r', vs: 'provisional', custom: true};
       if (t === 'truck' && !TRUCK_BRANDS.some(b => b.id === VEH[c.id].brand)) TRUCK_BRANDS.push({id: VEH[c.id].brand, name: bn});
     });
     Object.entries(A.veh).forEach(([id, o]) => {
@@ -3865,7 +4046,7 @@ const Konfig = (() => {
   acc('prik-inox-branik', ['p:rear-bumper']); acc('prik-inox-lajsne', ['p:side-deco']); acc('prik-natpis-firme', ['p:branding']);
   acc('prekrivac-table', ['k:dash'], null, 'crvena,crna,siva'); acc('led-traka-tabla', ['k:dash-led'], 'bela,topla,crvena,plava'); acc('rgb-kabina', ['k:ceiling-led'], 'rgb,crvena,plava,topla');
   acc('patosnice-gumene', ['k:floor']); acc('zavesa-lezaj', ['k:bed-curtain'], null, 'crvena,crna,siva'); acc('jastuk-sediste', ['k:seats']); acc('drzac-telefona', ['k:dash']);
-  const SHOP_FIT = {mercedes: ['mb-actros-l-procabin', 'mb-actros-l', 'mb-actros-mp5'], scania: ['sc-r-ng', 'sc-s'], volvo: ['vo-fh-aero', 'vo-fh16-aero'], man: ['man-tgx-ng'], daf: ['daf-xg', 'daf-xgp'], renault: ['re-t-evo']};
+  const SHOP_FIT = {mercedes: ['mb-actros-l-procabin', 'mb-actros-l', 'mb-actros-mp5'], scania: ['sc-r-ng', 'sc-s'], volvo: ['vo-fh-aero', 'vo-fh16-aero'], man: ['man-tgx-ng'], daf: ['daf-xg', 'daf-xgp'], renault: ['re-t-evo'], iveco: ['iv-s-way', 'iv-s-way-2024'], ford: ['fo-f-max', 'fo-f-max-blackline', 'fo-f-max-select', 'fo-f-max-new']};
   Object.entries(SHOP_FIT).forEach(([b, v]) => {
     acc(b + '-patosnice', ['k:floor'], null, 'crna,crvena,siva', v); acc(b + '-presvlake', ['k:seats'], null, 'crna,crvena', v); acc(b + '-zavese', ['k:w-curtain'], null, 'crvena,crna,siva', v);
     acc(b + '-stitnik', ['t:visor'], null, null, v); acc(b + '-led-stitnik', ['t:visor'], 'bela,topla,narandzasta', null, v);
@@ -4225,8 +4406,7 @@ const Konfig = (() => {
   const status3D = v => '<p class="kf-3d' + (extAsset(v) ? ' ok' : '') + '">' + (extAsset(v) ? '3D model je dostupan' : (A.on && A.dev) ? 'Razvojni prikaz (vidi ga samo admin)' : '3D model trenutno nije dostupan') + '</p>';
   function vehPane() {
     const tv = truckV(), lv = trailerV();
-    let h = '<h2 class="kf-h">Kamion</h2><div class="kf-chips" role="group" aria-label="Marka kamiona"><button type="button" class="kf-chip" data-k-brand="" aria-pressed="' + !tv + '">Bez kamiona</button>' +
-      TRUCK_BRANDS.map(b => '<button type="button" class="kf-chip" data-k-brand="' + esc(b.id) + '" aria-pressed="' + !!(tv && tv.brand === b.id) + '">' + esc(b.name) + '</button>').join('') + '</div>';
+    let h = '<h2 class="kf-h">Kamion</h2>' + fld('kfBrand', 'Marka', '<select id="kfBrand" data-k-set="brand">' + o('', 'Bez kamiona', !tv) + TRUCK_BRANDS.map(b => o(b.id, b.name, !!(tv && tv.brand === b.id))).join('') + '</select>');
     if (tv) {
       h += fld('kfModel', 'Model i generacija', '<select id="kfModel" data-k-set="truck">' + trucksOf(tv.brand).map(v => o(v.id, v.name, v.id === tv.id)).join('') + '</select>') +
         '<div class="kf-two">' + fld('kfYear', 'Godište', '<select id="kfYear" data-k-set="tyear">' + o('', 'Ne znam', !S.truck.year) + yearList(tv).map(y => o(y, y, String(S.truck.year) === String(y))).join('') + '</select>') +
@@ -4234,8 +4414,7 @@ const Konfig = (() => {
         '<p class="kf-meta">' + esc(yearsTxt(tv)) + (tv.variantOf && VEH[tv.variantOf] ? ' · varijanta modela ' + esc(VEH[tv.variantOf].name) : '') + (tv.electric ? ' · električni pogon' : '') + '. Nazivi kabina nisu potvrđeni.</p>' + status3D(tv) +
         (BRAND[tv.brand] ? '<a class="kf-link" href="#' + tv.brand + '">Oprema za ' + esc(tv.brandName) + ' u katalogu ' + UI.arrow + '</a>' : '');
     }
-    h += '<h2 class="kf-h kf-h2">Poluprikolica</h2><div class="kf-chips" role="group" aria-label="Vrsta poluprikolice"><button type="button" class="kf-chip" data-k-tcat="" aria-pressed="' + !lv + '">Bez prikolice</button>' +
-      TCATS.map(c => '<button type="button" class="kf-chip" data-k-tcat="' + c.id + '" aria-pressed="' + !!(lv && lv.cat === c.id) + '" title="' + esc(c.sub) + '">' + esc(c.name) + '</button>').join('') + '</div>';
+    h += '<h2 class="kf-h kf-h2">Prikolica</h2>' + fld('kfTcat', 'Vrsta', '<select id="kfTcat" data-k-set="tcat">' + o('', 'Bez prikolice', !lv) + TCATS.map(c => o(c.id, c.name + ': ' + c.sub.toLowerCase(), !!(lv && lv.cat === c.id))).join('') + '</select>');
     if (lv) {
       const years = []; for (let y = 2027; y >= 2000; y--) years.push(y);
       h += '<div class="kf-two">' + fld('kfMaker', 'Proizvođač', '<select id="kfMaker" data-k-set="maker">' + makersOf(lv.cat).map(m => o(m.id, m.name, m.id === lv.brand)).join('') + '</select>') +
@@ -4467,7 +4646,9 @@ const Konfig = (() => {
     if (Admin.change(t)) return true;
     if (!t.closest('#kf')) return false;
     const set = t.dataset.kSet, v = t.value;
-    if (set === 'truck') setTruck(v);
+    if (set === 'brand') setTruck(v ? (trucksOf(v)[0] || {}).id : '');
+    else if (set === 'tcat') setTrailer(v ? (trailersOf(v)[0] || {}).id : '');
+    else if (set === 'truck') setTruck(v);
     else if (set === 'tyear') { S.truck.year = v; saveS(); }
     else if (set === 'cab') { S.truck.cab = v; S.inCab = false; saveS(); paint({hud: 1, sel: 1, scene: 1}); }
     else if (set === 'maker') setTrailer((trailersOf(trailerV().cat, v)[0] || {}).id);
@@ -4751,9 +4932,145 @@ const Konfig = (() => {
     };
   })();
 
-  return {page: pageHTML, mount, leave, click, change, input, outOfStock, adminPage: Admin.page, adminMount: Admin.mount,
+  // Izbor vozila iz kataloga pre otvaranja konfiguratora
+  function pick(id) {
+    const v = VEH[id]; if (!v) return;
+    if (v.type === 'truck') { S.truck = {id, year: '', cab: v.cabs[0]}; S.inCab = false; S.paint = ''; S.mode = 'truck'; }
+    else { S.trailer = {id, year: ''}; S.tip = S.artic = 0; S.box = S.tarp = ''; S.mode = 'trailer'; }
+    S.panel = 'acc'; saveS();
+  }
+  return {pick, catalog: {VEH, TCATS, SEGS, TRUCK_BRANDS, VS, vehName, accOf, fitOf}, page: pageHTML, mount, leave, click, change, input, outOfStock, adminPage: Admin.page, adminMount: Admin.mount,
     stats: () => ({trucks: Object.values(VEH).filter(v => v.type === 'truck').length, trailers: Object.values(VEH).filter(v => v.type === 'trailer').length}),
     _test: {validateCoupling, VEH, fitOf, accOf, S: () => S}};
+})();
+
+/* ---------- Kamioni i prikolice: katalog vozila sa evropskog tržišta ---------- */
+const Vozila = (() => {
+  const {VEH, TCATS, SEGS, TRUCK_BRANDS, VS, vehName} = Konfig.catalog;
+  const all = t => Object.values(VEH).filter(v => v.type === t);
+  const cnt = n => n + ' ' + plural(n, 'model', 'modela', 'modela');
+  const TC = Object.fromEntries(TCATS.map(c => [c.id, c]));
+  const slugOf = v => v.brand;
+  let F = {q: '', seg: ''}, cur = {kind: 'truck', key: ''};
+
+  /* Siluete: jednostavni crteži vrsta, bez prikaza stvarnih modela */
+  const wh = (x, r = 8) => '<circle cx="' + x + '" cy="80" r="' + r + '" class="w"/><circle cx="' + x + '" cy="80" r="' + (r * .42).toFixed(1) + '" class="h"/>';
+  const cab = '<path d="M206 72V32q0-6 6-6h22q5 0 6.500 5l4.500 17v24z" class="c"/><path d="M225 34h9.500l4 15H225z" class="g"/><path d="M176 68h70v6h-70z" class="d"/>' + wh(188) + wh(230);
+  const ax = xs => xs.map(x => wh(x)).join('');
+  const rail = '<path d="M12 66h170v5H12z" class="d"/>';
+  const lines = (a, b, st, y1, y2) => { let d = ''; for (let x = a; x <= b; x += st) d += 'M' + x + ' ' + y1 + 'V' + y2; return '<path d="' + d + '" class="l"/>'; };
+  const T3 = ax([36, 56, 76]);
+  const ART = {
+    frigo: () => '<rect x="10" y="20" width="176" height="46" rx="2" class="b"/><path d="M10 28h176M10 58h176" class="l"/><rect x="187" y="26" width="11" height="22" rx="2" class="r"/>' + T3 + cab,
+    cerada: () => '<rect x="10" y="20" width="184" height="46" rx="2" class="b"/>' + lines(26, 180, 14, 25, 62) + '<path d="M10 62h184v4H10z" class="r"/>' + T3 + cab,
+    mega: () => '<rect x="10" y="14" width="184" height="54" rx="2" class="b"/>' + lines(26, 180, 14, 19, 64) + '<path d="M10 64h184v4H10z" class="r"/>' + ax([36, 56, 76].map(x => x)) + cab,
+    kiper: () => '<path d="M8 24h186l-5 34q-1 8-9 8H26q-7 0-9-7z" class="b"/><path d="M8 24h186v5H9z" class="r"/>' + lines(50, 170, 30, 32, 63) + T3 + cab,
+    klizni: () => '<rect x="10" y="18" width="184" height="48" rx="2" class="b"/>' + lines(20, 188, 8, 23, 61) + '<path d="M10 18h184v4H10z" class="r"/>' + T3 + cab,
+    sticar: () => '<path d="M12 64h180v5H12z" class="d"/><path d="M20 32h164M20 42h164M20 52h164" class="log"/><path d="M34 22v44M78 22v44M122 22v44M168 22v44" class="rl"/>' + T3 + cab,
+    sanducar: () => '<rect x="10" y="20" width="184" height="46" rx="2" class="b"/>' + lines(56, 160, 46, 20, 66) + '<path d="M10 20h184v4H10z" class="r"/>' + T3 + cab,
+    skeleton: () => rail + '<rect x="16" y="22" width="172" height="42" class="b"/>' + lines(24, 184, 7, 27, 60) + '<path d="M16 60h8v5h-8zM180 60h8v5h-8zM98 60h8v5h-8z" class="r"/>' + T3 + cab,
+    plato: () => '<path d="M10 58h184v8H10z" class="b"/><path d="M190 36h4v24h-4z" class="r"/><path d="M14 42v16M58 42v16M102 42v16M146 42v16" class="rl"/>' + T3 + cab,
+    coil: () => '<path d="M10 58h184v8H10z" class="b"/><circle cx="64" cy="45" r="14" class="m"/><circle cx="64" cy="45" r="5" class="d"/><circle cx="100" cy="45" r="14" class="m"/><circle cx="100" cy="45" r="5" class="d"/><circle cx="136" cy="45" r="14" class="m"/><circle cx="136" cy="45" r="5" class="d"/><path d="M190 24h4v36h-4z" class="r"/>' + T3 + cab,
+    cisterna: () => '<rect x="10" y="24" width="184" height="42" rx="20" class="b"/><path d="M50 24v42M96 24v42M142 24v42" class="l"/><path d="M66 19h14v5H66zM112 19h14v5h-14z" class="r"/>' + T3 + cab,
+    silos: () => '<path d="M14 24q0-6 6-6h166q8 0 8 8v16l-16 22h-14l-12-16-14 16h-14l-12-16-14 16H78L64 48 52 64H40L14 42z" class="b"/><path d="M50 18v26M104 18v26M150 18v26" class="l"/><path d="M40 13h12v5H40zM96 13h12v5H96zM146 13h12v5h-12z" class="r"/>' + rail + T3 + cab,
+    labudica: () => '<path d="M8 66h136l12-18h38v7h-33l-11 18H8z" class="b"/><path d="M76 66V46h14l8-14h20l4 14h8v20z" class="m"/><path d="M8 66 2 80" class="rl"/>' + ax([28, 46, 64]) + cab,
+    modularna: () => '<path d="M4 62h176v9H4z" class="b"/><path d="M36 62V28q0-6 6-6h92q6 0 6 6v34z" class="m"/><path d="M36 40h104" class="l"/>' + [14, 30, 46, 62, 78, 94, 110, 126, 142, 158].map(x => wh(x, 6.500)).join('') + '<path d="M180 64h16v4h-16z" class="r"/>' + cab,
+    autotransporter: () => { const car = (x, y) => '<path d="M' + x + ' ' + y + 'v-7l7-2 6-7h15l7 7 6 2v7z" class="m"/>'; return car(20, 40) + car(68, 40) + car(116, 40) + car(24, 66) + car(84, 66) + car(134, 66) + '<path d="M8 41h188v4H8zM8 67h180v4H8z" class="b"/><path d="M12 22v46M64 22v46M112 22v46M162 22v46" class="rl"/>' + ax([64, 82]) + cab; },
+    stoka: () => '<rect x="10" y="18" width="184" height="48" rx="2" class="b"/>' + [26, 42, 56].map(y => '<path d="M18 ' + y + 'h168" class="slot"/>').join('') + '<path d="M10 34h184M10 49h184" class="rl"/>' + T3 + cab,
+    staklo: () => '<path d="M10 20h184v32H92v20H10z" class="b"/><path d="M96 34 88 70M150 34" class="l"/><path d="M96 56h84v14H96z" class="g2"/><path d="M10 20h184v4H10z" class="r"/>' + ax([40, 62]) + cab,
+    beton: () => rail + '<path d="M22 52 40 22q4-6 12-5l92 12q16 3 16 15t-14 15L56 66q-10 1-16-4z" class="b"/><path d="M66 20 78 64M106 25l8 35" class="rl"/><path d="M8 40l16 4-6 14z" class="r"/>' + T3 + cab,
+    tandem: () => '<rect x="6" y="26" width="80" height="40" rx="2" class="b"/><path d="M6 62h80v4H6z" class="r"/><path d="M86 70h26" class="rl"/><rect x="112" y="26" width="86" height="40" rx="2" class="b"/><path d="M112 62h86v4h-86z" class="r"/>' + ax([28, 48, 134, 154]) + '<path d="M112 68h70v5h-70z" class="d"/>' + cab,
+    agro: () => '<path d="M44 26h140l-8 34q-1 6-8 6H60q-7 0-8-6z" class="b"/><path d="M44 26h140v5H45z" class="r"/>' + lines(80, 160, 26, 34, 63) + '<path d="M176 70h52l10 4" class="rl"/>' + wh(84, 12) + wh(118, 12),
+    laka: () => '<path d="M70 42h110v24H70z" class="b"/><path d="M70 42h110v5H70z" class="r"/>' + lines(96, 170, 24, 48, 64) + '<path d="M180 66h38l10 4" class="rl"/>' + wh(112, 11) + wh(138, 11)
+  };
+  const RIG = {
+    r: () => cab + '<path d="M150 68h40v6h-40z" class="d"/>' + wh(168) + '<path d="M156 60h26v6h-26z" class="r"/>',
+    d: () => '<rect x="70" y="24" width="130" height="42" rx="2" class="b"/><path d="M70 62h130v4H70z" class="r"/><path d="M76 68h120v5H76z" class="d"/>' + wh(108) + cab,
+    g: () => '<path d="M66 28h134l-5 32q-1 6-8 6H84q-7 0-9-6z" class="b"/><path d="M66 28h134v5H67z" class="r"/><path d="M76 68h120v5H76z" class="d"/>' + ax([98, 118]) + cab,
+    k: () => '<path d="M92 24h108v42H70V44z" class="b"/><path d="M70 44v24l-8 4V50z" class="r"/>' + lines(110, 190, 16, 28, 62) + '<path d="M76 68h120v5H76z" class="d"/>' + ax([98, 118]) + cab,
+    v: () => '<path d="M96 60h100v8H96z" class="b"/><path d="M168 34h26v26h-26z" class="m"/><path d="M112 54h36v6h-36z" class="r"/>' + ax([118, 138, 158]) + cab
+  };
+  const svg = (inner, cls, box) => '<svg class="vz-art ' + (cls || '') + '" viewBox="' + (box || '0 6 252 84') + '" aria-hidden="true" focusable="false">' + inner + '</svg>';
+  const artOf = v => v.type === 'trailer' ? svg(ART[v.cat]()) : svg(RIG[v.seg](), '', '54 12 200 78');
+
+  const years = v => (v.from || v.to) ? (v.from || '?') + '–' + (v.to || 'danas') : '';
+  const word = s => norm(s).replace(/ı/g, 'i');
+  const hay = v => word([v.brandName, v.name, v.type === 'trailer' ? TC[v.cat].name + ' ' + TC[v.cat].sub + ' prikolica poluprikolica' : SEGS[v.seg] + ' kamion', v.electric ? 'elektricni struja' : ''].join(' '));
+  const hit = (v, q) => { const w = word(q).split(/\s+/).filter(Boolean), h = hay(v); return w.every(x => h.includes(x)); };
+  const byAge = (a, b) => (a.to ? 1 : 0) - (b.to ? 1 : 0) || (b.from || 0) - (a.from || 0) || a.name.localeCompare(b.name, 'sr');
+  const byName = (a, b) => a.brandName.localeCompare(b.brandName, 'sr') || a.name.localeCompare(b.name, 'sr');
+
+  const row = (v, full) => '<a class="vz-row" href="#v-' + v.id + '"><span class="vz-t"><b>' + esc(full ? vehName(v) : v.name) + '</b><small>' +
+    esc([v.type === 'trailer' ? TC[v.cat].name : SEGS[v.seg], years(v)].filter(Boolean).join(' · ')) + '</small></span>' + (v.electric ? '<span class="vz-tag">Električni</span>' : '') + UI.arrow + '</a>';
+  const rows = (l, full) => '<div class="vz-list">' + l.map(v => row(v, full)).join('') + '</div>';
+  const group = (title, l, full) => '<section class="vz-group"><h2>' + esc(title) + ' <span>' + cnt(l.length) + '</span></h2>' + rows(l, full) + '</section>';
+
+  function out() {
+    const list = all(cur.kind), tr = cur.kind === 'truck';
+    let l = list;
+    if (cur.key) l = l.filter(v => tr ? slugOf(v) === cur.key : v.cat === cur.key);
+    if (F.seg) l = l.filter(v => F.seg === 'e' ? v.electric : v.seg === F.seg);
+    if (F.q.trim()) l = l.filter(v => hit(v, F.q));
+    if (!l.length) return '<div class="empty"><h3>Nema takvog vozila u katalogu</h3><p>Probaj kraće, npr. samo marku, ili javi nam model pa ga dodajemo.</p><button class="btn btn-red" type="button" data-vz-clear>Prikaži sve</button></div>';
+    if (!cur.key && !F.seg && !F.q.trim()) {
+      if (tr) return '<div class="vz-brands">' + TRUCK_BRANDS.map(b => { const n = list.filter(v => v.brand === b.id).length; return n ? '<a class="vz-brand" href="#kamioni-' + b.id + '"><b>' + esc(b.name) + '</b><small>' + cnt(n) + '</small></a>' : ''; }).join('') + '</div>';
+      return tiles('h2');
+    }
+    if (tr) return TRUCK_BRANDS.map(b => { const g = l.filter(v => v.brand === b.id).sort(byAge); return g.length ? group(b.name, g) : ''; }).join('');
+    return TCATS.map(c => { const g = l.filter(v => v.cat === c.id).sort(byName); return g.length ? group(c.name, g, true) : ''; }).join('');
+  }
+  const tiles = (h, only) => '<div class="vz-tiles">' + (only ? only.map(id => TC[id]) : TCATS).map(c => '<a class="vz-tile" href="#prikolice-' + c.id + '">' + svg(ART[c.id]()) + '<span><' + h + '>' + esc(c.name) + '</' + h + '><small>' + esc(c.sub) + '</small></span></a>').join('') + '</div>';
+
+  function page(r) {
+    const m = r.match(/^(kamioni|prikolice)(?:-(.+))?$/), kind = m[1] === 'kamioni' ? 'truck' : 'trailer', key = m[2] || '';
+    if (cur.kind !== kind || cur.key !== key) F = {q: '', seg: ''};
+    cur = {kind, key};
+    const tr = kind === 'truck', nT = all('truck').length, nL = all('trailer').length;
+    const b = tr && TRUCK_BRANDS.find(x => x.id === key), c = !tr && TC[key];
+    const title = b ? b.name + ' kamioni' : c ? c.name : tr ? 'Kamioni' : 'Prikolice';
+    const sub = b ? 'Izaberi model da vidiš opremu koja ide uz njega.' : c ? c.sub + '. Izaberi proizvođača i model da vidiš opremu.' :
+      tr ? nT + ' modela i generacija sa evropskog tržišta, novi i polovni. Nađi svoj pa izaberi opremu.' : nL + ' prikolica u ' + TCATS.length + ' vrsta, od kade i cerade do labudice i cisterne.';
+    const back = b ? [['Kamioni', 'kamioni'], [b.name]] : c ? [['Prikolice', 'prikolice'], [c.name]] : [[tr ? 'Kamioni' : 'Prikolice']];
+    const segs = tr ? [['', 'Svi']].concat(Object.entries(SEGS), [['e', 'Električni']]).filter(([k]) => !k || all('truck').some(v => (!key || v.brand === key) && (k === 'e' ? v.electric : v.seg === k))) : [];
+    return '<div class="wrap pd-wrap vz">' + crumbs(back) +
+      '<header class="vz-top"><div><h1 class="h2" tabindex="-1">' + esc(title) + '</h1><p class="sub">' + esc(sub) + '</p></div>' + (c ? svg(ART[c.id](), 'big') : '') + '</header>' +
+      '<div class="vz-tools"><div class="vz-seg" role="group" aria-label="Vrsta vozila"><a href="#kamioni"' + (tr ? ' aria-current="page"' : '') + '>Kamioni</a><a href="#prikolice"' + (tr ? '' : ' aria-current="page"') + '>Prikolice</a></div>' +
+      '<div class="vz-q">' + UI.search + '<label class="sr-only" for="vzQ">Pretraži vozila</label><input id="vzQ" type="search" autocomplete="off" placeholder="' + (tr ? 'Marka ili model, npr. Actros MP4' : 'Vrsta ili marka, npr. kiper Schmitz') + '" value="' + esc(F.q) + '"></div></div>' +
+      (segs.length > 2 ? '<div class="chips vz-chips" role="group" aria-label="Namena">' + segs.map(([k, t]) => '<button type="button" class="chip" data-vz-seg="' + k + '" aria-pressed="' + (F.seg === k) + '">' + esc(t) + '</button>').join('') + '</div>' : '') +
+      '<div id="vzOut">' + out() + '</div>' +
+      '<p class="vz-note">Kamioni i prikolice nisu na prodaju: katalog služi da nađeš opremu za svoje vozilo. Godine su okvirne. Nazivi marki pripadaju njihovim vlasnicima.</p></div>';
+  }
+  function vehicle(v) {
+    const tr = v.type === 'truck', c = TC[v.cat];
+    const fits = P.filter(p => { const a = Konfig.catalog.accOf(p.id); return a && a.slots.some(s => tr ? s[0] !== 'p' : s[0] === 'p') && Konfig.catalog.fitOf(p.id, v) !== 'no'; })
+      .sort((a, b) => (b.brand ? 1 : 0) - (a.brand ? 1 : 0) || (b.top ? 1 : 0) - (a.top ? 1 : 0));
+    const more = all(v.type).filter(x => x.id !== v.id && (tr ? x.brand === v.brand : x.cat === v.cat && x.brand === v.brand)).sort(tr ? byAge : byName).slice(0, 6);
+    const spec = tr ? [['Marka', v.brandName], ['Namena', SEGS[v.seg]], ['Godine', years(v) ? years(v) + ' (okvirno)' : 'nisu potvrđene'], ['Kabine', v.cabs.join(', ')], ['Pogon', v.electric ? 'električni' : /vodonik/.test(v.name) ? 'vodonik' : 'dizel ili gas']]
+      : [['Proizvođač', v.brandName], ['Vrsta', c.name + ', ' + c.sub.toLowerCase()], ['Oprema vrste', c.feat.join(', ')]];
+    return '<div class="wrap pd-wrap vz">' + crumbs(tr ? [['Kamioni', 'kamioni'], [v.brandName, 'kamioni-' + v.brand], [v.name]] : [['Prikolice', 'prikolice'], [c.name, 'prikolice-' + c.id], [vehName(v)]]) +
+      '<div class="vz-hero"><div><h1 class="h2" tabindex="-1">' + esc(vehName(v)) + '</h1><dl class="vz-spec">' + spec.map(([k, t]) => '<div><dt>' + k + '</dt><dd>' + esc(t) + '</dd></div>').join('') + '</dl>' +
+      '<div class="cta-row"><button type="button" class="btn btn-red btn-lg" data-vz-open="' + v.id + '">Složi opremu u konfiguratoru</button></div></div>' +
+      '<figure>' + artOf(v) + '<figcaption>Crtež prikazuje vrstu vozila, ne tačan model.</figcaption></figure></div>' +
+      '<section class="related"><div class="sec-head"><div><h2 class="h2">Oprema za ' + (tr ? 'ovaj kamion' : 'ovu prikolicu') + '</h2><p class="sub">Pre slanja proveravamo meru, pa u napomenu upiši model i godište.</p></div></div>' + grid(fits.slice(0, 12)) + '</section>' +
+      (more.length ? '<section class="vz-group vz-more"><h2>' + (tr ? 'Još modela: ' : 'Još od proizvođača ') + esc(v.brandName) + '</h2>' + rows(more) + '</section>' : '') + '</div>';
+  }
+  const paintOut = () => { const o = $('#vzOut'); if (o) o.innerHTML = out(); $$('[data-vz-seg]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vzSeg === F.seg))); };
+  return {
+    match: r => { const m = r.match(/^(kamioni|prikolice)(?:-(.+))?$/); return !!m && (!m[2] || (m[1] === 'kamioni' ? TRUCK_BRANDS.some(b => b.id === m[2]) : !!TC[m[2]])); },
+    page, vehicle, veh: r => r.startsWith('v-') ? VEH[r.slice(2)] : null, name: vehName, tiles,
+    title: r => { const m = r.match(/^(kamioni|prikolice)(?:-(.+))?$/); return m[2] ? (m[1] === 'kamioni' ? TRUCK_BRANDS.find(b => b.id === m[2]).name + ' kamioni' : 'Prikolice: ' + TC[m[2]].name) : m[1] === 'kamioni' ? 'Kamioni' : 'Prikolice'; },
+    find: q => Object.values(VEH).filter(v => hit(v, q)).sort((a, b) => (a.type === 'truck' ? 0 : 1) - (b.type === 'truck' ? 0 : 1) || byAge(a, b)).slice(0, 5),
+    art: artOf,
+    line: v => v.type === 'trailer' ? TC[v.cat].name + ', prikolica' : [SEGS[v.seg], years(v)].filter(Boolean).join(', '),
+    click(t) {
+      let b;
+      if ((b = t.closest('[data-vz-seg]'))) { F.seg = b.dataset.vzSeg; paintOut(); return true; }
+      if (t.closest('[data-vz-clear]')) { F = {q: '', seg: ''}; const q = $('#vzQ'); if (q) { q.value = ''; q.focus(); } if (cur.key) location.hash = cur.kind === 'truck' ? 'kamioni' : 'prikolice'; else paintOut(); return true; }
+      if ((b = t.closest('[data-vz-open]'))) { Konfig.pick(b.dataset.vzOpen); location.hash = 'konfigurator'; return true; }
+      return false;
+    },
+    input(t) { if (t.id !== 'vzQ') return false; F.q = t.value; paintOut(); return true; }
+  };
 })();
 
 /* ---------- Ruter ---------- */
@@ -4814,6 +5131,13 @@ function render() {
     scrollTo({top: 0, behavior: 'instant'});
     if (!first) { const h = $('#main h1'); if (h) h.focus({preventScroll: true}); }
     title = p.name + ' · Lutajući Kamiondžija';
+  } else if (Vozila.match(r) || Vozila.veh(r)) {
+    const v = Vozila.veh(r);
+    Stage.setMode('band', v && BRAND[v.brand] ? STOP_OF[v.brand] : Stage.cur, {instant: first});
+    setMain(v ? Vozila.vehicle(v) : Vozila.page(r), !first);
+    scrollTo({top: 0, behavior: 'instant'});
+    if (!first) { const h = $('#main h1'); if (h) h.focus({preventScroll: true}); }
+    title = (v ? Vozila.name(v) : Vozila.title(r)) + ' · Lutajući Kamiondžija';
   } else if (r === 'konfigurator' || r === 'admin') {
     Stage.setMode('band', Stage.cur, {instant: first});
     setMain(r === 'admin' ? Konfig.adminPage() : Konfig.page(), !first);
@@ -4854,12 +5178,13 @@ function buildChrome() {
   $('#sNext').innerHTML = '<span class="circ">' + UI.arrow + '</span><span class="nm"></span>';
   $('#mmenu').innerHTML = '<h3>Stanice na putu</h3>' + CATS.map((c, k) => '<a class="mm-cat" href="#' + c.id + '" style="--d:' + (k * 50) + '"><span class="art t-' + c.id + '">' + ic(c.icon) + '</span><b>' + esc(c.name) + '</b></a>').join('') +
     '<h3>Po marki kamiona</h3><div class="mm-brands">' + BRANDS.map(b => '<a href="#' + b.id + '">' + esc(b.name) + '</a>').join('') + '</div>' +
+    '<h3>Katalog vozila</h3><div class="mm-brands"><a href="#kamioni">Svi kamioni</a><a href="#prikolice">Sve prikolice</a></div>' +
     '<h3>Kupovina</h3><div class="mm-links"><a href="#konfigurator">3D konfigurator kamiona i prikolice</a><a href="#garaza">Garaža: opremi kamion</a><a href="#kako-kupujem">Kako kupuješ</a><a href="#pitanja">Česta pitanja</a><a href="#kontakt">Kontakt</a></div>';
   $('#ftr').innerHTML = '<div class="wrap"><div class="f-grid">' +
     '<div><a href="#pocetna" class="brand" aria-label="Lutajući Kamiondžija, početna">' + LOGO + words + '</a><p class="f-about">Oprema za kamion i život u kabini, od vozača za vozače. Svrati kad god ti zatreba, svetla su upaljena 0–24.</p><div class="pay" aria-label="Načini plaćanja"><span>Visa</span><span>Mastercard</span><span>Maestro</span><span>DinaCard</span><span>Pouzećem</span></div></div>' +
     '<div><h3>Stanice</h3><ul>' + CATS.map(c => '<li><a href="#' + c.id + '">' + esc(c.name) + '</a></li>').join('') + '</ul></div>' +
     '<div><h3>Marke kamiona</h3><ul>' + BRANDS.map(b => '<li><a href="#' + b.id + '">' + esc(b.name) + '</a></li>').join('') + '</ul></div>' +
-    '<div><h3>Kupovina</h3><ul><li><a href="#konfigurator">3D konfigurator</a></li><li><a href="#garaza">Garaža</a></li><li><a href="#admin">Admin</a></li><li><a href="#kako-kupujem">Kako kupuješ</a></li><li><a href="#pitanja">Česta pitanja</a></li><li><a href="#kontakt">Kontakt</a></li><li><button type="button" data-open-cart>Korpa</button></li></ul></div>' +
+    '<div><h3>Kupovina</h3><ul><li><a href="#kamioni">Katalog kamiona</a></li><li><a href="#prikolice">Katalog prikolica</a></li><li><a href="#konfigurator">3D konfigurator</a></li><li><a href="#garaza">Garaža</a></li><li><a href="#admin">Admin</a></li><li><a href="#kako-kupujem">Kako kupuješ</a></li><li><a href="#pitanja">Česta pitanja</a></li><li><a href="#kontakt">Kontakt</a></li><li><button type="button" data-open-cart>Korpa</button></li></ul></div>' +
     '</div><p class="f-big" aria-hidden="true">Srećan put</p><div class="f-bottom"><span>© ' + new Date().getFullYear() + ' Lutajući Kamiondžija. Probna prodavnica: artikli i cene su primeri.</span><span>Nazivi marki kamiona služe samo da označe za koji kamion je oprema. Nismo ovlašćeni zastupnik proizvođača.</span></div></div>';
 }
 
@@ -4882,6 +5207,7 @@ document.addEventListener('click', e => {
   const t = e.target;
   if (Konfig.click(t, e)) return;
   if (Garage.click(t)) return;
+  if (Vozila.click(t)) return;
   const add = t.closest('[data-add]');
   if (add) {
     const q = add.dataset.qtyFrom ? document.getElementById(add.dataset.qtyFrom) : null;
@@ -4934,6 +5260,7 @@ document.addEventListener('click', e => {
 document.addEventListener('input', e => {
   if (Konfig.input(e.target)) return;
   if (Garage.input(e.target)) return;
+  if (Vozila.input(e.target)) return;
   if (e.target.id === 'palQ') palRender();
 });
 document.addEventListener('change', e => {
