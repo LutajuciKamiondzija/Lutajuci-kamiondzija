@@ -951,24 +951,6 @@ fieldset.opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap
 .vz-top{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:26px}
 .vz-art{display:block;width:100%;height:auto;overflow:visible}
 .vz-art.big{width:min(520px,44vw);flex:none}
-.vz-art *{vector-effect:non-scaling-stroke}
-.vz-art .bo{fill:#e3e7ed}
-.vz-art .tr{fill:#b4bcc9}
-.vz-art .ch{fill:#59647a}
-.vz-art .ty{fill:#1c222e;stroke:#6b768c;stroke-width:1}
-.vz-art .ri{fill:#c9d0db}
-.vz-art .hu{fill:#59647a}
-.vz-art .gl{fill:#1a2130}
-.vz-art .gp{fill:#b7ccda}
-.vz-art .la{fill:var(--red)}
-.vz-art .hl{fill:#fff;stroke:#97a2b4;stroke-width:1}
-.vz-art .wo{fill:#bfa284;stroke:#0d1016;stroke-width:1}
-.vz-art .ca{fill:#aab3c2}
-.vz-art .sl{fill:#4a556e}
-.vz-art .ln,.vz-art .lnc{fill:none;stroke:#bcc4d0;stroke-width:1}
-.vz-art .ln2{fill:none;stroke:#97a2b4;stroke-width:1}
-.vz-art .st{fill:none;stroke:#7b879d;stroke-width:1.6;stroke-linecap:round}
-.vz-art .st2{fill:none;stroke:#59647a;stroke-width:1.2}
 .vz-tools{display:flex;gap:14px;align-items:center;margin-bottom:16px}
 .vz-seg{display:flex;flex:none;padding:4px;border-radius:999px;background:var(--asphalt);border:1px solid var(--line)}
 .vz-seg a{display:flex;align-items:center;height:44px;padding:0 20px;border-radius:999px;font-weight:600;color:var(--muted)}
@@ -981,13 +963,20 @@ fieldset.opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap
 .vz-chips .chip{height:44px;padding:0 16px}
 #vzOut{padding-top:18px}
 .vz-brands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.vz-brand{display:flex;flex-direction:column;justify-content:flex-end;min-height:128px;padding:20px 22px;border-radius:var(--r);background:var(--asphalt);border:1px solid var(--line);transition:border-color .25s,background .25s}
-.vz-brand:hover,.vz-tile:hover,.vz-row:hover{border-color:rgba(255,255,255,.3);background:var(--asphalt-2)}
+.vz-brand{display:flex;flex-direction:column;justify-content:flex-end;min-height:128px;padding:20px 22px;border-radius:var(--r);background:radial-gradient(95% 80% at 50% 36%,#434a5a,#1e222c 70%,#13161d);border:1px solid var(--line);transition:border-color .25s,background .25s}
+.vz-brand:hover,.vz-tile:hover,.vz-row:hover{border-color:rgba(255,255,255,.42)}
+.vz-row:hover{background:var(--asphalt-2)}
+.vz-brand .vz-art{height:150px;margin-bottom:16px}
+.vz-tiles.vz-cards{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.vz-card .vz-art{height:150px}
+@media (max-width:560px){.vz-brand .vz-art,.vz-card .vz-art{height:92px}.vz-tiles.vz-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.vz-card b{font-size:15.5px}.vz-brand .vz-art{margin-bottom:10px}}
+.vz-card b{display:block;font-weight:600;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.vz-card .vz-tag{display:inline-block;margin-top:8px}
 .vz-brand b{font-family:var(--display);font-weight:800;font-size:34px;line-height:1;text-transform:uppercase}
 .vz-brand small,.vz-row small,.vz-tile small{color:var(--muted);font-size:14.5px}
 .vz-brand small{margin-top:6px}
 .vz-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.vz-tile{display:flex;flex-direction:column;justify-content:space-between;gap:18px;padding:24px 20px 18px;border-radius:var(--r);background:var(--asphalt);border:1px solid var(--line);transition:border-color .25s,background .25s}
+.vz-tile{display:flex;flex-direction:column;justify-content:space-between;gap:18px;padding:22px 18px 18px;border-radius:var(--r);background:radial-gradient(95% 80% at 50% 36%,#434a5a,#1e222c 70%,#13161d);content-visibility:auto;contain-intrinsic-size:300px 230px;border:1px solid var(--line);transition:border-color .25s,background .25s}
 .vz-tile h2,.vz-tile h3{font-family:var(--display);font-weight:800;font-size:25px;line-height:1.05;text-transform:uppercase}
 .vz-brand,.vz-tile,.vz-tile span{min-width:0}
 .vz-brand b,.vz-tile h2,.vz-tile h3{overflow-wrap:anywhere}
@@ -1007,7 +996,7 @@ fieldset.opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap
 .vz-tag{flex:none;font-size:13px;font-weight:600;color:var(--ok);border:1px solid rgba(60,207,142,.4);border-radius:999px;padding:2px 9px}
 .vz-note{margin-top:34px;color:var(--muted);font-size:14.5px;max-width:78ch}
 .vz-hero{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;margin-bottom:70px}
-.vz-hero figure{margin:0;padding:40px 34px 18px;border-radius:var(--r);background:var(--asphalt);border:1px solid var(--line)}
+.vz-hero figure{margin:0;padding:34px 26px 16px;border-radius:var(--r);background:radial-gradient(85% 95% at 50% 42%,#4a5263,#20252f 68%,#13161d);border:1px solid var(--line)}
 .vz-hero figure .vz-art{max-height:260px}
 .vz-hero figcaption{margin-top:16px;color:var(--muted);font-size:14px}
 .vz-spec{margin:26px 0 30px}
@@ -1033,8 +1022,8 @@ fieldset.opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap
 .mv-eg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:20px;color:var(--muted);font-size:15px}
 .mv-eg .chip{height:44px}
 .mv-out{margin-top:44px}
-.mv-rig{display:flex;align-items:flex-end;gap:18px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--asphalt),#0a0c12);padding:44px 40px 0;overflow:hidden}
-.mv-rig .vz-art{max-height:300px}
+.mv-rig{display:flex;align-items:flex-end;gap:18px;border:1px solid var(--line);border-radius:var(--r);background:radial-gradient(85% 95% at 50% 42%,#4a5263,#20252f 68%,#13161d);padding:40px 34px 22px;overflow:hidden}
+.mv-rig .vz-art{max-height:min(420px,56vh)}
 .mv-rig span{display:block;min-width:0}
 .mv-rig+.mv-cap{margin:10px 0 0;font-size:14px;color:var(--dim)}
 .mv-name{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 24px;margin:0 0 20px}
@@ -1062,8 +1051,8 @@ fieldset.opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap
 .mv-warn svg.ui{margin-top:2px}
 .card-why{font-size:14px;line-height:1.4;color:#d6dbe4}
 .mv-home{padding:70px 0 40px}
-@media (max-width:900px){.mv-form{grid-template-columns:1fr;gap:12px}.mv-set{grid-template-columns:minmax(0,1fr)}.mv-sum{position:static;margin-top:16px}.mv-rig{padding:28px 18px 0}}
-@media (max-width:560px){.mv-box{padding:18px 16px}.mv-box .mv-two{grid-template-columns:minmax(0,1fr)}.mv-box legend{font-size:26px;margin-bottom:12px}.mv-rig{padding:22px 12px 0;gap:8px}.mv-row{grid-template-columns:26px 52px minmax(0,1fr);gap:4px 12px;padding:12px 0}.mv-row .art{width:52px;height:52px;grid-row:1/3;grid-column:2}.mv-row input{grid-row:1/3}.mv-row .p{grid-column:3}.mv-go .btn,.mv-more .btn,.mv-name .btn{width:100%}.mv-home{padding:56px 0 20px}.mv-out{margin-top:34px}.mv-set{margin-top:40px}.mv-sec{margin-top:52px}}
+@media (max-width:900px){.mv-form{grid-template-columns:1fr;gap:12px}.mv-set{grid-template-columns:minmax(0,1fr)}.mv-sum{position:static;margin-top:16px}.mv-rig{padding:26px 18px 16px}}
+@media (max-width:560px){.mv-box{padding:18px 16px}.mv-box .mv-two{grid-template-columns:minmax(0,1fr)}.mv-box legend{font-size:26px;margin-bottom:12px}.mv-rig{padding:20px 8px 12px;gap:8px}.mv-row{grid-template-columns:26px 52px minmax(0,1fr);gap:4px 12px;padding:12px 0}.mv-row .art{width:52px;height:52px;grid-row:1/3;grid-column:2}.mv-row input{grid-row:1/3}.mv-row .p{grid-column:3}.mv-go .btn,.mv-more .btn,.mv-name .btn{width:100%}.mv-home{padding:56px 0 20px}.mv-out{margin-top:34px}.mv-set{margin-top:40px}.mv-sec{margin-top:52px}}
 </style>
 </head>
 <body>
@@ -4999,6 +4988,548 @@ const Konfig = (() => {
 })();
 
 /* ---------- Kamioni i prikolice: katalog vozila sa evropskog tržišta ---------- */
+/* ---------- Bočni crteži vozila po stvarnim merama (1 jedinica = 1 cm, tlo je na y = 400) ---------- */
+const Crtez = (() => {
+  const R1 = n => Math.round(n * 10) / 10;
+  /* izlomljena linija sa zaobljenim uglovima: tačke [x, y, poluprečnik] */
+  const rp = (p, open) => {
+    const n = p.length; let d = '';
+    p.forEach(([x, y, r], i) => {
+      const c = i ? 'L' : 'M';
+      if (!r || (open && (!i || i === n - 1))) { d += c + R1(x) + ' ' + R1(y); return; }
+      const a = p[(i - 1 + n) % n], b = p[(i + 1) % n], da = Math.hypot(a[0] - x, a[1] - y) || 1, db = Math.hypot(b[0] - x, b[1] - y) || 1, k1 = Math.min(r, da * .5), k2 = Math.min(r, db * .5);
+      d += c + R1(x + (a[0] - x) / da * k1) + ' ' + R1(y + (a[1] - y) / da * k1) + 'Q' + R1(x) + ' ' + R1(y) + ' ' + R1(x + (b[0] - x) / db * k2) + ' ' + R1(y + (b[1] - y) / db * k2);
+    });
+    return d + (open ? '' : 'Z');
+  };
+  const pt = (d, fill, x = '') => '<path d="' + d + '" fill="' + fill + '"' + x + '/>';
+  const ln = (d, c, w = 1, x = '') => '<path d="' + d + '" fill="none" stroke="' + c + '" stroke-width="' + w + '"' + x + '/>';
+  const rc = (x, y, w, h, fill, r = 0, x2 = '') => '<rect x="' + R1(x) + '" y="' + R1(y) + '" width="' + R1(w) + '" height="' + R1(h) + '"' + (r ? ' rx="' + r + '"' : '') + ' fill="' + fill + '"' + x2 + '/>';
+  const ci = (x, y, r, fill, x2 = '') => '<circle cx="' + R1(x) + '" cy="' + R1(y) + '" r="' + R1(r) + '" fill="' + fill + '"' + x2 + '/>';
+  const u = id => 'url(#vz' + id + ')';
+  const K = '#15181e', K2 = '#23272f', K3 = '#343a45', SEAM = 'rgba(12,14,20,.62)', HI = 'rgba(255,255,255,.55)';
+
+  /* ---- zajedničke boje, prelivi i točkovi ---- */
+  const st = l => l.map(([o, c, a]) => '<stop offset="' + o + '" stop-color="' + c + '"' + (a === undefined ? '' : ' stop-opacity="' + a + '"') + '/>').join('');
+  const lg = (id, x1, y1, x2, y2, l, us) => '<linearGradient id="vz' + id + '" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"' + (us ? ' gradientUnits="userSpaceOnUse"' : '') + '>' + st(l) + '</linearGradient>';
+  const rg = (id, l, x = '') => '<radialGradient id="vz' + id + '"' + x + '>' + st(l) + '</radialGradient>';
+  const ring = (n, r, f) => { let s = ''; for (let i = 0; i < n; i++) { const a = i / n * 6.2832 - 1.5708; s += f(R1(Math.cos(a) * r), R1(Math.sin(a) * r), i / n * 360); } return s; };
+  const tyre = ci(0, 0, 100, u('Ty')) + '<circle r="97.6" fill="none" stroke="#050608" stroke-width="4.8" stroke-dasharray="4.6 2.2"/><circle r="91" fill="none" stroke="rgba(255,255,255,.10)" stroke-width="1.4"/><circle r="72" fill="none" stroke="rgba(255,255,255,.09)" stroke-width="1.6"/>';
+  const nuts = (n, r, s) => ring(n, r, (x, y) => ci(x, y, s, '#59616f') + ci(x - s * .2, y - s * .25, s * .72, '#eef1f5'));
+  const WHEELS =
+    '<g id="vzWf">' + tyre + ci(0, 0, 66, u('Rl')) + ci(0, 0, 61.5, '#1a1d24') + ci(0, 0, 59.5, u('Rd')) + ring(10, 46, (x, y, a) => '<g transform="translate(' + x + ' ' + y + ')">' + ci(0, 0, 7.6, '#8b94a3') + ci(0, .9, 6.7, '#0c0e13') + '</g>') +
+      ci(0, 0, 34, u('Rh')) + '<circle r="34" fill="none" stroke="rgba(20,24,32,.45)" stroke-width="1.2"/>' + nuts(10, 27, 3.5) + ci(0, 0, 18.5, u('Rl')) + ci(0, 0, 16, u('Rh')) + '<circle r="9" fill="none" stroke="rgba(20,24,32,.35)" stroke-width="1.2"/></g>' +
+    '<g id="vzWd">' + tyre + ci(0, 0, 66, u('Rl')) + ci(0, 0, 61.5, '#0d0f14') + ci(0, 0, 59.5, u('Rc')) + ring(10, 47, (x, y) => ci(x, y, 7, '#050608') + '<circle cx="' + x + '" cy="' + y + '" r="7" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1"/>') +
+      '<circle r="37" fill="none" stroke="rgba(0,0,0,.5)" stroke-width="2"/>' + nuts(10, 32, 3.4) + ci(0, 0, 25, '#14171d') + ci(0, 0, 23.5, u('Rk')) + ci(0, 0, 14, u('Rh')) + nuts(8, 18.6, 1.7) + '</g>' +
+    '<g id="vzWt">' + tyre + ci(0, 0, 66, u('Rl')) + ci(0, 0, 61.5, '#14171d') + ci(0, 0, 59.5, u('Rd')) + ring(10, 45, (x, y) => ci(x, y, 7.8, '#8b94a3') + ci(x, y + .8, 6.9, '#090b0f')) +
+      ci(0, 0, 33, u('Rh')) + nuts(10, 27.4, 3.4) + ci(0, 0, 20.5, '#2a2f39') + ci(0, 0, 19, u('Rk')) + ci(0, 0, 11, '#20242c') + '<circle r="19" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="1"/></g>';
+  const DEFS = '<defs>' +
+    rg('Ty', [[0, '#1b1e25'], [.68, '#15171c'], [.73, '#343944'], [.80, '#262a32'], [.9, '#1b1e24'], [.955, '#2b2f38'], [1, '#0b0c0f']]) +
+    lg('Rl', 0, 0, 0, 1, [[0, '#ffffff'], [.35, '#c3cad5'], [.55, '#7d8696'], [.8, '#dfe4eb'], [1, '#8f98a7']]) +
+    lg('Rd', .15, 0, .85, 1, [[0, '#f6f8fa'], [.3, '#cbd2dc'], [.52, '#9ba4b3'], [.72, '#d5dbe3'], [1, '#808a9a']]) +
+    lg('Rh', .2, 0, .8, 1, [[0, '#ffffff'], [.5, '#b9c1cd'], [1, '#7c8696']]) +
+    rg('Rc', [[0, '#2b303a'], [.55, '#4c5463'], [.86, '#a9b2c0'], [1, '#dde2e9']]) +
+    lg('Rk', 0, 0, 0, 1, [[0, '#8e97a6'], [.5, '#4b5362'], [1, '#262b35']]) +
+    /* lak: svaka marka ima svoju boju; zadnje dve boje su za zaslon iza kabine */
+    Object.entries({r: 'f2606b dd2f3f c61c2d ab1222 d23040 b81727 8d0d1b 560710 b8202f 3f060c', s: 'ffffff f3f5f8 e3e7ed ccd3dc eef1f5 d9dfe7 b0b9c6 7a8494 cdd4dd 5e6776', b: '7fa6dc 3f74bd 2d5ea6 234c8b 4677b9 2b5a9e 1b3c70 0f2447 2f5fa5 0c1c38',
+      g: 'b4bdcb 74808f 5d6777 4b5463 78838f 5a6473 39414e 1f242d 566071 191d25', t: '74b8a6 2f8a75 217662 18604f 3a917d 20705d 114538 08261f 217060 061c17', o: 'ffbd73 f28b2a de7413 c2600b ee8c33 cf6b10 944706 562803 d06f16 3f1d02', y: 'ffe08a f0bb2f dba31b be8a10 ecbb3f cc9616 8f6708 523a04 cb9820 3c2a03', n: '8fc4e4 3f92c4 2b7bad 1f6592 4c9ac8 2873a3 164b6f 0b2a40 2c78a8 082031'})
+      .map(([k, l]) => { const c = l.split(' ').map(x => '#' + x); return lg('P' + k, 0, 0, 0, 400, [0, .1, .3, .47, .5, .6, .76, 1].map((o, i) => [o, c[i]]), 1) + lg('Q' + k, 0, 0, 0, 400, [[0, c[8]], [1, c[9]]], 1); }).join('') +
+    lg('Sf', 0, 0, 1, 0, [[0, '#000', .3], [.05, '#000', .06], [.12, '#fff', .07], [.6, '#fff', 0], [.80, '#fff', .05], [.875, '#fff', .3], [.93, '#000', .02], [1, '#000', .42]]) +
+    lg('Gl', 0, 0, .25, 1, [[0, '#55657b'], [.28, '#2c3645'], [.62, '#161c26'], [1, '#0d1118']]) +
+    lg('Gw', 0, 0, 1, 0, [[0, '#121822'], [.5, '#31404f'], [.8, '#8fa4b8'], [1, '#3b4a5b']]) +
+    lg('Hl', 0, 0, 1, 1, [[0, '#ffffff'], [.4, '#bccadb'], [.7, '#6d7c90'], [1, '#e9eff6']]) +
+    lg('Ch', 0, 0, 0, 1, [[0, '#6b7484'], [.16, '#4a5260'], [.7, '#333944'], [1, '#1b1f26']]) +
+    lg('Pl', 0, 0, 0, 1, [[0, '#444b58'], [.25, '#2a2f38'], [1, '#14171c']]) +
+    lg('Tk', 0, 0, 0, 1, [[0, '#7f8a9a'], [.12, '#f4f6f9'], [.3, '#c4ccd7'], [.55, '#8792a2'], [.8, '#4f5968'], [1, '#2b323d']]) +
+    lg('Al', 0, 0, 0, 1, [[0, '#ffffff'], [.5, '#cfd6df'], [1, '#939dac']]) +
+    lg('Ga', 0, 0, 0, 1, [[0, '#c9d0d9'], [.5, '#98a2b0'], [1, '#5f6979']]) +
+    lg('Tk2', 0, 0, 1, 0, [[0, '#6d7788'], [.3, '#eef1f5'], [.6, '#a3adbb'], [1, '#424a58']]) +
+    lg('Ks', 0, 118, 0, 276, [[0, '#dfe4ea'], [.10, '#f7f9fb'], [.45, '#d3dae3'], [.64, '#bcc5d1'], [.67, '#e6eaf0'], [.80, '#c0c9d4'], [.93, '#7f8a9b'], [1, '#576172']], 1) +
+    lg('Kh', 0, 0, 1, 0, [[0, '#000', .22], [.05, '#fff', .12], [.12, '#000', 0], [.90, '#000', 0], [.965, '#fff', .22], [1, '#000', .3]]) +
+    '<linearGradient id="vzCu" x1="0" y1="0" x2="58" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">' + st([[0, '#000', .16], [.05, '#000', .02], [.16, '#fff', .5], [.34, '#000', .05], [.55, '#fff', .28], [.75, '#000', .06], [.9, '#fff', .1], [1, '#000', .16]]) + '</linearGradient>' +
+    lg('Fs', 0, 0, 0, 1, [[0, '#101828', 0], [1, '#101828', .26]]) +
+    lg('Wh', 0, 0, 0, 1, [[0, '#ffffff'], [.12, '#f1f4f7'], [.6, '#dce1e8'], [.9, '#c0c8d3'], [1, '#a3adbb']]) +
+    lg('Ta', 0, 0, 0, 1, [[0, '#8f99a8'], [.06, '#e6eaf0'], [.17, '#ffffff'], [.34, '#d3dae2'], [.52, '#9da7b6'], [.60, '#cdd4dd'], [.66, '#e4e8ee'], [.82, '#8c96a6'], [1, '#48515f']]) +
+    lg('Wo', 0, 0, 0, 1, [[0, '#7a5a3c'], [.2, '#c69b6d'], [.45, '#a5794e'], [.8, '#6b4a2f'], [1, '#3a2718']]) +
+    lg('Cb', 0, 0, 0, 1, [[0, '#3c77b8'], [.5, '#2a5c96'], [1, '#173a63']]) +
+    lg('Rd2', 0, 0, 0, 1, [[0, '#dd3141'], [.5, '#b81828'], [1, '#6d0b16']]) +
+    lg('Gr', 0, 0, 0, 1, [[0, '#4fa35c'], [.5, '#2f7d3e'], [1, '#174a22']]) +
+    lg('Or', 0, 0, 0, 1, [[0, '#ffb545'], [.5, '#ef8d16'], [1, '#a4560a']]) +
+    lg('Co', 0, 0, 1, 1, [[0, '#f4f6f9'], [.35, '#9aa4b3'], [.6, '#dfe4ea'], [1, '#6b7585']]) +
+    lg('Fl', 0, 0, 1, 0, [[0, '#000', .28], [.02, '#000', .04], [.06, '#fff', .16], [.12, '#fff', 0], [.9, '#fff', 0], [.965, '#fff', .16], [1, '#000', .2]]) +
+    rg('Sh', [[0, '#000', .75], [.6, '#000', .45], [1, '#000', 0]]) +
+    WHEELS + '</defs>';
+  const W = (id, x, r) => '<use href="#vzW' + id + '" transform="translate(' + R1(x) + ' ' + R1(400 - r) + ') scale(' + R1(r * 10) / 1000 + ')"/>';
+  const shadow = (a, b) => '<ellipse cx="' + R1((a + b) / 2) + '" cy="401" rx="' + R1((b - a) / 2 + 22) + '" ry="10" fill="' + u('Sh') + '"/>';
+  /* ---- kabina iznad motora ----
+     c.f  linija od dna branika preko vetrobrana i krova do zadnjeg ugla: [rastojanje od prednjeg kraja, visina, zaobljenje]
+     L dužina kabine, O prednji prepust, ws visina donje, wt gornje ivice vetrobrana, a0/a1 A stub dole i gore, dr zadnja ivica vrata */
+  function cab(c, F, col) {
+    const X = x => F - x, Y = h => 400 - h, q = l => l.map(([x, h, r]) => [X(x), Y(h), r]);
+    const r = c.r || 50.5, ra = c.ra || r + 13, hb = c.hb || 112, ax = X(c.O), ay = 400 - r, P = u('P' + col), L = c.L;
+    const at = h => { const l = c.f; for (let i = 1; i < l.length; i++) if (l[i][1] >= h && l[i - 1][1] <= h) { const t = (h - l[i - 1][1]) / ((l[i][1] - l[i - 1][1]) || 1); return l[i - 1][0] + (l[i][0] - l[i - 1][0]) * t; } return l[l.length - 1][0]; };
+    const reach = h => Math.sqrt(Math.max(0, ra * ra - (h - r) * (h - r)));
+    const fb = c.f[0][1], xb = ax + reach(fb + 6), xr = ax - reach(hb);
+    const front = c.f.concat([[L, hb, 5]]);
+    const out = rp(q(front), true) + 'L' + R1(xr) + ' ' + R1(Y(hb)) + 'A' + ra + ' ' + ra + ' 0 0 1 ' + R1(xb) + ' ' + R1(Y(fb + 6)) + 'V' + R1(Y(fb)) + 'Z';
+    const ws = c.ws, wt = c.wt, dh = c.dh || 150, dr = c.dr, sill = c.sl || ws - 8, sr = c.sr || sill + 2;
+    const ap = h => c.a0 + (c.a1 - c.a0) * (h - ws) / (wt - ws);
+    let s = '';
+    /* tamna unutrašnjost točka i šasija iza */
+    s += pt('M' + R1(ax - ra - 7) + ' ' + Y(44) + 'V' + Y(r + 14) + 'Q' + R1(ax - ra - 6) + ' ' + Y(hb + 6) + ' ' + R1(ax - ra + 16) + ' ' + Y(hb + 6) + 'H' + R1(xb + 6) + 'V' + Y(fb + 4) + 'H' + R1(ax) + 'L' + R1(ax - ra + 8) + ' ' + Y(44) + 'Z', '#0a0c10') + ln('M' + R1(ax - ra - 4) + ' ' + Y(42) + 'V' + Y(r + 14) + 'Q' + R1(ax - ra - 3) + ' ' + Y(hb + 2) + ' ' + R1(ax - ra + 18) + ' ' + Y(hb + 2), '#1f242c', 6);
+    s += pt(out, P) + pt(out, u('Sf'));
+    /* spojevi krova */
+    const rt = c.rt || wt + 9;
+    if (Math.max(...c.f.map(p => p[1])) - rt > 24) s += ln('M' + R1(X(at(rt) + 1)) + ' ' + Y(rt) + 'L' + R1(X(L - 4)) + ' ' + Y(rt + (c.ru || 3)), SEAM, 1.3) + ln('M' + R1(X(at(rt) + 1)) + ' ' + (Y(rt) + 1.5) + 'L' + R1(X(L - 4)) + ' ' + (Y(rt + (c.ru || 3)) + 1.5), 'rgba(255,255,255,.28)', .9);
+    /* vetrobran sa strane */
+    const g = [[at(ws) + .4, ws, 2], [at(ws + 12) + .3, ws + 12, 0], [at(wt) + .6, wt, 3], [ap(wt), wt, 4], [ap(ws - 3), ws - 3, 3]];
+    s += pt(rp(q(g)), '#0b0e14') + pt(rp(q([[at(ws) + 1.6, ws + 3, 2], [at(wt) + 1.8, wt - 2, 2], [ap(wt) - 2.4, wt - 2, 3], [ap(ws) - 2.2, ws + 3, 2]])), u('Gw'));
+    /* vrata: spoj i prozor */
+    const doorTop = wt + 4, d0 = c.d0 || ap(ws) + 1.5;
+    const door = [[d0, dh, 5], [ap(ws) + 1.2, ws, 14], [ap(wt) + 2, doorTop, 9], [dr, doorTop + 1, 7], [dr + (c.dl || 0), dh + 18, 10]];
+    const arcTo = !c.bon && dr >= c.O - 12;
+    const dd = arcTo ? rp(q(door), true) + 'L' + R1(X(dr)) + ' ' + R1(Y(Math.max(dh, r + Math.sqrt(Math.max(0, (ra + 9) * (ra + 9) - (dr - c.O) * (dr - c.O)))))) : rp(q(door.concat([[dr, dh, 5]])));
+    s += ln(dd + (arcTo ? 'M' + R1(X(d0)) + ' ' + Y(dh) + 'H' + R1(X(c.O - 30)) : ''), SEAM, 1.5) + ln(dd, 'rgba(255,255,255,.22)', .8, ' transform="translate(-1.4 .9)"');
+    const w0 = ap(sill) + 6, w1 = ap(wt) + 7, dip = c.dip || 0;
+    const win = dip ? [[w0, sill - dip, 5], [w1, wt - 2, 7], [dr - 6, wt - 1, 7], [dr - 5, sr, 7], [w0 + 34, sr - 1, 10], [w0 + 22, sill - dip, 8]] : [[w0, sill, 5], [w1, wt - 2, 7], [dr - 6, wt - 1, 7], [dr - 5, sr, 7]];
+    const wq = q(win), wd = rp(wq);
+    s += pt(wd, '#0a0c11', ' stroke="#0a0c11" stroke-width="4" stroke-linejoin="round"') + pt(wd, u('Gl'));
+    /* volan i sedište kroz staklo, pa odsjaj */
+    const sx = X(w1 + (dr - w1) * .62), sy = Y(sr);
+    s += '<g opacity=".55">' + pt('M' + R1(sx - 13) + ' ' + (sy - 1) + 'L' + R1(sx - 17) + ' ' + R1(sy - 38) + 'Q' + R1(sx - 17) + ' ' + R1(sy - 45) + ' ' + R1(sx - 11) + ' ' + R1(sy - 45) + 'Q' + R1(sx - 5) + ' ' + R1(sy - 45) + ' ' + R1(sx - 4) + ' ' + R1(sy - 38) + 'L' + R1(sx + 1) + ' ' + (sy - 1) + 'Z', '#07090d') + ln('M' + R1(X(w1 + 9)) + ' ' + (sy - 2) + 'L' + R1(X(w1 + 24)) + ' ' + (sy - 22), '#07090d', 3.4, ' stroke-linecap="round"') + '</g>';
+    const wx = X(dr - 6), ww = dr - 6 - w1;
+    s += pt('M' + R1(wx + ww * .10) + ' ' + (Y(sr) - 1) + 'L' + R1(wx + ww * .42) + ' ' + (Y(wt) + 3.5) + 'H' + R1(wx + ww * .64) + 'L' + R1(wx + ww * .34) + ' ' + (Y(sr) - 1) + 'Z', '#fff', ' opacity=".10"') + pt('M' + R1(wx + ww * .42) + ' ' + (Y(sr) - 1) + 'L' + R1(wx + ww * .71) + ' ' + (Y(wt) + 3.5) + 'H' + R1(wx + ww * .76) + 'L' + R1(wx + ww * .47) + ' ' + (Y(sr) - 1) + 'Z', '#fff', ' opacity=".07"');
+    if (c.qw) { const [x0, x1, h0, h1] = c.qw, p = rp(q([[x0, h0, 4], [x0, h1, 4], [x1, h1, 5], [x1, h0, 4]])); s += pt(p, u('Gl'), ' stroke="#0a0c11" stroke-width="3"'); }
+    if (c.rs) { const p = rp(q(c.rs.map(z => [z[0], z[1], 5]))); s += pt(p, u('Pl')) + ln(p, 'rgba(255,255,255,.18)', .9); for (let i = 1; i < 6; i++) s += ln('M' + R1(X(c.rs[3][0] + 2)) + ' ' + Y(c.rs[3][1] + i * 4) + 'H' + R1(X(c.rs[2][0] - 3)), 'rgba(0,0,0,.35)', 1); }
+    if (c.mg) { s += rc(X(L - 1), Y(c.mg + 4), L - 6, 7, '#0d0f14', 2) + rc(X(L - 1), Y(c.mg + 4), L - 6, 1.2, 'rgba(255,255,255,.2)') + rc(X(L - 6), Y(c.mg - 6), L - c.O - 34, c.mg - 122, u('Pl'), 4) + ln('M' + X(L - 12) + ' ' + Y(c.mg - 16) + 'h' + (L - c.O - 48) + 'M' + X(L - 12) + ' ' + Y(c.mg - 26) + 'h' + (L - c.O - 48), 'rgba(255,255,255,.12)', 1.4); }
+    /* linije karoserije i kvaka */
+    (c.cr || []).forEach(l => { const p = rp(q(l), true); s += ln(p, 'rgba(10,12,18,.30)', 1.6) + ln(p, 'rgba(255,255,255,.38)', 1.1, ' transform="translate(0 1.7)"'); });
+    s += rc(X(dr - 5), Y(sr - 13), 15, 4.6, '#0d1015', 2.2) + rc(X(dr - 5), Y(sr - 13), 15, 1.5, 'rgba(255,255,255,.35)', .8);
+    /* donja maska: stepenice, branik, far */
+    const bx = c.bx || 34, bh = c.bh || 138, a2 = c.O - reach(bh * .5 + fb * .5);
+    const R9 = ra + 8, tx = c.O - (c.tx || 34), sth = Math.min(dh - 5, r + Math.sqrt(R9 * R9 - Math.pow(c.O - tx, 2)) + 26), hx = r + Math.sqrt(R9 * R9 - Math.pow(c.O - tx, 2));
+    if (c.stp !== 0) { const sp = 'M' + R1(X(bx)) + ' ' + Y(fb + 3) + 'V' + R1(Y(sth)) + 'H' + R1(X(tx)) + 'V' + R1(Y(hx)) + 'A' + R9 + ' ' + R9 + ' 0 0 1 ' + R1(X(c.O - Math.sqrt(R9 * R9 - Math.pow(fb + 3 - r, 2)))) + ' ' + Y(fb + 3) + 'Z'; s += pt(sp, c.dk ? u('Pl') : P) + (c.dk ? '' : pt(sp, '#000', ' opacity=".10"')) + ln(sp, SEAM, 1.2);
+      const n = c.ns || 3, top = sth - 17, bot = fb + 13, dx = c.O - ra - 7; for (let i = 0; i < n; i++) { const h = bot + (top - bot) * i / (n - 1 || 1), hh = h + 5, xe = hh > r + R9 - 1 ? tx - 6 : Math.min(tx - 6, c.O - Math.sqrt(Math.max(0, R9 * R9 - (hh - r) * (hh - r))) - 6); s += rc(X(xe), Y(h + 9), xe - bx - 5, 10, '#0b0d12', 3) + rc(X(xe), Y(h + 1.2), xe - bx - 5, 2, '#8a94a4', 1); } }
+    const bum = [[bx - 1, fb, 3]].concat(c.f.filter(p => p[1] < bh - 2 && p[1] > fb + 1).map(p => p.slice()));
+    const bp = rp(q([[bx - 1, fb, 2], c.f[0]].concat(c.f.slice(1).filter(p => p[1] < bh - 1), [[at(bh) + .2, bh, 1], [bx - 1, bh, 4]])));
+    s += pt(bp, c.bk ? u('Pl') : P) + pt(bp, u('Sf')) + ln('M' + R1(X(bx - 1)) + ' ' + Y(fb) + 'V' + Y(bh) + 'H' + R1(X(at(bh))), SEAM, 1.3);
+    if (c.hl) { const hp = rp(q(c.hl)); s += pt(hp, '#10131a', ' stroke="#0c0e13" stroke-width="2.4"') + pt(hp, u('Hl')) + ln(hp, 'rgba(255,255,255,.5)', .8); const m = c.hl.reduce((t, p) => [t[0] + p[0] / c.hl.length, t[1] + p[1] / c.hl.length], [0, 0]); s += ci(X(m[0]), Y(m[1]), c.hr || 4.2, '#2b3442') + ci(X(m[0] - .8), Y(m[1] + 1), (c.hr || 4.2) * .55, '#e9f1fb'); }
+    if (c.fg) s += rc(X(c.fg[0] + 13), Y(c.fg[1] + 7), 12, 7, '#0e1117', 2.5) + rc(X(c.fg[0] + 11.5), Y(c.fg[1] + 5.6), 9, 4.4, '#c8d3e0', 2);
+    s += rc(xb - 4, Y(fb + 3.4), F - c.f[0][0] - xb + 2, 5.6, '#0d0f14', 2);
+    /* blatobran */
+    const arc = (rr, h0) => { const e = Math.sqrt(Math.max(0, rr * rr - (h0 - r) * (h0 - r))); return 'M' + R1(ax - e) + ' ' + R1(Y(h0)) + 'A' + R1(rr) + ' ' + R1(rr) + ' 0 0 1 ' + R1(ax + Math.sqrt(Math.max(0, rr * rr - (fb + 6 - r) * (fb + 6 - r)))) + ' ' + R1(Y(fb + 6)); };
+    s += ln(arc(ra + 2.6, hb - 2), c.af === 'p' ? P : '#1b1f26', 8) + ln(arc(ra + 6.4, hb), 'rgba(255,255,255,.28)', 1) + ln(arc(ra - 1.4, hb - 4), '#07080b', 2);
+    /* zadnji donji deo kabine: pregrada za alat */
+    if (L - dr > 40 && !c.mg && !c.bon) { const x0 = Math.max(dr + 8, c.O + ra * .56), h1 = Math.max(hb + 10, 122); if (L - x0 > 26) { const p = rp(q([[x0, h1, 4], [x0, h1 + 40, 4], [L - 7, h1 + 40, 4], [L - 6, h1, 4]])); s += ln(p, SEAM, 1.2) + ln(p, 'rgba(255,255,255,.2)', .8, ' transform="translate(-1 1)"') + rc(X(x0 + (L - x0) / 2 + 5), Y(h1 + 34), 10, 3, '#0d1015', 1.4); } }
+    /* crna ivica maske, vidi se sa strane */
+    if (c.gr || (!c.old && c.gr !== 0)) { const [g0, g1, gw] = c.gr || [bh + 5, ws - 20, 3.6], l = []; for (let h = g0; h <= g1 + .1; h += (g1 - g0) / 6) l.push([at(h) - .4, h, 0]); s += pt(rp(q(l.concat([[at(g1) + gw * .7, g1 - 2, 3], [at((g0 + g1) / 2) + gw, (g0 + g1) / 2, 6], [at(g0) + gw * .8, g0 + 2, 3]]))), u('Pl')); for (let h = g0 + 7; h < g1 - 4; h += 9) s += ln('M' + R1(X(at(h) + .5)) + ' ' + Y(h) + 'h' + R1(-gw * .7), 'rgba(255,255,255,.22)', 1.2); }
+    /* zaslon za sunce i ogledalo */
+    if (c.vs !== 0) { const v = Math.max(5, Math.min(15, Math.max(...c.f.map(z => z[1])) - wt - 9)), p = rp(q([[ap(wt) - 5, wt + 4, 2], [ap(wt) - 7, wt + v - 2, 4], [at(wt + v) + .5, wt + v + 1, 4], [at(wt) - 9, wt + 1, 3], [at(wt) - 11, wt - 8, 2], [at(wt) - 7, wt - 8, 2], [at(wt) + 1, wt + 1, 5]])); s += pt(p, '#0f1218') + pt(p, u('Gl'), ' opacity=".8"') + ln(rp(q([[ap(wt) - 7, wt + v - 2.6, 4], [at(wt + v) + .5, wt + v + .4, 4], [at(wt) - 9, wt + 1, 3], [at(wt) - 11, wt - 7, 2]]), true), 'rgba(255,255,255,.34)', 1); }
+    if (c.mr === 'c') s += pt(rp(q([[at(wt) - 13, wt - 13, 5], [at(wt) - 11, wt - 3, 4], [ap(wt) + 1, wt + 5, 3], [ap(wt) + 2, wt - 1, 3], [at(wt) - 2, wt - 12, 5]])), K2) + ln(rp(q([[at(wt) - 11, wt - 4, 3], [ap(wt) + 1, wt + 4, 3]]), true), 'rgba(255,255,255,.35)', 1);
+    else { const m = c.mr || [at(ws + 34) - 8, ws + 6, 17, 56], [mx, mh, mw, mt] = m;
+      s += ln('M' + R1(X(mx + mw * .6)) + ' ' + Y(mh + mt - 4) + 'L' + R1(X(ap(wt - 6) + 3)) + ' ' + Y(Math.min(wt, mh + mt + 4)) + 'M' + R1(X(mx + mw * .6)) + ' ' + Y(mh + 6) + 'L' + R1(X(ap(mh) + 3)) + ' ' + Y(mh + 1), '#0d1015', 4.2, ' stroke-linecap="round"');
+      const p = rp(q([[mx + 2, mh, 6], [mx, mh + mt * .6, 6], [mx + 3, mh + mt, 6], [mx + mw - 1, mh + mt, 6], [mx + mw, mh + mt * .5, 4], [mx + mw - 2, mh, 6]])); s += pt(p, c.mc ? P : u('Pl')) + ln(p, 'rgba(255,255,255,.18)', .9) + ln('M' + R1(X(mx + 2)) + ' ' + Y(mh + mt * .34) + 'H' + R1(X(mx + mw - 1)), 'rgba(0,0,0,.7)', 1.8) + ln('M' + R1(X(mx + 2)) + ' ' + (Y(mh + mt * .34) + 1.4) + 'H' + R1(X(mx + mw - 1)), 'rgba(255,255,255,.14)', .8) + ln('M' + R1(X(mx + mw * .72)) + ' ' + Y(mh + mt - 7) + 'V' + Y(mh + mt * .42), 'rgba(255,255,255,.17)', 2.4, ' stroke-linecap="round"'); }
+    /* poziciona svetla na krovu i na boku */
+    s += rc(X(Math.min(L - 12, c.O + ra * .2 + 40)), Y(hb + 6), 7, 3.4, '#ff9d2e', 1.5);
+    return s;
+  }
+  /* ---- mere i linije kabina ----
+     lo(): ista prednja strana, niži ravan krov (dnevna i obična spavaća kabina) */
+  const lo = (c, H, L, o = {}) => { const f = [], k = c.f.findIndex(p => p[1] >= c.wt - .5); c.f.slice(0, k + 1).forEach(p => f.push(p.slice())); const x = f[k][0]; f[k][2] = 5; const d = H - c.wt;
+    f.push([x + 5, c.wt + d * .45, 9], [x + 24, H - 3, 16], [x + 70, H, 20], [L - 7, H + 1, 8], [L - 1, H - (H - 112) * .55, 0]);
+    return Object.assign({}, c, {f, L, dr: Math.min(c.dr, L - 16), rs: 0, cr: (c.cr || []).map(l => l.map((p, i) => i === l.length - 1 ? [Math.min(p[0], L - 2), p[1], 0] : p)).filter(l => l[0][0] < L - 30)}, o); };
+  /* sh(): cela kabina niže ili više (visina poda) */
+  const sh = (c, d, o = {}) => { const m = p => [p[0], p[1] > 120 ? p[1] + d : p[1], p[2]]; return Object.assign({}, c, {f: c.f.map(m), ws: c.ws + d, wt: c.wt + d, dh: (c.dh || 150) + d, cr: (c.cr || []).map(l => l.map(p => [p[0], p[1] + d, p[2]]))}, c.mr && c.mr !== 'c' ? {mr: [c.mr[0], c.mr[1] + d, c.mr[2], c.mr[3]]} : {}, o); };
+  const CAB = {};
+  /* Mercedes-Benz */
+  CAB.m4 = {L: 228, O: 139.5, wb: 370, ws: 219, wt: 302, a0: 24, a1: 45, dr: 146, dh: 152, dip: 13, rt: 312, ru: 5, bx: 34, bh: 138,
+    f: [[11, 26, 3], [1, 33, 4], [1, 60, 10], [3, 106, 8], [1, 138, 3], [0, 164, 14], [3, 203, 10], [7, 220, 4], [27, 300, 3], [27, 322, 4], [37, 348, 16], [51, 369, 22], [80, 381, 24], [130, 386, 30], [219, 387, 7], [227, 170, 0]],
+    cr: [[[36, 206, 0], [120, 200, 30], [226, 194, 0]], [[150, 168, 0], [226, 176, 0]]],
+    hl: [[3, 92, 3], [3, 118, 4], [27, 130, 5], [31, 122, 4], [22, 92, 6]], fg: [8, 52]};
+  CAB.mp = Object.assign({}, CAB.m4, {L: 236, O: 147.5, wb: 400, a0: 32, a1: 56, dr: 154, bx: 40, mr: 'c',
+    f: [[16, 25, 6], [4, 31, 8], [0, 62, 24], [2, 118, 26], [4, 166, 22], [9, 206, 14], [14, 224, 6], [38, 302, 4], [38, 322, 5], [48, 349, 18], [64, 371, 24], [96, 384, 28], [146, 389, 30], [227, 390, 7], [235, 170, 0]],
+    cr: [[[42, 206, 0], [130, 200, 30], [234, 194, 0]]], hl: [[4, 78, 4], [3, 128, 5], [13, 134, 4], [17, 104, 6], [34, 96, 4], [30, 82, 5]], fg: 0});
+  CAB.a1 = {L: 225, O: 141, wb: 360, ws: 219, wt: 299, a0: 28, a1: 53, dr: 146, dh: 142, dip: 10, rt: 309, ru: 4, bx: 36, bh: 130, ns: 3,
+    f: [[13, 28, 5], [2, 35, 7], [0, 62, 14], [4, 98, 14], [5, 134, 12], [3, 172, 16], [5, 205, 10], [10, 220, 5], [35, 298, 4], [35, 318, 5], [44, 345, 20], [59, 367, 26], [90, 381, 28], [138, 388, 30], [215, 390, 9], [224, 170, 0]],
+    cr: [[[38, 196, 0], [224, 196, 0]], [[36, 160, 0], [100, 158, 20], [146, 160, 0]]], hl: [[4, 70, 6], [5, 104, 8], [22, 108, 10], [32, 88, 10], [26, 68, 8]], hr: 6, fg: [8, 46]};
+  CAB.sk = {old: 1, L: 214, O: 143, wb: 350, ws: 205, wt: 285, a0: 20, a1: 40, dr: 140, dh: 128, dip: 0, sl: 200, rt: 295, bx: 40, bh: 100, bk: 1, ns: 3, r: 52,
+    f: [[7, 34, 3], [0, 40, 4], [0, 72, 5], [5, 78, 3], [5, 100, 2], [5, 150, 4], [6, 196, 5], [10, 206, 4], [28, 285, 4], [30, 302, 5], [40, 334, 14], [60, 352, 18], [100, 360, 24], [206, 363, 8], [213, 170, 0]],
+    cr: [[[22, 178, 0], [213, 178, 0]], [[22, 150, 0], [213, 150, 0]]], hl: [[1, 48, 2], [1, 66, 2], [30, 66, 3], [30, 48, 3]], qw: [160, 196, 214, 270], vs: 0};
+  /* MAN */
+  CAB.tg = {L: 228, O: 147.5, wb: 360, ws: 224, wt: 303, a0: 24, a1: 46, dr: 152, dh: 146, dip: 0, sl: 215, sr: 219, rt: 314, bx: 36, bh: 140,
+    f: [[9, 29, 3], [1, 36, 4], [0, 68, 8], [3, 74, 4], [3, 128, 8], [2, 206, 8], [7, 225, 5], [28, 302, 3], [30, 326, 5], [40, 354, 18], [58, 374, 22], [96, 383, 26], [220, 386, 7], [227, 170, 0]],
+    cr: [[[26, 200, 0], [227, 200, 0]], [[156, 152, 0], [227, 152, 0]]], hl: [[2, 78, 4], [3, 120, 5], [18, 126, 6], [32, 118, 5], [32, 84, 8], [20, 78, 6]], hr: 5.5, fg: [7, 48]};
+  CAB.tn = Object.assign({}, CAB.tg, {ws: 222, wt: 304, a0: 25, a1: 48, dip: 11, sl: 0, sr: 0, bh: 150,
+    f: [[10, 27, 3], [1, 34, 4], [0, 66, 12], [2, 104, 10], [0, 150, 10], [2, 203, 10], [7, 223, 5], [28, 303, 3], [30, 328, 6], [42, 357, 18], [62, 379, 24], [104, 390, 30], [219, 393, 8], [227, 170, 0]],
+    cr: [[[36, 204, 0], [140, 196, 40], [227, 204, 0]], [[156, 158, 0], [227, 168, 0]]], hl: [[3, 88, 3], [2, 110, 4], [20, 134, 6], [33, 138, 4], [33, 118, 5], [16, 92, 6]], hr: 3.8, fg: [8, 50]});
+  CAB.f9 = {old: 1, L: 220, O: 140, wb: 350, ws: 214, wt: 293, a0: 22, a1: 46, dr: 142, dh: 134, dip: 0, sl: 206, rt: 303, bx: 38, bh: 104, bk: 1, r: 52,
+    f: [[8, 32, 3], [0, 38, 4], [0, 74, 5], [6, 80, 3], [6, 104, 2], [6, 160, 5], [7, 204, 6], [11, 215, 4], [34, 293, 4], [36, 312, 5], [48, 342, 18], [70, 360, 22], [110, 367, 26], [212, 370, 8], [219, 170, 0]],
+    cr: [[[24, 186, 0], [219, 186, 0]], [[24, 152, 0], [219, 152, 0]]], hl: [[1, 48, 2], [1, 68, 2], [30, 68, 3], [30, 48, 3]], qw: [160, 202, 220, 276]};
+  /* Scania */
+  CAB.sn = {L: 226, O: 146, wb: 375, ws: 223, wt: 300, a0: 26, a1: 44, dr: 150, dh: 146, dip: 12, rt: 312, bx: 38, bh: 146,
+    f: [[12, 27, 3], [2, 34, 4], [0, 62, 12], [1, 112, 8], [0, 152, 8], [2, 206, 8], [7, 224, 4], [24, 299, 3], [27, 322, 5], [43, 349, 18], [72, 369, 26], [124, 379, 34], [216, 383, 9], [225, 170, 0]],
+    cr: [[[40, 208, 0], [110, 204, 20], [225, 206, 0]], [[154, 160, 0], [225, 166, 0]]], hl: [[2, 98, 3], [2, 126, 4], [16, 142, 5], [35, 144, 4], [31, 118, 8], [18, 100, 6]], hr: 4.4, fg: [8, 52]};
+  CAB.ss = Object.assign({}, CAB.sn, {ws: 228, wt: 306, dh: 158, rt: 318, bh: 150, ns: 4, dr: 150,
+    f: [[12, 27, 3], [2, 34, 4], [0, 62, 12], [1, 112, 8], [0, 156, 8], [2, 211, 8], [7, 229, 4], [24, 305, 3], [27, 328, 5], [43, 356, 18], [72, 376, 26], [124, 387, 34], [216, 391, 9], [225, 170, 0]],
+    cr: [[[40, 213, 0], [110, 209, 20], [225, 211, 0]], [[154, 166, 0], [225, 172, 0]]]});
+  CAB.sr = {L: 226, O: 146, wb: 370, ws: 221, wt: 296, a0: 28, a1: 48, dr: 148, dh: 140, dip: 6, rt: 306, bx: 38, bh: 132,
+    f: [[14, 29, 4], [2, 37, 6], [0, 66, 14], [3, 108, 12], [3, 150, 12], [4, 204, 10], [9, 222, 5], [30, 295, 4], [32, 316, 6], [45, 346, 20], [72, 369, 28], [126, 382, 34], [216, 387, 10], [225, 170, 0]],
+    cr: [[[40, 200, 0], [225, 202, 0]], [[152, 156, 0], [225, 158, 0]]], hl: [[3, 74, 5], [3, 112, 6], [20, 120, 8], [34, 108, 8], [30, 78, 9]], hr: 5.6, fg: [8, 48]};
+  CAB.s4 = Object.assign({}, CAB.sr, {L: 224, dip: 0, sl: 213,
+    f: [[15, 30, 5], [2, 38, 8], [0, 68, 18], [5, 104, 16], [6, 150, 14], [6, 200, 12], [11, 219, 6], [33, 294, 5], [36, 312, 8], [50, 342, 24], [80, 364, 30], [130, 376, 34], [213, 381, 12], [223, 170, 0]], ws: 219, wt: 294,
+    a0: 30, a1: 51, hl: [[4, 72, 6], [5, 100, 8], [26, 104, 8], [33, 90, 8], [30, 70, 7]], qw: 0});
+  CAB.s3 = {old: 1, L: 206, O: 138, wb: 360, ws: 208, wt: 286, a0: 21, a1: 41, dr: 138, dh: 128, dip: 0, sl: 203, rt: 296, bx: 38, bh: 96, bk: 1, r: 52,
+    f: [[7, 34, 3], [0, 40, 4], [0, 66, 6], [6, 72, 3], [6, 96, 2], [6, 150, 5], [7, 198, 6], [11, 209, 4], [29, 286, 4], [32, 300, 6], [46, 328, 18], [74, 346, 22], [112, 353, 26], [198, 356, 9], [205, 170, 0]],
+    cr: [[[23, 180, 0], [205, 180, 0]], [[23, 146, 0], [205, 146, 0]]], hl: [[6, 76, 2], [6, 94, 2], [30, 94, 3], [30, 76, 3]], qw: [156, 188, 214, 268], vs: 0};
+  /* Volvo */
+  CAB.h4 = {L: 227, O: 137.5, wb: 380, ws: 229, wt: 303, a0: 35, a1: 45, dr: 137, dh: 162, dip: 14, rt: 311, ru: 2, bx: 33, bh: 126, dk: 1, r: 52,
+    f: [[7, 25, 3], [1, 33, 4], [0, 62, 10], [2, 126, 5], [1, 132, 3], [1, 200, 14], [6, 230, 6], [20, 302, 3], [33, 343, 12], [46, 356, 12], [86, 377, 28], [132, 391, 20], [219, 394, 5], [226, 170, 0]],
+    cr: [[[142, 160, 0], [226, 184, 0]], [[36, 214, 0], [226, 222, 0]]], hl: [[2, 100, 3], [2, 123, 3], [12, 126, 3], [28, 122, 5], [18, 110, 5], [12, 100, 5]], hr: 3.6, fg: [7, 66], rs: [[132, 389], [221, 393], [221, 366], [146, 366]]};
+  CAB.h5 = Object.assign({}, CAB.h4, {hl: [[1, 112, 3], [1, 148, 3], [9, 150, 3], [13, 128, 5], [28, 122, 5], [24, 112, 5]], bh: 130});
+  CAB.ha = Object.assign({}, CAB.h5, {L: 243, O: 153.5, a0: 48, a1: 61, dr: 153, bx: 46, mr: 'c',
+    f: [[14, 25, 6], [3, 32, 8], [0, 64, 24], [1, 124, 24], [5, 170, 26], [12, 208, 18], [19, 230, 6], [36, 303, 4], [48, 343, 12], [62, 357, 14], [102, 378, 28], [148, 391, 20], [235, 394, 5], [242, 170, 0]],
+    cr: [[[158, 160, 0], [242, 184, 0]], [[49, 214, 0], [242, 222, 0]]], hl: [[3, 100, 4], [2, 136, 4], [12, 139, 4], [18, 120, 6], [38, 113, 5], [34, 102, 5]], rs: [[148, 389], [237, 393], [237, 366], [162, 366]], fg: [10, 62]});
+  CAB.h3 = {L: 225, O: 138, wb: 370, ws: 220, wt: 298, a0: 34, a1: 60, dr: 142, dh: 148, dip: 8, rt: 308, bx: 36, bh: 130, dk: 0, r: 51,
+    f: [[13, 28, 5], [2, 35, 6], [0, 62, 14], [4, 110, 14], [6, 160, 14], [8, 204, 10], [14, 221, 5], [42, 297, 4], [44, 316, 6], [58, 346, 20], [88, 370, 28], [140, 384, 32], [216, 388, 10], [224, 170, 0]],
+    cr: [[[38, 202, 0], [224, 206, 0]], [[148, 160, 0], [224, 164, 0]]], hl: [[4, 84, 4], [5, 122, 6], [20, 124, 8], [32, 104, 9], [24, 82, 8]], hr: 5, fg: [8, 50]};
+  CAB.h1 = Object.assign({}, CAB.h3, {dip: 0, sl: 212, hl: [[4, 78, 3], [5, 104, 4], [30, 106, 5], [32, 80, 5]], hr: 6.5, cr: [[[38, 196, 0], [224, 196, 0]]], f: CAB.h3.f.map((p, i) => i > 9 && i < 13 ? [p[0], p[1] - 8, p[2]] : p)});
+  CAB.f1 = {old: 1, L: 208, O: 134, wb: 360, ws: 206, wt: 284, a0: 20, a1: 40, dr: 134, dh: 126, dip: 0, sl: 201, rt: 292, bx: 38, bh: 92, bk: 1, r: 52,
+    f: [[6, 34, 3], [0, 40, 4], [0, 66, 5], [6, 70, 3], [6, 92, 2], [6, 150, 4], [7, 197, 5], [11, 207, 4], [28, 284, 4], [30, 296, 5], [38, 330, 12], [54, 348, 16], [84, 354, 22], [200, 357, 8], [207, 170, 0]],
+    cr: [[[22, 184, 0], [207, 184, 0]], [[22, 150, 0], [207, 150, 0]]], hl: [[1, 46, 2], [1, 63, 2], [30, 63, 3], [30, 46, 3]], qw: [152, 190, 214, 268], vs: 0};
+  CAB.fm = {L: 220, O: 138, wb: 370, ws: 199, wt: 277, a0: 28, a1: 47, dr: 138, dh: 132, dip: 12, rt: 286, bx: 34, bh: 124, r: 51,
+    f: [[10, 27, 3], [1, 35, 4], [0, 62, 10], [2, 118, 8], [2, 160, 10], [3, 184, 10], [8, 200, 5], [27, 276, 3], [30, 296, 6], [44, 322, 18], [74, 338, 24], [120, 345, 28], [211, 348, 9], [219, 170, 0]],
+    cr: [[[36, 184, 0], [219, 190, 0]]], hl: [[2, 88, 3], [2, 116, 3], [12, 120, 3], [30, 110, 6], [18, 94, 6]], hr: 4, fg: [7, 52]};
+  /* DAF */
+  CAB.d9 = {L: 226, O: 138, wb: 380, ws: 222, wt: 299, a0: 25, a1: 45, dr: 144, dh: 142, dip: 0, sl: 213, rt: 308, bx: 36, bh: 130,
+    f: [[10, 29, 4], [1, 36, 5], [0, 66, 10], [3, 104, 8], [3, 160, 8], [4, 206, 8], [9, 223, 5], [29, 298, 4], [31, 318, 6], [46, 346, 20], [76, 366, 26], [126, 376, 32], [217, 380, 9], [225, 170, 0]],
+    cr: [[[27, 200, 0], [225, 200, 0]], [[150, 156, 0], [225, 156, 0]]], hl: [[3, 78, 4], [3, 112, 5], [24, 118, 7], [33, 108, 6], [33, 84, 7]], hr: 5.4, fg: [8, 48]};
+  CAB.xf = {L: 236, O: 153.5, wb: 400, ws: 226, wt: 303, a0: 40, a1: 62, dr: 160, dh: 150, dip: 24, rt: 313, bx: 44, bh: 140,
+    f: [[17, 25, 5], [4, 32, 7], [0, 62, 20], [2, 116, 20], [5, 164, 18], [10, 206, 14], [17, 227, 6], [40, 302, 4], [43, 322, 6], [60, 349, 20], [92, 367, 28], [142, 377, 32], [228, 380, 8], [235, 170, 0]],
+    cr: [[[52, 206, 0], [150, 194, 40], [235, 200, 0]], [[166, 162, 0], [235, 170, 0]]], hl: [[3, 96, 4], [3, 118, 5], [20, 132, 6], [40, 136, 5], [38, 122, 6], [18, 100, 7]], hr: 3.8, fg: [12, 52], mr: 'c'};
+  CAB.xg = Object.assign({}, CAB.xf, {L: 269, f: CAB.xf.f.slice(0, 12).concat([[261, 383, 8], [268, 170, 0]]), cr: [[[52, 206, 0], [150, 194, 40], [268, 202, 0]], [[166, 162, 0], [268, 172, 0]]], qw: [178, 226, 232, 286]});
+  CAB.xp = Object.assign({}, CAB.xg, {f: CAB.xf.f.slice(0, 8).concat([[44, 326, 6], [62, 360, 22], [96, 383, 30], [146, 394, 32], [261, 397, 8], [268, 170, 0]])});
+  CAB.cf = {L: 214, O: 138, wb: 380, ws: 201, wt: 279, a0: 24, a1: 44, dr: 138, dh: 128, dip: 0, sl: 193, rt: 288, bx: 36, bh: 122,
+    f: [[10, 29, 4], [1, 36, 5], [0, 64, 10], [3, 100, 8], [3, 150, 8], [4, 186, 8], [9, 202, 5], [29, 278, 4], [32, 296, 6], [46, 322, 18], [74, 338, 24], [118, 346, 28], [205, 349, 9], [213, 170, 0]],
+    cr: [[[27, 180, 0], [213, 180, 0]]], hl: [[3, 74, 4], [3, 104, 5], [24, 110, 7], [33, 100, 6], [32, 80, 7]], hr: 5, fg: [8, 46]};
+  /* Renault Trucks */
+  CAB.rt = {L: 225, O: 136.5, wb: 380, ws: 222, wt: 300, a0: 36, a1: 60, dr: 142, dh: 146, dip: 10, rt: 311, bx: 34, bh: 136, r: 51,
+    f: [[14, 26, 3], [3, 33, 4], [0, 60, 10], [4, 108, 8], [6, 152, 8], [10, 206, 8], [16, 223, 5], [42, 299, 3], [45, 320, 5], [57, 350, 16], [84, 376, 26], [132, 390, 30], [214, 394, 8], [224, 170, 0]],
+    cr: [[[38, 204, 0], [140, 192, 30], [224, 198, 0]], [[148, 160, 0], [224, 150, 0]]], hl: [[3, 94, 2], [5, 130, 3], [18, 134, 3], [15, 116, 3], [31, 112, 4], [28, 98, 4]], hr: 3.8, fg: [8, 50]};
+  CAB.pr = {L: 206, O: 138, wb: 370, ws: 206, wt: 285, a0: 26, a1: 50, dr: 140, dh: 130, dip: 0, sl: 197, rt: 294, bx: 36, bh: 122, r: 51,
+    f: [[13, 29, 5], [2, 37, 6], [0, 64, 14], [4, 104, 12], [5, 150, 12], [6, 190, 10], [11, 207, 5], [36, 284, 5], [40, 302, 8], [56, 330, 22], [86, 350, 28], [128, 359, 30], [197, 362, 10], [205, 170, 0]],
+    cr: [[[30, 184, 0], [205, 184, 0]]], hl: [[4, 72, 5], [5, 106, 6], [20, 112, 9], [33, 96, 8], [28, 72, 8]], hr: 5.4, fg: [8, 46]};
+  CAB.mg = {L: 224, O: 138, wb: 390, ws: 232, wt: 327, a0: 20, a1: 33, dr: 118, dh: 176, dip: 0, sl: 225, rt: 337, bx: 40, bh: 150, r: 52, ns: 4, mg: 162,
+    f: [[9, 28, 3], [1, 35, 4], [0, 88, 6], [5, 94, 3], [5, 150, 4], [6, 162, 3], [2, 168, 3], [3, 222, 6], [6, 233, 4], [15, 326, 3], [17, 344, 6], [26, 364, 14], [48, 374, 18], [90, 377, 24], [217, 378, 9], [223, 240, 0]],
+    cr: [[[22, 212, 0], [223, 212, 0]]], hl: [[1, 58, 3], [1, 82, 3], [32, 84, 5], [34, 60, 5]], hr: 6, qw: [152, 196, 236, 290]};
+  CAB.mj = Object.assign({}, CAB.f9, {L: 212, O: 136, f: [[7, 33, 3], [0, 39, 4], [0, 70, 5], [6, 76, 3], [6, 104, 2], [7, 160, 5], [8, 200, 6], [12, 211, 4], [38, 290, 5], [41, 304, 6], [56, 326, 18], [84, 338, 22], [120, 342, 26], [204, 344, 9], [211, 170, 0]], ws: 210, wt: 290, a0: 24, a1: 51, qw: [158, 194, 216, 270]});
+  /* Iveco */
+  CAB.st = {L: 226, O: 141, wb: 380, ws: 218, wt: 299, a0: 30, a1: 55, dr: 148, dh: 142, dip: 9, rt: 309, bx: 36, bh: 132,
+    f: [[12, 28, 4], [2, 36, 5], [0, 64, 12], [3, 106, 10], [4, 150, 10], [5, 202, 10], [10, 219, 5], [36, 298, 4], [38, 318, 6], [54, 346, 20], [84, 365, 28], [130, 375, 32], [217, 378, 9], [225, 170, 0]],
+    cr: [[[38, 200, 0], [225, 204, 0]], [[152, 158, 0], [225, 162, 0]]], hl: [[4, 80, 4], [4, 112, 6], [22, 122, 9], [33, 112, 6], [28, 82, 9]], hr: 5, fg: [8, 48]};
+  CAB.hw = Object.assign({}, CAB.st, {hl: [[4, 88, 3], [3, 112, 4], [22, 126, 6], [34, 126, 4], [30, 108, 7], [18, 90, 6]], hr: 4, cr: [[[38, 204, 0], [140, 198, 30], [225, 206, 0]], [[152, 154, 0], [225, 164, 0]]]});
+  CAB.sw = {L: 226, O: 141, wb: 380, ws: 222, wt: 303, a0: 27, a1: 49, dr: 147, dh: 146, dip: 12, rt: 313, bx: 36, bh: 142,
+    f: [[11, 26, 3], [2, 34, 4], [0, 62, 10], [3, 110, 8], [2, 150, 8], [3, 205, 10], [8, 223, 5], [30, 302, 3], [32, 324, 6], [46, 353, 18], [74, 374, 26], [124, 385, 32], [217, 389, 8], [225, 170, 0]],
+    cr: [[[38, 208, 0], [146, 198, 30], [225, 206, 0]], [[152, 154, 0], [225, 164, 0]]], hl: [[3, 98, 3], [2, 126, 4], [13, 138, 4], [18, 122, 5], [33, 118, 4], [28, 100, 6]], hr: 3.8, fg: [8, 52]};
+  CAB.es = {L: 222, O: 140, wb: 370, ws: 216, wt: 296, a0: 26, a1: 50, dr: 144, dh: 138, dip: 0, sl: 208, rt: 306, bx: 36, bh: 122, r: 51,
+    f: [[11, 30, 4], [1, 38, 6], [0, 68, 10], [5, 74, 4], [5, 122, 8], [6, 160, 8], [7, 202, 8], [12, 217, 5], [36, 295, 4], [38, 314, 6], [54, 344, 20], [84, 362, 26], [128, 370, 30], [213, 373, 9], [221, 170, 0]],
+    cr: [[[29, 194, 0], [221, 194, 0]], [[150, 154, 0], [221, 154, 0]]], hl: [[5, 82, 3], [5, 110, 4], [30, 110, 5], [32, 84, 5]], hr: 5.6, fg: [7, 48]};
+  CAB.tu = Object.assign({}, CAB.f1, {L: 214, O: 138, dr: 138, f: [[6, 34, 3], [0, 40, 4], [0, 72, 5], [6, 78, 3], [6, 104, 2], [7, 150, 4], [8, 197, 5], [12, 207, 4], [30, 284, 4], [32, 298, 5], [44, 330, 14], [66, 346, 18], [100, 352, 22], [206, 355, 8], [213, 170, 0]], bh: 104, hl: [[6, 82, 2], [6, 100, 2], [32, 100, 3], [32, 82, 3]], qw: [156, 196, 214, 268]});
+  /* Ford Trucks */
+  CAB.fx = {L: 235, O: 145, wb: 360, ws: 222, wt: 303, a0: 28, a1: 50, dr: 150, dh: 146, dip: 12, rt: 313, bx: 37, bh: 146,
+    f: [[11, 27, 3], [2, 34, 4], [0, 64, 12], [3, 110, 10], [2, 152, 8], [3, 204, 10], [8, 223, 5], [30, 302, 3], [32, 326, 6], [46, 356, 18], [74, 377, 26], [124, 388, 32], [226, 391, 8], [234, 170, 0]],
+    cr: [[[39, 206, 0], [150, 196, 40], [234, 208, 0]], [[156, 160, 0], [234, 172, 0]]], hl: [[3, 100, 3], [2, 122, 4], [18, 140, 6], [34, 142, 4], [34, 126, 5], [16, 104, 6]], hr: 4, fg: [8, 54]};
+  CAB.cg = {L: 176, O: 145, wb: 360, ws: 194, wt: 272, a0: 26, a1: 46, dr: 128, dh: 122, dip: 8, rt: 282, bx: 38, bh: 116, r: 51,
+    f: [[9, 31, 4], [1, 39, 5], [0, 70, 8], [4, 76, 4], [5, 116, 6], [7, 150, 8], [9, 182, 8], [13, 195, 4], [33, 272, 4], [40, 284, 8]], cr: [[[28, 172, 0], [175, 172, 0]]], hl: [[4, 80, 3], [5, 108, 4], [28, 110, 5], [33, 84, 6]], hr: 5};
+  CAB.tc = Object.assign({}, CAB.f9, {L: 212, O: 142, ws: 226, wt: 304, dh: 152, sl: 219, f: [[6, 36, 3], [0, 42, 3], [0, 76, 4], [6, 80, 3], [6, 120, 2], [7, 180, 4], [8, 216, 4], [12, 227, 3], [26, 304, 4], [30, 318, 5], [44, 332, 10], [80, 337, 16], [130, 338, 20], [205, 339, 8], [211, 180, 0]], a0: 20, a1: 37, bh: 118, rt: 330, ns: 4, qw: [158, 194, 234, 286], cr: [[[22, 200, 0], [211, 200, 0]], [[22, 166, 0], [211, 166, 0]]]});
+  /* manja klasa i stari kratki tipovi */
+  CAB.lf = {L: 168, O: 128, wb: 390, ws: 182, wt: 259, a0: 26, a1: 48, dr: 128, dh: 112, dip: 10, rt: 268, bx: 34, bh: 112, r: 46, hb: 104, ns: 2,
+    f: [[11, 30, 4], [1, 38, 5], [0, 62, 10], [3, 98, 8], [4, 140, 10], [6, 168, 8], [11, 183, 4], [35, 259, 4], [42, 270, 8]], cr: [[[28, 160, 0], [167, 162, 0]]], hl: [[4, 72, 4], [4, 100, 5], [20, 106, 7], [31, 92, 7], [26, 72, 7]], hr: 4.6, fg: [7, 46]};
+  CAB.fp = {old: 1, L: 166, O: 138, wb: 380, ws: 196, wt: 270, a0: 18, a1: 34, dr: 124, dh: 120, dip: 0, sl: 191, rt: 278, bx: 38, bh: 98, bk: 1, r: 54, ns: 2,
+    f: [[6, 38, 3], [0, 44, 3], [0, 74, 4], [6, 78, 2], [6, 98, 2], [6, 150, 4], [7, 188, 4], [10, 197, 3], [24, 270, 5], [30, 282, 8]], cr: [[[20, 174, 0], [165, 174, 0]], [[20, 146, 0], [165, 146, 0]]], hl: [[1, 50, 2], [1, 69, 2], [28, 69, 3], [28, 50, 3]], vs: 0};
+  const day = (c, H, L = c.L, o) => { const k = Object.assign({}, c); return lo(k, H, L, o); };
+  CAB.lf = day(CAB.lf, 280); CAB.fp = day(CAB.fp, 292); CAB.cg = day(CAB.cg, 296, 178);
+  /* skaliranje kabine za kombi klasu */
+  const sc = (c, k, o = {}) => { const r = Object.assign({}, c), S = p => p.map((v, i) => R1(v * k)); ['f', 'hl'].forEach(n => { if (c[n]) r[n] = c[n].map(S); }); r.cr = (c.cr || []).map(l => l.map(S)); ['fg', 'qw'].forEach(n => { if (c[n]) r[n] = S(c[n]); }); ['L', 'O', 'ws', 'wt', 'a0', 'a1', 'dr', 'dh', 'dip', 'rt', 'bx', 'bh', 'r', 'hb', 'sl', 'sr', 'hr', 'ra'].forEach(n => { if (c[n]) r[n] = R1(c[n] * k); }); return Object.assign(r, o); };
+  /* niskopodna komunalna kabina */
+  CAB.ec = {L: 196, O: 150, wb: 390, ws: 124, wt: 264, a0: 14, a1: 40, dr: 78, dh: 42, sl: 150, dip: 0, bon: 1, stp: 0, rt: 274, bx: 18, bh: 62, r: 50.5, d0: 19, gr: 0, hh: 118, mr: [2, 176, 15, 62],
+    f: [[11, 26, 4], [1, 34, 5], [0, 62, 10], [1, 108, 10], [4, 125, 8], [30, 264, 4], [36, 277, 7], [56, 288, 14], [100, 292, 18], [189, 293, 7], [195, 170, 0]], cr: [[[84, 142, 0], [195, 142, 0]]], hl: [[1, 66, 3], [1, 86, 4], [13, 88, 4], [15, 68, 4]], hr: 3.4, qw: [88, 154, 152, 258], fg: 0};
+  CAB.le = Object.assign({}, CAB.ec, {L: 214, f: [[12, 26, 4], [1, 34, 5], [0, 62, 10], [1, 112, 10], [4, 131, 8], [26, 270, 4], [32, 284, 7], [54, 297, 16], [100, 302, 20], [207, 303, 8], [213, 170, 0]], ws: 130, wt: 270, a1: 37, qw: [88, 160, 156, 264], rt: 281});
+  /* sa haubom */
+  CAB.ze = {L: 330, O: 128, wb: 390, ws: 202, wt: 284, a0: 172, a1: 194, dr: 274, dh: 112, sl: 196, dip: 0, bon: 1, stp: 0, vs: 0, rt: 294, bx: 40, bh: 100, bk: 1, r: 60, gr: 0, old: 1, mr: [160, 212, 17, 58],
+    f: [[8, 44, 4], [0, 52, 5], [0, 88, 6], [6, 96, 4], [8, 146, 10], [16, 176, 14], [50, 188, 14], [144, 200, 6], [152, 203, 3], [180, 284, 4], [186, 296, 7], [206, 306, 14], [250, 309, 18], [322, 310, 8], [329, 180, 0]], cr: [[[16, 156, 0], [329, 160, 0]]], hl: [[7, 104, 4], [7, 126, 5], [30, 128, 6], [32, 106, 6]], hr: 5.4};
+  CAB.un = Object.assign({}, CAB.ze, {L: 236, O: 112, wb: 360, ws: 180, wt: 264, a0: 92, a1: 112, dr: 178, dh: 116, sl: 172, rt: 273, r: 56, qw: 0, mr: [78, 188, 16, 56],
+    f: [[8, 46, 4], [0, 54, 5], [0, 88, 6], [6, 94, 4], [8, 132, 10], [18, 158, 12], [40, 170, 10], [72, 179, 5], [98, 264, 4], [104, 276, 7], [122, 285, 14], [160, 288, 18], [228, 289, 8], [235, 170, 0]], cr: [[[16, 146, 0], [235, 150, 0]]], hl: [[7, 100, 4], [7, 120, 5], [28, 122, 6], [30, 102, 6]]});
+  CAB.da = {L: 226, O: 98, wb: 375, ws: 131, wt: 206, a0: 112, a1: 158, dr: 212, dh: 66, sl: 134, dip: 0, bon: 1, stp: 0, vs: 0, rt: 217, bx: 40, bh: 66, bk: 1, r: 37, ra: 46, hb: 58, gr: 0, old: 1, mr: [112, 132, 14, 34],
+    f: [[14, 26, 5], [3, 34, 8], [0, 56, 14], [6, 84, 16], [26, 106, 18], [80, 125, 14], [94, 132, 4], [149, 206, 6], [160, 215, 12], [184, 224, 18], [219, 226, 7], [225, 120, 0]], cr: [[[30, 98, 0], [225, 100, 0]]], hl: [[6, 74, 4], [12, 90, 6], [34, 104, 8], [40, 92, 7], [22, 74, 7]], hr: 4.4};
+  CAB.va = Object.assign({}, CAB.da, {L: 216, O: 92, ws: 140, wt: 232, a0: 86, a1: 118, dr: 196, sl: 144, rt: 243, r: 40, ra: 49, mr: [80, 146, 14, 40],
+    f: [[10, 30, 4], [1, 38, 6], [0, 62, 10], [4, 88, 12], [12, 116, 14], [46, 132, 12], [66, 141, 4], [105, 232, 5], [113, 244, 10], [134, 254, 16], [208, 257, 7], [215, 120, 0]], hl: [[4, 72, 3], [5, 94, 4], [28, 98, 5], [30, 76, 5]], hr: 5});
+  CAB.tb = {L: 382, O: 134, wb: 508, ws: 217, wt: 294, a0: 172, a1: 193, dr: 288, dh: 118, sl: 210, dip: 0, bon: 1, stp: 0, rt: 305, bx: 38, bh: 112, r: 52, gr: 0, old: 1, mr: [160, 226, 17, 58],
+    f: [[13, 29, 4], [2, 37, 6], [0, 68, 12], [4, 112, 12], [8, 160, 14], [24, 186, 18], [70, 200, 20], [142, 212, 8], [152, 218, 4], [178, 294, 4], [184, 312, 8], [200, 338, 18], [232, 355, 24], [286, 362, 28], [373, 365, 9], [381, 170, 0]], cr: [[[20, 164, 0], [381, 168, 0]]], hl: [[4, 76, 5], [5, 108, 6], [24, 116, 8], [36, 104, 8], [32, 78, 8]], hr: 5.6};
+  /* varijante po modelu */
+  CAB.at = Object.assign({}, CAB.lf, {hl: [[4, 66, 5], [5, 96, 7], [22, 100, 9], [31, 82, 9], [25, 64, 7]], hr: 5.4, cr: [[[28, 162, 0], [167, 160, 0]], [[28, 134, 0], [167, 134, 0]]]});
+  CAB.tl = Object.assign({}, CAB.lf, {dip: 0, sl: 174, hl: [[4, 72, 3], [3, 102, 4], [18, 108, 5], [31, 100, 5], [31, 76, 7]], hr: 4.8});
+  CAB.l2 = Object.assign({}, CAB.fp, {O: 126, r: 46, hb: 104, ra: 58, L: 164, f: day(sh(CAB.fp, -14), 276, 164).f.map(p => [p[0], p[1] > 50 ? p[1] : p[1] - 6, p[2]]), ws: 182, wt: 256, sl: 177, dh: 108, rt: 264, bh: 92, cr: [[[20, 158, 0], [163, 158, 0]]]});
+  CAB.as = day(CAB.f9, 316, 172, {r: 54, qw: 0});
+  const L_ = (k, H, L, o) => () => lo(CAB[k], H, L, o), V = (f, d, H, L, o) => () => { const c = sh(CAB[f], d); return H ? lo(c, H, L, o) : Object.assign(c, o); };
+  /* model iz kataloga -> kabina */
+  const MODEL = {
+    'mb-actros-mp1': 'a1', 'mb-actros-mp2': 'a1', 'mb-actros-mp3': 'a1', 'mb-actros-mp4': 'm4', 'mb-actros-mp5': 'm4', 'mb-actros-l': 'm4', 'mb-actros-l-procabin': 'mp', 'mb-eactros-600': 'mp', 'mb-actros-slt': 'm4',
+    'mb-actros-f': L_('m4', 370, 228), 'mb-eactros-300': L_('m4', 322, 204), 'mb-eactros-400': L_('m4', 322, 204), 'mb-antos': L_('m4', 322, 204), 'mb-arocs': L_('m4', 326, 204, {r: 54}), 'mb-earocs-400': L_('m4', 326, 204, {r: 54}), 'mb-arocs-slt': L_('m4', 372, 228, {r: 54}),
+    'mb-axor': V('a1', -14, 318, 212), 'mb-atego': 'at', 'mb-sk': 'sk', 'mb-ng': L_('sk', 298, 206), 'mb-econic': 'ec', 'mb-eeconic': 'ec', 'mb-zetros': 'ze', 'mb-unimog': 'un', 'mb-vario': 'va',
+    'man-f90': 'f9', 'man-f2000': 'f9', 'man-f2000-evo': 'f9', 'man-tga': 'tg', 'man-tga-xxl': 'tg', 'man-tga-xlx': L_('tg', 364, 228), 'man-tga-xl': L_('tg', 336, 228), 'man-tgs-1': L_('tg', 330, 228, {r: 54}), 'man-tgx-1': 'tg', 'man-tgx-e6': 'tg', 'man-tgx-ng': 'tn', 'man-etgx': 'tn', 'man-htgx': 'tn', 'man-tgs-ng': L_('tn', 330, 190, {r: 54}), 'man-etgs': L_('tn', 330, 190, {r: 54}), 'man-l2000': 'l2', 'man-m2000': 'l2', 'man-tgl-1': 'tl', 'man-tgm-1': 'tl', 'man-tgl-ng': 'tl', 'man-tgm-ng': 'tl', 'man-etgl': 'tl',
+    'sc-2': L_('s3', 306, 204), 'sc-3': 's3', 'sc-4': 's4', 'sc-r-1': 'sr', 'sc-r-fl': 'sr', 'sc-r-streamline': 'sr', 'sc-p': V('sr', -34, 303, 202), 'sc-g': V('sr', -15), 'sc-t': 'tb', 'sc-r-ng': 'sn', 'sc-super': 'sn', 'sc-bev': 'sn', 'sc-s': 'ss', 'sc-s-770': 'ss', 'sc-xt': L_('sn', 353, 226, {r: 54}), 'sc-g-ng': V('sn', -15), 'sc-p-ng': V('sn', -32, 312, 202), 'sc-l': 'le',
+    'iv-turbostar': 'tu', 'iv-eurostar': 'es', 'iv-eurotech': L_('es', 318, 216), 'iv-eurotrakker': L_('es', 312, 172, {r: 54}), 'iv-stralis-1': 'st', 'iv-stralis-fl': 'st', 'iv-stralis-hi-way': 'hw', 'iv-stralis-hi-road': L_('hw', 340, 218), 'iv-stralis-hi-street': L_('hw', 318, 174), 'iv-stralis-xp': 'hw', 'iv-stralis-np': 'hw', 'iv-trakker': L_('st', 316, 174, {r: 54}), 'iv-s-way': 'sw', 'iv-s-way-2024': 'sw', 'iv-s-eway': 'sw', 'iv-nikola-tre': 'sw', 'iv-x-way': L_('sw', 322, 174, {r: 52}), 'iv-t-way': L_('sw', 322, 174, {r: 54}), 'iv-eurocargo': 'at', 'iv-daily-7': 'da', 'iv-astra-hd9': 'as',
+    'fo-cargo': 'cg', 'fo-cargo-1838t': 'cg', 'fo-cargo-1846t': V('fx', -14, 332, 231), 'fo-f-max': 'fx', 'fo-f-max-blackline': 'fx', 'fo-f-max-select': 'fx', 'fo-f-max-new': 'fx', 'fo-f-line': L_('fx', 334, 231), 'fo-f-line-e': L_('fx', 322, 178), 'fo-transcontinental': 'tc',
+    'vo-f10-f12': 'f1', 'vo-f16': 'f1', 'vo-fh12-1': 'h1', 'vo-fh12-2': 'h1', 'vo-fh12-3': 'h3', 'vo-fh-2005': 'h3', 'vo-fh-2012': 'h4', 'vo-fh-2020': 'h5', 'vo-fh-electric': 'h5', 'vo-fh16': 'h4', 'vo-fh-aero': 'ha', 'vo-fh16-aero': 'ha', 'vo-fh-aero-electric': 'ha', 'vo-fm7': V('h1', -22, 312, 210), 'vo-fm10': V('h1', -22, 340, 220), 'vo-fm12': V('h1', -22, 340, 220), 'vo-fm-2': V('h3', -22, 342, 220), 'vo-fm-3': V('h3', -22, 342, 220), 'vo-fm-ng': 'fm', 'vo-fm-electric': 'fm', 'vo-fmx': V('h3', -20, 312, 216, {r: 54}), 'vo-fmx-ng': L_('fm', 312, 216, {r: 54}), 'vo-fmx-electric': L_('fm', 312, 216, {r: 54}), 'vo-fl6': 'l2', 'vo-fl': 'lf', 'vo-fl-electric': 'lf', 'vo-fe': V('lf', 8, 292, 176), 'vo-fe-electric': V('lf', 8, 292, 176), 'vo-fm-low-entry': 'le',
+    'daf-95': 'd9', 'daf-95xf': 'd9', 'daf-xf95': 'd9', 'daf-xf105': 'd9', 'daf-xf-e6': 'd9', 'daf-xf-2017': 'd9', 'daf-xf-ng': 'xf', 'daf-xf-electric': 'xf', 'daf-xg': 'xg', 'daf-xgp': 'xp', 'daf-cf65': L_('cf', 302, 172), 'daf-cf75': L_('cf', 312, 212), 'daf-cf85': 'cf', 'daf-cf-e6': 'cf', 'daf-cf-electric': 'cf', 'daf-65-75-85': L_('cf', 312, 212), 'daf-xd': V('xf', -14, 344, 236), 'daf-xd-electric': V('xf', -14, 344, 236), 'daf-xdc': V('xf', -14, 326, 208, {r: 54}), 'daf-xfc': L_('xf', 344, 236, {r: 54}), 'daf-45-55': 'l2', 'daf-lf': 'lf', 'daf-xb': 'lf', 'daf-xb-electric': 'lf',
+    're-magnum-ae': 'mg', 're-magnum-integral': 'mg', 're-magnum-etech': 'mg', 're-magnum-dxi': 'mg', 're-premium-route': 'pr', 're-premium-fl': 'pr', 're-premium-lander': L_('pr', 316, 204, {r: 54}), 're-kerax': L_('pr', 308, 170, {r: 54}), 're-premium-distribution': L_('pr', 308, 170), 're-t': L_('rt', 365, 225), 're-t-high': 'rt', 're-t-evo': 'rt', 're-t-etech': 'rt', 're-c': L_('rt', 338, 206, {r: 54}), 're-c-etech': L_('rt', 338, 206, {r: 54}), 're-k': L_('rt', 330, 172, {r: 54}), 're-midliner': 'l2', 're-major': 'mj', 're-midlum': 'lf', 're-d': 'lf', 're-d-etech': 'lf', 're-d-wide': V('lf', 6, 290, 176), 're-d-wide-etech': V('lf', 6, 290, 176), 're-mascott': 'da', 're-maxity': () => sc(CAB.lf, .82),
+    'fap-1318': 'fp', 'fap-1921': 'fp', 'fap-2026': 'fp', 'fap-1118': 'fp', 'fap-2228': 'fp'
+  };
+  const cabOf = v => { const m = MODEL[v.id] || (v.seg === 'd' ? 'lf' : 'm4'); return typeof m === 'function' ? m() : CAB[m]; };
+  /* ---- šasija tegljača ---- */
+  const F0 = 1652;
+  const tail = (x, y = 292) => rc(x - 3, y - 2, 12, 20, '#0d0f14', 2) + rc(x - 1.5, y, 9, 6, '#d9142a', 1) + rc(x - 1.5, y + 6.6, 9, 4.4, '#ff9d2e', 1) + rc(x - 1.5, y + 11.6, 9, 4, '#e9eef5', 1);
+  const mudHalf = (x, r, a = 1) => { const R = r + 7; return ln('M' + R1(x - R - 1) + ' ' + R1(400 - r + 26) + 'Q' + R1(x - R - 2) + ' ' + R1(400 - r - R * .62) + ' ' + R1(x - R * .55) + ' ' + R1(400 - r - R * .93) + 'H' + R1(x + R * .55) + 'Q' + R1(x + R + 2) + ' ' + R1(400 - r - R * .62) + ' ' + R1(x + R + 1) + ' ' + R1(400 - r + 26), '#1a1e25', 5.5, ' stroke-linejoin="round"') + ln('M' + R1(x - R * .55) + ' ' + R1(400 - r - R * .93 - 2) + 'H' + R1(x + R * .55), 'rgba(255,255,255,.25)', 1); };
+  const beam = (a, b, y = 296, h = 24) => rc(a, y, b - a, h, u('Ch')) + rc(a, y, b - a, 1.6, 'rgba(255,255,255,.26)') + rc(a, y + h - 3, b - a, 3, '#0a0c10');
+  const fifth = x => pt('M' + (x - 40) + ' 298L' + (x - 28) + ' 288H' + (x + 30) + 'L' + (x + 40) + ' 298Z', '#262c36') + pt(rp([[x - 62, 291, 3], [x - 46, 283.5, 6], [x + 34, 283.5, 6], [x + 36, 288.5, 2], [x - 40, 289, 6], [x - 58, 295, 3]]), '#6a7484') + rc(x - 40, 283.5, 72, 1.6, '#aeb7c4') + rc(x - 9, 288, 12, 10, '#14181e', 2);
+  const suzi = (x, y) => { let s = ''; [['#d9142a', 0], ['#e8c21a', 5], ['#1b1f26', 10]].forEach(([c, o]) => { let d = 'M' + (x + o) + ' ' + (y - 20) + 'q4 3 0 6'; for (let i = 0; i < 8; i++) d += 'q7 1.6 0 3.2q-7 1.6 0 3.2'; s += ln(d, c, 1.6); }); return s; };
+  /* vidljiv rezervoar, akumulatori i kesa vazduha (stariji i građevinski tipovi) */
+  const tank = (a, w, y = 306, h = 58) => rc(a, y, w, h, u('Tk'), 9) + [a + w * .2, a + w * .76].map(x => rc(x, y - 2, 7, h + 3, '#2b313c', 1) + rc(x + 1, y - 2, 1.4, h + 3, 'rgba(255,255,255,.25)')).join('') + ci(a + w * .5, y + 8, 5, '#2b313c') + ci(a + w * .5, y + 7.4, 3.2, '#7d8898');
+  const boxes = (a, w) => rc(a, 308, w, 46, u('Pl'), 4) + ln('M' + (a + 4) + ' 322H' + (a + w - 4) + 'M' + (a + 4) + ' 338H' + (a + w - 4), 'rgba(255,255,255,.13)', 1.2) + rc(a + w * .3, 312, w * .4, 4, '#0b0d12', 2);
+  const catw = (back, w = 58) => rc(back - w, 289, w + 4, 6, u('Ga'), 1) + ln('M' + (back - w + 2) + ' 292H' + back, 'rgba(0,0,0,.45)', 2, ' stroke-dasharray="4 3"');
+  const skirt = (s0, s1, col) => { const p = rp([[s0, 296, 6], [s1, 296, 4], [s1, 372, 6], [s0 + 6, 372, 10]]); return pt(p, u('P' + col)) + pt(p, u('Sf')) + ln(p, SEAM, 1.2) + rc(s0 + 5, 372, s1 - s0 - 8, 5, '#0c0e13', 2) + ln('M' + R1(s0 + (s1 - s0) * .48) + ' 297V371', SEAM, 1.3) + ln('M' + (s0 + 6) + ' 318H' + (s1 - 4), 'rgba(255,255,255,.28)', 1) + ln('M' + (s0 + 6) + ' 316.6H' + (s1 - 4), 'rgba(10,12,18,.3)', 1.2) + rc(s1 - 30, 326, 18, 22, '#0d1015', 3) + ci(s0 + 20, 332, 6, '#0d1015') + ci(s0 + 20, 332, 4.4, '#5d6675'); };
+  /* tegljač: 4x2, a za vanredni prevoz sa dve zadnje osovine i tornjem iza kabine */
+  function tractor(c, o = {}) {
+    o = Object.assign({skirt: c.old || o.heavy ? 0 : 1, flap: c.old || o.heavy ? 0 : 1}, o);
+    const F = F0, col = o.col || 'r', ax = F - c.O, r = c.r || 50.5, ra = c.ra || r + 13, rx = ax - (o.heavy ? 390 : c.wb || 370), back = F - c.L, r2 = o.heavy ? rx - 136 : rx, end = r2 - (o.heavy ? 84 : 92), dx = 1205 - (rx + 58 - (o.heavy ? 68 : 0));
+    let s = shadow(end, F - 6) + beam(end, ax - 20) + rc(rx - 40, 312, 80, 34, '#0e1116', 6) + tail(end);
+    const s0 = rx + r + 16, s1 = ax - ra - 6;
+    if (o.skirt) s += skirt(s0, s1, col); else { const w = Math.max(30, (s1 - s0) * .27); s += boxes(s0 + 2, w) + tank(s0 + 8 + w, (s1 - s0) * .68 - 8); }
+    s += catw(back) + fifth(o.heavy ? rx - 10 : rx + 58) + mudHalf(rx, r) + W('d', rx, r) + (o.heavy ? mudHalf(r2, r) + W('d', r2, r) : '');
+    if (o.heavy) { const x = back - 64; s += pt(rp([[x, 90, 8], [back - 8, 74, 4], [back - 8, 290, 2], [x, 290, 4]]), u('Q' + col)) + ln(rp([[x, 90, 8], [back - 8, 74, 4], [back - 8, 290, 2], [x, 290, 4]]), SEAM, 1.2) + rc(x + 8, 108, 40, 84, '#12151b', 4) + [0, 1, 2, 3, 4, 5, 6].map(i => rc(x + 11, 113 + i * 11, 34, 4, '#3b424f', 1)).join('') + rc(x + 8, 204, 40, 72, u('Tk'), 6); }
+    if (o.flap) { const top = 400 - c.f[c.f.length - 2][1] + 6, w = Math.max(9, Math.min(25, back + dx - 1404)), p = rp([[back - w, top + 10, 8], [back + 9, top, 2], [back + 4, 286, 2], [back - w, 286, 6]]); s += suzi(back - w - 15, 256) + pt(p, u('Q' + col)) + ln(p, SEAM, 1.2); } else if (!o.heavy) s += suzi(back - 26, 256);
+    s += W('f', ax, r) + cab(c, F, col) + W('f', ax, r);
+    return {s, a: end - 8, b: F + 12, dx};
+  }
+  const pto = (a, b) => ln('M' + a + ' 330H' + b, '#12151b', 9);
+  /* kamion sa nadgradnjom */
+  function rigid(kind, c, o = {}) {
+    const F = F0, col = o.col || 'r', ax = F - c.O, r = c.r || 50.5, ra = c.ra || r + 13, back = F - c.L, sm = r < 48, lt = r < 42, front = W('f', ax, r) + cab(c, F, col) + W('f', ax, r);
+    let s = '', a;
+    if (kind === 'd') {
+      const len = lt ? 420 : sm ? 610 : 720, x1 = back - 14, x0 = x1 - len, top = lt ? 400 - 292 : sm ? 400 - 338 : 400 - 372, fl = lt ? 316 : sm ? 298 : 286, rx = x0 + len * (lt ? .3 : .25), p = 'M' + x0 + ' ' + top + 'H' + x1 + 'V' + fl + 'H' + x0 + 'Z'; a = x0 - 6;
+      s = shadow(x0, F - 6) + beam(x0 + 8, ax - 10, fl + 4, 20) + pto(rx + r, ax - ra);
+      const g0 = rx + r + 20, g1 = ax - ra - 14;
+      s += lt ? '' : tank(g1 - 128, 122, fl + 16, sm ? 46 : 54) + boxes(g1 - 190, 52).replace(/308/g, fl + 16) + guard(g0, g1 - 200);
+      s += pt(p, u('Wh')) + pt(p, u('Fl')) + rc(x0, top, len, 8, u('Al')) + rc(x0, fl - 14, len, 14, u('Al')) + rc(x0 - 2, top, 11, fl - top, u('Ga')) + rc(x1 - 9, top, 9, fl - top, u('Al')) + ln('M' + (x0 + 9) + ' ' + top + 'V' + fl + 'M' + (x1 - 9) + ' ' + top + 'V' + fl + 'M' + x0 + ' ' + (fl - 14) + 'H' + x1, SEAM, 1);
+      for (let x = x0 + 80; x < x1 - 30; x += 88) s += ln('M' + x + ' ' + (top + 9) + 'V' + (fl - 15), 'rgba(16,20,28,.16)', 1.3) + ln('M' + (x + 1.8) + ' ' + (top + 9) + 'V' + (fl - 15), '#fff', 1);
+      s += ln('M' + (x0 + 30) + ' ' + (fl - 7) + 'H' + (x1 - 30), '#d9142a', 2.6, ' stroke-dasharray="20 20"') + rc(x0 - 4, fl + 18, 18, 11, u('Al'), 2) + tail(x0, fl + 2) + mudHalf(rx, r) + W('d', rx, r);
+      if (!lt) { const h = 400 - Math.max(...c.f.map(q => q[1])), d = h - top; if (d > 26) s += pt('M' + (back + 6) + ' ' + (h + 3) + 'Q' + (back + 14) + ' ' + (top + 14) + ' ' + (back + 40) + ' ' + (top + 26) + 'L' + (back + Math.min(118, c.L - 60)) + ' ' + (h + 4) + 'Z', u('P' + col)) + ln('M' + (back + 14) + ' ' + (top + 26) + 'L' + (back + 40) + ' ' + (top + 26), 'rgba(255,255,255,.3)', 1); }
+    } else if (kind === 'g' || kind === 'g2') {
+      const two = kind === 'g2', x1 = back - 16, len = o.len || (two ? 430 : 590), x0 = x1 - len, r1 = two ? x0 + 120 : x0 + 96, r2 = r1 + 138, a2 = ax - 182, four = !two && !c.bon; a = x0 - 22;
+      s = shadow(x0, F - 6) + beam(x0 + 34, ax - 10, 290, 26) + pto(r1, ax - ra);
+      const t = two ? 160 : 118, b = 270, p = rp([[x0 - 18, t, 3], [x1, t, 3], [x1 - 10, b - 22, 16], [x1 - 30, b, 20], [x0 + 46, b, 20], [x0 + 20, b - 20, 16]]);
+      s += (two ? '' : '') + rc(x0 + 40, 272, len - 60, 16, u('Ch'), 1) + pt(p, u('Ks')) + pt(p, u('Kh')) + rc(x0 - 20, t - 8, len + 22, 12, u('Al'), 3) + ln('M' + (x0 - 18) + ' ' + (t + 5) + 'H' + x1, 'rgba(16,20,28,.45)', 1.6);
+      for (let x = x0 + 62; x < x1 - 40; x += two ? 74 : 98) s += rc(x, t + 6, 9, b - t - 14, 'rgba(255,255,255,.5)', 1) + rc(x + 9, t + 6, 3, b - t - 14, 'rgba(16,20,28,.25)', 1);
+      s += pt(rp([[x0 - 22, t - 2, 2], [x0 - 10, t - 2, 2], [x0 + 30, b - 14, 4], [x0 + 18, b - 2, 4]]), u('Ga'));
+      const ct = 400 - Math.max(...c.f.map(q => q[1])) - 12; s += pt('M' + (x1 - 2) + ' ' + (t + 8) + 'V' + (ct + 8) + 'Q' + (x1 - 2) + ' ' + ct + ' ' + (x1 + 6) + ' ' + ct + 'H' + (back + Math.min(118, c.L * .62)) + 'V' + (ct + 7) + 'H' + (x1 + 10) + 'V' + (t + 8) + 'Z', u('Al'));
+      s += tail(x0 + 30, 292);
+      const gl = two ? r1 + r + 20 : r2 + r + 16, gr = four ? a2 - r - 12 : ax - ra - 12;
+      if (gr - gl > 60) s += tank(gr - Math.min(130, gr - gl), Math.min(130, gr - gl)) + (gr - gl > 190 ? boxes(gl, 50) : '');
+      s += (two ? [r1] : [r1, r2]).map(x => mudHalf(x, r) + W('d', x, r)).join('') + (four ? mudHalf(a2, r) + W('f', a2, r) : '');
+    } else if (kind === 'k') {
+      const x1 = back - 16, x0 = x1 - 560, r1 = x0 + 150, r2 = r1 + 135; a = x0 - 74;
+      const p = rp([[x0, 84, 14], [x1, 84, 10], [x1, 282, 4], [x0, 282, 4]]), q = rp([[x0 + 4, 74, 12], [x0 - 34, 84, 14], [x0 - 66, 168, 20], [x0 - 70, 250, 10], [x0 - 52, 322, 12], [x0 + 4, 322, 4]]);
+      s = shadow(x0 - 60, F - 6) + beam(x0 - 10, ax - 10, 286, 24) + pt(p, u('Wh')) + pt(p, u('Fl'));
+      for (let x = x0 + 70; x < x1 - 30; x += 84) s += rc(x, 90, 11, 186, 'rgba(255,255,255,.7)', 2) + rc(x + 11, 90, 3, 186, 'rgba(16,20,28,.22)', 1);
+      s += rc(x0, 78, x1 - x0, 9, u('Al'), 3) + rc(x0, 268, x1 - x0, 14, u('Rd2')) + pt(q, u('Rd2')) + pt(q, u('Fl')) + ln('M' + (x0 - 62) + ' 226H' + x0 + 'M' + (x0 - 40) + ' 100V222', 'rgba(10,12,18,.35)', 1.6) + ln('M' + (x0 - 24) + ' 104L' + (x0 - 10) + ' 210', '#c4ccd7', 7, ' stroke-linecap="round"') + rc(x0 - 74, 318, 56, 6, u('Ga'), 1) + tail(x0 - 60, 292) + rc(x0 - 44, 70, 14, 9, '#ff9d2e', 3);
+      const gl = r2 + r + 16, gr = ax - ra - 12; s += tank(gr - Math.min(120, gr - gl), Math.min(120, gr - gl)) + [r1, r2].map(x => mudHalf(x, r) + W('d', x, r)).join('') + rc(back + 40, 400 - Math.max(...c.f.map(z => z[1])) - 9, 26, 9, '#ff9d2e', 4);
+    } else {
+      const x1 = back - 16, x0 = x1 - 590, r1 = x0 + 110, r2 = r1 + 140; a = x0 - 8;
+      const p = rp([[x0, 84, 12], [x1, 84, 12], [x1, 214, 0], [x0, 214, 0]]);
+      s = shadow(x0, F - 6) + beam(x0 + 6, ax - 10, 288, 26) + pto(r1, ax - ra) + pt(p, '#59664f') + pt(p, u('Cu'), ' opacity=".45"') + pt(p, u('Fl')) + rc(x0 - 1, 212, 592, 66, u('P' + col), 1) + ln('M' + x0 + ' 228H' + x1 + 'M' + x0 + ' 245H' + x1 + 'M' + x0 + ' 262H' + x1, 'rgba(10,12,18,.34)', 1.4) + ln('M' + x0 + ' 229.6H' + x1 + 'M' + x0 + ' 246.6H' + x1, 'rgba(255,255,255,.2)', 1) + [0, 197, 394, 588].map(d => rc(x0 + d - 2, 208, 7, 74, u('Ga'), 1)).join('') + rc(x0, 276, 590, 12, '#3b424f', 1);
+      for (let x = x0 + 28; x < x1; x += 52) s += rc(x, 200, 3, 20, '#1b1f26') ;
+      const gl = r2 + r + 16, gr = ax - ra - 12; s += tank(gr - Math.min(110, gr - gl), Math.min(110, gr - gl)) + tail(x0, 292) + [r1, r2].map(x => mudHalf(x, r) + W('d', x, r)).join('');
+    }
+    return {s: s + front, a: a - 6, b: F + 12};
+  }
+  const TWO = ['fap-1318', 'fap-1921', 'mb-unimog'];
+  /* v je vozilo iz kataloga: {id, seg, brand} */
+  const COL = {mercedes: 'r', man: 'g', scania: 'b', iveco: 's', ford: 'n', volvo: 't', daf: 'o', renault: 'y', fap: 'o'};
+  const truck = v => { const c = cabOf(v), col = COL[v.brand] || 'r'; return v.seg === 'r' ? tractor(c, {col}) : v.seg === 'v' && v.brand !== 'fap' ? tractor(c, {heavy: 1, col}) : rigid(v.seg === 'v' ? 'f' : TWO.includes(v.id) ? 'g2' : v.seg, c, {col, len: v.id === 'mb-unimog' ? 300 : 0}); };
+  /* ---- prikolice: zadnji kraj levo, kraljevski čep na x = 1205 ---- */
+  const axles = (xs, r = 53.5) => { const a = xs[0], b = xs[xs.length - 1]; return rc(a - 26, 320, b - a + 52, 16, '#12151b', 6) + xs.map(x => rc(x - 9, 312, 18, 30, '#1c2028', 4) + ln('M' + (x + 6) + ' 322L' + (x + 40) + ' 312', '#2b313c', 8, ' stroke-linecap="round"')).join('') + xs.map(x => W('t', x, r)).join(''); };
+  const mudT = (xs, r = 53.5) => xs.map(x => { const R = r + 6; return ln('M' + R1(x - R) + ' ' + R1(400 - r - 6) + 'Q' + R1(x - R + 2) + ' ' + R1(400 - r - R * .74) + ' ' + R1(x - R * .52) + ' ' + R1(400 - r - R * .92) + 'H' + R1(x + R * .52) + 'Q' + R1(x + R - 2) + ' ' + R1(400 - r - R * .74) + ' ' + R1(x + R) + ' ' + R1(400 - r - 6), '#171a21', 4.5, ' stroke-linejoin="round"'); }).join('');
+  const legs = x => rc(x - 7, 292, 14, 52, u('Ga'), 1.5) + rc(x - 5, 340, 10, 32, u('Al'), 1) + pt('M' + (x - 13) + ' 378H' + (x + 13) + 'L' + (x + 9) + ' 371H' + (x - 9) + 'Z', '#59626f') + ln('M' + (x + 7) + ' 316L' + (x + 44) + ' 296', '#59626f', 3.4) + ci(x, 312, 4, '#2b313c') + ln('M' + x + ' 312h-13v12', '#3b424f', 2.4);
+  const guard = (a, b) => rc(a, 326, b - a, 10, u('Al'), 1.5) + rc(a, 346, b - a, 10, u('Al'), 1.5) + [a + 14, (a + b) / 2, b - 14].map(x => rc(x - 3, 300, 6, 60, '#4b5462', 1)).join('') + rc(a, 326, b - a, 10, u('Al'), 1.5, ' opacity=".9"') + rc(a, 346, b - a, 10, u('Al'), 1.5, ' opacity=".9"');
+  const markers = (xs, y) => xs.map(x => rc(x - 3.5, y, 7, 3.6, '#ff9d2e', 1.4)).join('');
+  const bumper = (x, y = 344) => pt('M' + (x + 8) + ' 300H' + (x + 30) + 'L' + (x + 20) + ' ' + (y + 8) + 'H' + (x + 8) + 'Z', '#4b5462') + rc(x, y, 22, 12, u('Al'), 2) + tail(x + 1, 308);
+  const T3 = [299, 430, 561], A3 = [594, 725, 856];
+  const base = (o = {}) => { const y = o.y || 272, a = o.a || 14, r = o.r || 53.5; return shadow(5, 1210) + pt('M' + a + ' ' + y + 'H1360V285H1052L1010 316H' + a + 'Z', u('Ch')) + rc(a, y + 4, 1000 - a, 1.4, 'rgba(255,255,255,.22)') + rc(1194, 283, 22, 5, '#59626f', 1) + bumper(6, 340) + (o.guard === 0 ? '' : guard(636, 928) + rc(700, 300, 150, 24, u('Pl'), 3)) + legs(966) + markers([110, 640, 760, 880, 1010, 1140, 1270], y + 1); };
+  const base2 = (o = {}) => mudT(T3, o.r) + axles(T3, o.r);
+  /* zavesa cerade: nabori, kaiševi i kopče */
+  const curtain = (a, b, y, y2 = 272) => { const p = 'M' + a + ' ' + (y + 9) + 'H' + b + 'V' + (y2 + 2) + 'H' + a + 'Z'; let s = pt(p, '#e2e6ec') + pt(p, u('Cu'), ' opacity=".62"') + pt(p, u('Fl')) + pt('M' + a + ' ' + (y2 - 70) + 'H' + b + 'V' + (y2 + 2) + 'H' + a + 'Z', u('Fs'));
+    for (let x = a + 44; x < b - 24; x += 58) s += rc(x, y2 - 34, 4.6, 44, '#23272f', 1) + rc(x - 2.6, y2 - 12, 9.8, 10, u('Al'), 1.5) + rc(x - .6, y2 + 4, 6, 9, '#59626f', 1);
+    s += rc(a, y, b - a, 10, u('Al'), 2) + ln('M' + a + ' ' + (y + 10.4) + 'H' + b, SEAM, 1.2) + rc(a, y2 - 2, b - a, 7, u('Al'), 1) + ln('M' + a + ' ' + (y2 - 2) + 'H' + b, 'rgba(16,20,28,.4)', 1) + rc(a - 2, y, 13, y2 - y + 6, u('Ga'), 1) + rc(b - 11, y, 11, y2 - y + 6, u('Al'), 1) + ln('M' + (a + 11) + ' ' + (y + 6) + 'V' + (y2 + 4) + 'M' + (b - 11) + ' ' + (y + 6) + 'V' + (y2 + 4), SEAM, 1);
+    return s + ln('M' + (a + 30) + ' ' + (y2 + 1.6) + 'H' + (b - 24), '#f6f8fa', 2.2, ' stroke-dasharray="24 10"'); };
+  const TR = {
+    kiper() {
+      const a = 540, b = 1290;
+      let s = shadow(a, 1210);
+      /* šasija sa vratom */
+      s += bumper(a) + guard(920, 1000) + legs(1036);
+      s += pt('M' + (a + 14) + ' 288H1040L1064 272H1284V284H1122L1078 312H' + (a + 14) + 'Z', u('Ch')) + ln('M' + (a + 14) + ' 289H1040L1064 273H1284', 'rgba(255,255,255,.28)', 1.6) + rc(1194, 284, 22, 4, '#59626f', 1);
+      /* sanduk: zaobljena čelična kada */
+      const t = 124, bo = 268;
+      const box = rp([[a + 2, t, 3], [b - 12, t, 3], [b - 26, bo - 34, 20], [b - 52, bo, 26], [a + 46, bo + 2, 22], [a + 22, bo - 26, 18]]);
+      s += pt(box, u('Ks')) + pt(box, u('Kh'));
+      /* rebra i odsjaji */
+      s += ln('M' + (a + 22) + ' ' + (bo - 52) + 'H' + (b - 22), 'rgba(20,26,36,.28)', 2) + ln('M' + (a + 22) + ' ' + (bo - 50) + 'H' + (b - 22), 'rgba(255,255,255,.55)', 1.2);
+      /* gornji venac */
+      s += rc(a - 6, t - 9, b - a + 2, 13, u('Al'), 3) + rc(a - 6, t + 2.4, b - a + 2, 2.4, 'rgba(16,20,28,.5)');
+      /* zadnja vrata */
+      const g = rp([[a - 6, t - 2, 2], [a + 8, t - 2, 2], [a + 32, bo - 20, 4], [a + 22, bo - 6, 4]]);
+      s += pt(g, u('Ga')) + ln(g, 'rgba(12,14,20,.6)', 1.2) + ci(a + 1, t - 6, 4.6, '#59626f') + ci(a + 1, t - 6, 1.8, '#dfe4eb') + ln('M' + (a + 14) + ' ' + (t + 34) + 'L' + (a + 30) + ' ' + (bo - 34), 'rgba(12,14,20,.35)', 1.6);
+      /* cerada namotana uz venac */
+      s += rc(a + 10, t - 17, b - a - 34, 10, u('Pl'), 5) + ln('M' + (a + 16) + ' ' + (t - 14) + 'H' + (b - 30), 'rgba(255,255,255,.22)', 1.2) + [.1, .3, .5, .7, .9].map(k => rc(a + (b - a) * k, t - 18, 5, 22, '#d9142a', 1)).join('');
+      /* prednji cilindar, platforma i merdevine */
+      s += rc(b - 9, t + 8, 13, bo - t - 6, u('Tk2'), 4) + rc(b - 11, t + 60, 17, 7, '#3b424f', 2) + rc(b - 13, 262, 21, 12, '#2b313c', 2) + pt('M' + (b - 20) + ' ' + (t + 24) + 'H' + (b + 4) + 'V' + (t + 30) + 'H' + (b - 20) + 'Z', '#3b424f');
+      s += markers([a + 90, a + 260, a + 430], 297) + ln('M' + (a + 40) + ' ' + (bo - 14) + 'H' + (b - 60), '#f7f9fb', 3, ' stroke-dasharray="26 9" opacity=".9"');
+      s += mudT([594, 725, 856]) + axles([594, 725, 856]);
+      return s;
+    },
+    cerada() { return base() + curtain(5, 1365, 0) + base2(); },
+    mega() { return base({r: 48, y: 292}) + curtain(5, 1365, -8, 292) + base2({r: 48, y: 292}); },
+    frigo() {
+      const p = 'M5 0H1365V272H5Z';
+      return base({guard: 0}) + pt(p, u('Wh')) + pt(p, u('Fl')) + rc(5, 0, 1360, 6, u('Al')) + rc(5, 236, 1360, 36, u('Al')) + ln('M5 236H1365M5 254H1365', 'rgba(16,20,28,.22)', 1.2) + rc(5, 0, 12, 272, u('Ga')) + rc(1355, 0, 10, 272, u('Al')) + ln('M17 3V272M1355 3V272', SEAM, 1) + ln('M120 262H1340', '#f4f6f9', 3, ' stroke-dasharray="30 12"') +
+        rc(1365, 22, 36, 176, u('Wh'), 6) + rc(1365, 22, 36, 176, 'none', 6, ' stroke="' + SEAM + '" stroke-width="1"') + rc(1370, 30, 26, 60, u('Pl'), 3) + [36, 43, 50, 57, 64, 71, 78].map(y => rc(1373, y, 20, 3, '#0c0e13')).join('') + rc(1370, 98, 26, 38, '#3b424f', 3) + rc(1370, 142, 26, 48, u('Pl'), 3) + rc(1374, 104, 18, 4, '#d9142a', 1) +
+        pt('M632 300H938V366H640Z', u('Wh')) + rc(632, 300, 306, 66, 'none', 4, ' stroke="' + SEAM + '" stroke-width="1.2"') + ln('M734 300V366M836 300V366', SEAM, 1.2) + [670, 772, 874].map(x => rc(x, 306, 28, 4, '#0d1015', 1.5)).join('') + base2();
+    },
+    klizni() {
+      const p = 'M5 6H1365V276H5Z'; let l = ''; for (let x = 18; x < 1360; x += 11.4) l += 'M' + R1(x) + ' 18V268';
+      return base({y: 276}) + pt(p, u('Al')) + ln(l, 'rgba(24,30,42,.24)', 1) + ln(l, 'rgba(255,255,255,.7)', .8, ' transform="translate(1.6 0)"') + pt(p, u('Fl')) + rc(5, 6, 1360, 11, u('Al'), 2) + rc(5, 266, 1360, 12, u('Al'), 1) + ln('M5 17.5H1365M5 266H1365', SEAM, 1) + rc(3, 4, 10, 274, u('Ga'), 1) +
+        rc(10, -6, 1350, 11, u('Pl'), 5) + ln('M16 -3H1352', 'rgba(255,255,255,.2)', 1.2) + [120, 330, 540, 750, 960, 1170, 1320].map(x => rc(x, -7, 5, 26, '#d9142a', 1)).join('') + pt('M1366 40H1378V266H1366Z', '#3b424f') + ln('M1372 60V260', '#8a94a4', 2, ' stroke-dasharray="3 12"') + base2({y: 276});
+    },
+    sanducar() {
+      const p = 'M5 0H1365V274H5Z'; let l = ''; for (let x = 30; x < 1355; x += 24.5) l += 'M' + R1(x) + ' 10V262';
+      return base({y: 274}) + pt(p, u('Wh')) + ln(l, 'rgba(24,30,42,.20)', 1.4) + ln(l, '#fff', 1.2, ' transform="translate(2 0)"') + pt(p, u('Fl')) + rc(5, 0, 1360, 8, u('Al')) + rc(5, 262, 1360, 13, u('Al')) + rc(3, 0, 13, 276, u('Ga')) + rc(1354, 0, 11, 276, u('Al')) + ln('M16 4V274M1354 4V274M5 262H1365', SEAM, 1) + rc(1, 60, 5, 16, '#3b424f') + rc(1, 200, 5, 16, '#3b424f') + ln('M60 268H1330', '#d9142a', 3, ' stroke-dasharray="22 22"') + base2({y: 274});
+    },
+    sticar() {
+      let l = ''; const stack = (a, b, k) => { for (let i = 0; i < 6; i++) for (let j = 0; j < 1; j++) { const x = a + (i * 37 + k * 13) % 26, w = b - a - (i * 53 + k * 29) % 40, y = 60 + i * 35; l += rc(x, y, w, 35, u('Wo'), 15) + '<ellipse cx="' + (x + 5) + '" cy="' + (y + 17.5) + '" rx="6" ry="16" fill="#e2c295"/><ellipse cx="' + (x + 5) + '" cy="' + (y + 17.5) + '" rx="3" ry="8" fill="none" stroke="#a5794e" stroke-width="1.2"/>' + ln('M' + (x + 40) + ' ' + (y + 12) + 'h' + (w * .3) + 'm60 6h' + (w * .22) + 'M' + (x + 90) + ' ' + (y + 24) + 'h' + (w * .4), 'rgba(40,24,12,.35)', 1.4); } };
+      stack(34, 640, 0); stack(700, 1322, 1);
+      return base({y: 272, a: 20}) + rc(16, 268, 1340, 10, u('Ga'), 1) + l + [90, 330, 580, 760, 1010, 1260].map(x => rc(x - 6, 34, 12, 238, u('Al'), 2) + rc(x - 9, 262, 18, 14, '#3b424f', 2) + ln('M' + (x + 3.4) + ' 38V262', 'rgba(16,20,28,.3)', 1.6)).join('') + rc(1344, 24, 11, 250, u('Ga'), 2) + ln('M90 54Q210 44 330 54M330 54Q455 44 580 54M760 54Q885 44 1010 54M1010 54Q1135 44 1260 54', '#d9142a', 3) + base2({y: 272});
+    },
+    skeleton() {
+      let l = ''; for (let x = 92; x < 1270; x += 25) l += pt('M' + x + ' 36h8l4.5 4v220l-4.5 4h-8l-4.5-4v-220Z', 'rgba(8,24,46,.34)') + rc(x + 9, 38, 3, 224, 'rgba(255,255,255,.13)');
+      return shadow(40, 1210) + pt('M34 282H1010L1040 274H1350V285H1050L1010 312H34Z', u('Ch')) + ln('M34 283H1010L1040 275H1350', 'rgba(255,255,255,.28)', 1.6) + bumper(26) + guard(640, 930) + legs(966) +
+        rc(68, 14, 1219, 258, u('Cb'), 1) + l + pt('M68 14H1287V272H68Z', u('Fl')) + rc(68, 14, 1219, 10, 'rgba(255,255,255,.18)') + rc(68, 262, 1219, 11, 'rgba(0,0,0,.28)') + ln('M68 25H1287M68 262H1287', 'rgba(0,0,0,.4)', 1.2) + [[66, 12], [1271, 12], [66, 262], [1271, 262]].map(([x, y]) => rc(x, y, 18, 13, '#23476f', 1) + rc(x + 5, y + 4, 8, 5, '#0a1626', 1)).join('') + [72, 660, 1262].map(x => rc(x - 4, 274, 30, 9, '#59626f', 1)).join('') + mudT(T3) + axles(T3);
+    },
+    plato() {
+      return base({y: 272}) + rc(5, 262, 1360, 14, u('Ga'), 1) + ln('M5 276H1365', SEAM, 1.2) + [0, 1, 2, 3, 4].map(i => { const x = 9 + i * 268.6; return rc(x, 200, 262, 62, u('Al'), 2) + ln('M' + x + ' 215h262M' + x + ' 231h262M' + x + ' 247h262', 'rgba(16,20,28,.28)', 1.4) + ln('M' + x + ' 216.6h262M' + x + ' 232.6h262M' + x + ' 248.6h262', '#fff', 1) + rc(x + 40, 196, 5, 12, '#3b424f', 1) + rc(x + 214, 196, 5, 12, '#3b424f', 1); }).join('') + [6, 274.6, 543.2, 811.8, 1080.4, 1348].map(x => rc(x - 2, 194, 7, 70, u('Ga'), 1)).join('') + pt('M1353 96H1365V274H1353Z', u('Al')) + ln('M1353 130H1365M1353 164H1365', SEAM, 1.2) + base2({y: 272});
+    },
+    coil() {
+      const coil = x => '<ellipse cx="' + (x + 3) + '" cy="262" rx="80" ry="7" fill="rgba(0,0,0,.4)"/>' + ci(x, 184, 78, u('Co'), ' stroke="#3b424f" stroke-width="1.5"') + [70, 62, 54, 46, 38].map(r => '<circle cx="' + x + '" cy="184" r="' + r + '" fill="none" stroke="rgba(20,26,36,.26)" stroke-width="1.6"/>').join('') + ci(x, 184, 28, '#12151b', ' stroke="#8a94a4" stroke-width="3"') + rc(x - 82, 252, 34, 14, '#6b4a2f', 2) + rc(x + 48, 252, 34, 14, '#6b4a2f', 2) + ln('M' + (x - 60) + ' 264L' + (x - 20) + ' 108Q' + x + ' 100 ' + (x + 20) + ' 108L' + (x + 60) + ' 264', '#d9142a', 4);
+      return base({y: 274}) + rc(5, 262, 1360, 14, u('Ga'), 1) + coil(420) + coil(660) + coil(900) + [40, 200, 540, 780, 1040, 1200].map(x => rc(x - 5, 110, 10, 154, u('Al'), 1.5) + rc(x - 7, 256, 14, 10, '#3b424f', 1)).join('') + pt('M1353 50H1365V276H1353Z', u('Al')) + ln('M1353 100H1365M1353 150H1365M1353 200H1365', SEAM, 1.2) + base2({y: 274});
+    },
+    cisterna() {
+      const tk = 'M30 160Q30 52 92 50H1300Q1362 52 1362 160T1300 270H92Q30 268 30 160Z';
+      let s = base({y: 278, guard: 0}) + guard(870, 940) + [180, 480, 820, 1130].map(x => pt('M' + (x - 34) + ' 284L' + (x - 22) + ' 254H' + (x + 22) + 'L' + (x + 34) + ' 284Z', '#3b424f')).join('');
+      s += pt(tk, u('Ta')) + pt(tk, u('Fl'));
+      s += [250, 460, 670, 880, 1090].map(x => ln('M' + x + ' 50.5V269.5', 'rgba(16,20,28,.34)', 1.6) + ln('M' + (x + 2) + ' 50.5V269.5', 'rgba(255,255,255,.6)', 1.2)).join('');
+      s += ln('M92 50Q74 66 74 160T92 270M1300 50Q1318 66 1318 160T1300 270', 'rgba(16,20,28,.32)', 1.6);
+      s += rc(120, 38, 1150, 6, u('Al'), 2) + [145, 355, 565, 775, 985, 1190].map(x => rc(x - 27, 40, 54, 12, '#4b5462', 3) + rc(x - 21, 31, 42, 11, u('Al'), 4) + rc(x - 7, 26, 14, 6, '#3b424f', 2)).join('') + ln('M80 14H1300M80 14V46M285 14V40M490 14V40M695 14V40M900 14V40M1105 14V40M1300 14V46', '#9aa4b3', 2.6) + ln('M80 27H1300', '#7b8494', 1.6);
+      s += rc(636, 300, 218, 66, u('Al'), 5) + rc(636, 300, 218, 66, 'none', 5, ' stroke="' + SEAM + '" stroke-width="1.2"') + ln('M708 300V366M782 300V366', SEAM, 1.2) + [660, 734, 806].map(x => rc(x, 306, 24, 4, '#0d1015', 1.5)).join('') + ln('M56 272H40V336M52 272V336M38 288H54M38 304H54M38 320H54', '#8a94a4', 2.4);
+      s += rc(1160, 196, 62, 42, '#ef8d16', 1.5, ' stroke="#12151b" stroke-width="2.4"') + ln('M1161 217H1221', '#12151b', 2);
+      return s + base2({y: 278});
+    },
+    silos() {
+      const tk = 'M36 122Q36 26 142 24H1262Q1362 28 1362 118V150L1192 322Q1180 332 1166 332H1144Q1130 332 1118 320L974 178 818 322Q806 332 792 332H772Q758 332 746 320L642 214Q628 204 604 204H122Q36 200 36 122Z';
+      let s = shadow(20, 1210) + pt('M16 286H648V312H16Z', u('Ch')) + ln('M16 287H648', 'rgba(255,255,255,.28)', 1.6) + bumper(10) + pt('M640 288L700 268V280L650 312ZM1196 268H1356V285H1180Z', u('Ch')) + [90, 330, 560].map(x => pt('M' + (x - 30) + ' 290L' + (x - 18) + ' 196H' + (x + 18) + 'L' + (x + 30) + ' 290Z', '#3b424f')).join('') + legs(1000);
+      s += ln('M650 350H1172', '#8a94a4', 9) + ln('M650 347.4H1172', 'rgba(255,255,255,.6)', 1.6) + rc(764, 330, 36, 14, '#4b5462', 3) + rc(1137, 330, 36, 14, '#4b5462', 3) + rc(640, 338, 16, 24, '#3b424f', 3);
+      s += pt(tk, u('Ta')) + pt(tk, u('Fl')) + pt('M746 320L642 214 660 206 772 326Z M1118 320L974 178 984 162 1144 326Z', 'rgba(10,14,22,.26)') + pt('M818 322L974 178 962 164 792 326Z M1192 322L1362 150V128L1166 326Z', 'rgba(255,255,255,.18)');
+      s += [240, 440, 640, 974, 1170].map(x => ln('M' + x + ' 24V' + (x < 600 ? 204 : x === 640 ? 212 : x === 974 ? 178 : 326), 'rgba(16,20,28,.3)', 1.6) + ln('M' + (x + 2) + ' 24V' + (x < 600 ? 204 : x === 640 ? 212 : x === 974 ? 176 : 326), 'rgba(255,255,255,.5)', 1.2)).join('');
+      s += rc(110, 14, 1180, 6, u('Al'), 2) + [220, 500, 790, 1150].map(x => rc(x - 32, 14, 64, 12, '#4b5462', 3) + rc(x - 25, 5, 50, 11, u('Al'), 4)).join('') + ln('M100 -12H1296M100 -12V22M400 -12V16M700 -12V16M1000 -12V16M1296 -12V22', '#9aa4b3', 2.6) + ln('M44 180V330M58 192V330M42 210H60M42 230H60M42 250H60M42 270H60M42 290H60M42 310H60', '#8a94a4', 2.4);
+      return s + mudT(T3) + axles(T3);
+    },
+    labudica() {
+      const X3 = [150, 286, 422];
+      let s = shadow(10, 1210);
+      s += pt('M14 292H1000L1050 206Q1054 200 1062 200H1352Q1366 200 1366 212V262H1100Q1088 262 1082 272L1046 330H14Z', u('Rd2')) + ln('M14 293H1000L1050 207Q1054 201 1062 201H1352', 'rgba(255,255,255,.45)', 1.8) + ln('M14 312H1040', 'rgba(10,12,18,.35)', 1.8) + ln('M14 314H1038', 'rgba(255,255,255,.2)', 1.2) + pt('M1100 262H1366V285H1112Z', u('Ch')) + rc(1194, 283, 22, 5, '#59626f', 1);
+      s += rc(20, 286, 976, 7, '#6b4a2f', 1) + ln('M20 287H996', 'rgba(255,255,255,.2)', 1.2) + [70, 190, 310, 430, 550, 670, 790, 910].map(x => rc(x - 7, 298, 14, 9, '#0e1116', 2) + rc(x - 7, 298, 14, 1.6, 'rgba(255,255,255,.25)')).join('');
+      s += pt('M4 290L42 150 58 150 26 290Z', '#3b424f') + ln('M10 276L46 152M22 284L54 158', '#8a94a4', 3) + [270, 250, 230, 210, 190, 170].map(y => ln('M' + (62 - y * .19 + 4) + ' ' + y + 'h16', '#8a94a4', 3.4)).join('');
+      s += rc(930, 326, 14, 50, u('Ga'), 1) + pt('M922 384H952L946 376H928Z', '#59626f') + rc(1100, 176, 120, 26, u('Ga'), 3) + ln('M1106 188H1214', SEAM, 1.2) + rc(1270, 172, 60, 30, '#3b424f', 4) + ln('M20 324H1040', '#f4f6f9', 3, ' stroke-dasharray="24 10"') + rc(8, 304, 7, 18, '#d9142a', 1) + mudT(X3, 40).replace(/#171a21/g, '#101319') + axles(X3, 40);
+      return s;
+    },
+    modularna() {
+      const X9 = [60, 196, 332, 468, 604, 740, 876];
+      let s = shadow(5, 1210) + pt('M8 284H1006L1060 196Q1064 190 1072 190H1352Q1366 190 1366 202V256H1110Q1098 256 1092 266L1050 326H8Z', u('Rd2')) + ln('M8 285H1006L1060 197Q1064 191 1072 191H1352', 'rgba(255,255,255,.45)', 1.8) + pt('M1110 256H1366V285H1122Z', u('Ch')) + rc(1194, 283, 22, 5, '#59626f', 1) + ln('M8 304H1050', 'rgba(10,12,18,.35)', 1.8);
+      s += rc(12, 278, 990, 7, '#4b5462', 1) + [128, 264, 400, 536, 672, 808, 944].map(x => ln('M' + x + ' 286V325', SEAM, 1.6) + rc(x - 52, 290, 14, 8, '#0e1116', 2)).join('') + ln('M1048 240 1092 300', '#c4ccd7', 9, ' stroke-linecap="round"') + ln('M1040 230 1066 266', '#4b5462', 13, ' stroke-linecap="round"') + rc(1190, 160, 130, 30, u('Or'), 4) + ln('M1200 174H1310', 'rgba(10,12,18,.4)', 1.6) + rc(3, 300, 7, 18, '#d9142a', 1) + rc(4, 262, 26, 18, u('Or'), 1);
+      return s + axles(X9, 40);
+    },
+    autotransporter() {
+      const cs = ['Cr', 'Cw', 'Cg', 'Cb2'];
+      const car = (x, y, k, fl) => { const g = [u('Rd2'), u('Wh'), u('Pl'), u('Cb')][k % 4]; return '<g transform="translate(' + (fl ? x + 326 : x) + ' ' + y + ')' + (fl ? ' scale(-1 1)' : '') + '">' + pt('M4 -30Q0 -58 26 -66L74 -76 118 -110Q128 -117 142 -118 184 -122 226 -118 240 -116 250 -108L292 -80 314 -72Q328 -66 329 -48L328 -30Q327 -24 318 -24H12Q5 -24 4 -30Z', g) + pt('M92 -78 128 -106Q134 -110 144 -110H174V-80ZM182 -110H222Q230 -110 236 -105L268 -80H182Z', u('Gl')) + ln('M178 -110V-34M92 -74V-34M20 -58H316', 'rgba(0,0,0,.32)', 1.2) + ln('M24 -64 74 -74 M270 -78 312 -70', 'rgba(255,255,255,.5)', 1.4) + rc(150, -66, 14, 3, 'rgba(0,0,0,.5)', 1) + rc(4, -56, 9, 8, '#d9142a', 2) + rc(316, -58, 11, 8, '#f0f4f9', 2) + [68, 264].map(c => ci(c, -22, 28, '#0b0d12') + '<use href="#vzWt" transform="translate(' + c + ' -23) scale(.235)"/>').join('') + '</g>'; };
+      let s = shadow(10, 1210) + bumper(6) + legs(1010);
+      s += [20, 356, 692, 1028].map((x, i) => car(x, 118, i, i % 2)).join('') + [20, 356, 692].map((x, i) => car(x, 288, i + 2, !(i % 2))).join('');
+      s += rc(6, 118, 1360, 11, u('Ga'), 2) + ln('M6 124H1366', 'rgba(10,12,18,.3)', 1.4) + pt('M6 288H1040L1080 254H1366V272H1366V285H1120L1062 326H6Z', u('Rd2')) + ln('M6 289H1040L1080 255H1366', 'rgba(255,255,255,.4)', 1.6);
+      s += [12, 352, 690, 1030].map(x => rc(x - 6, 40, 12, 250, u('Al'), 3) + ln('M' + (x + 3) + ' 46V286', 'rgba(16,20,28,.3)', 1.6)).join('') + rc(1354, 40, 11, 220, u('Al'), 3) + ln('M352 250L420 130M690 250L622 130', '#59626f', 6, ' stroke-linecap="round"') + ln('M12 44H1360', '#9aa4b3', 3.4);
+      return s + mudT([420, 556], 42) + axles([420, 556], 42);
+    },
+    stoka() {
+      const p = 'M5 -8H1365V272H5Z'; let l = '';
+      [[8, 0], [98, 1], [188, 2]].forEach(([y]) => { for (let x = 34; x < 1270; x += 101.5) l += rc(x, y + 6, 86, 15, '#141820', 7) + rc(x, y + 27, 86, 15, '#141820', 7) + ln('M' + (x + 6) + ' ' + (y + 21.6) + 'h74M' + (x + 6) + ' ' + (y + 42.6) + 'h74', 'rgba(255,255,255,.75)', 1.4); });
+      return base({guard: 0}) + pt(p, u('Al')) + ln('M5 82H1365M5 172H1365M5 262H1365', 'rgba(16,20,28,.42)', 1.8) + ln('M5 84H1365M5 174H1365', '#fff', 1.4) + ln('M5 60H1365M5 71H1365M5 150H1365M5 161H1365M5 240H1365M5 251H1365', 'rgba(16,20,28,.16)', 1.2) + l + pt(p, u('Fl')) + rc(5, -10, 1360, 7, u('Al'), 2) + rc(3, -8, 11, 280, u('Ga')) + rc(1355, -8, 10, 280, u('Al')) + pt('M636 296H938V368H644Z', u('Al')) + rc(636, 296, 302, 72, 'none', 3, ' stroke="' + SEAM + '" stroke-width="1.2"') + ln('M736 296V368M838 296V368', SEAM, 1.2) + base2();
+    },
+    staklo() {
+      let s = shadow(10, 1210) + rc(1194, 280, 22, 6, '#59626f', 1) + legs(1056);
+      const p = 'M10 0H1356Q1366 0 1366 10V272H1010V374H470V272H6V8Q6 0 10 0Z';
+      s += pt(p, u('Wh')) + pt(p, u('Fl')) + ln('M470 4V272M1010 4V272M240 4V272', SEAM, 1.3) + ln('M6 24H1366M6 250H470M1010 250H1366', 'rgba(16,20,28,.24)', 1.2) + rc(6, 0, 1360, 7, u('Al'), 2);
+      s += pt('M536 352 676 44H804L944 352Z', '#0f141c') + pt('M556 344 690 56H730L640 344Z', '#8fb4c8', ' opacity=".85"') + pt('M650 344 740 56H790L750 344Z', '#b7d3e0', ' opacity=".8"') + pt('M762 344 798 60 926 344Z', '#8fb4c8', ' opacity=".72"') + ln('M600 330 716 70M676 330 756 70M860 330 806 84', 'rgba(255,255,255,.7)', 2) + rc(500, 344, 480, 10, u('Al'), 2) + ln('M740 44V344', '#d9142a', 5) + ln('M490 364H990', '#d9142a', 3, ' stroke-dasharray="22 14"') + tail(8, 246) + rc(4, 330, 14, 14, u('Al'), 2) + rc(8, 272, 8, 66, '#2b313c');
+      return s + pt('M10 272H470V290H10Z', u('Ch')) + mudT([190, 330]) + axles([190, 330]);
+    },
+    beton() {
+      const a = 540;
+      let s = shadow(a, 1210) + pt('M' + (a + 14) + ' 286H1040L1064 272H1284V285H1122L1078 312H' + (a + 14) + 'Z', u('Ch')) + ln('M' + (a + 14) + ' 287H1040L1064 273H1284', 'rgba(255,255,255,.28)', 1.6) + bumper(a) + guard(920, 1000) + legs(1036);
+      s += pt('M600 286V214L640 176H660L640 286ZM1186 274V196L1212 176H1240L1254 274Z', '#3b424f');
+      const d = 'M592 96 604 48Q606 40 620 40H664Q850 14 1000 30 1128 46 1190 96L1262 150V218L1190 246Q1070 276 900 252 730 226 604 128Z';
+      s += pt(d, u('Ta')) + ln('M752 25Q690 122 726 200M904 24Q846 140 890 250M1062 38Q1010 156 1048 264M1190 96Q1168 170 1190 246', '#d9142a', 13) + ln('M752 25Q690 122 726 200M904 24Q846 140 890 250M1062 38Q1010 156 1048 264M1190 96Q1168 170 1190 246', 'rgba(255,255,255,.28)', 2) + pt(d, u('Fl'));
+      s += rc(1256, 142, 34, 88, '#3b424f', 5) + rc(1262, 150, 22, 72, u('Pl'), 3) + pt('M600 44 562 26 548 42 584 96 604 92Z', u('Ga')) + pt('M584 124 530 246 550 256 612 136Z', u('Al')) + ln('M588 126 536 246', SEAM, 1.4) + rc(1196, 250, 84, 26, u('Al'), 6) + ln('M556 120V286M574 132V286M554 160H576M554 186H576M554 212H576M554 238H576M554 264H576', '#8a94a4', 2.6);
+      return s + mudT(A3) + axles(A3);
+    },
+    tandem() {
+      return '<g transform="translate(120 0)">' + shadow(0, 960) + pt('M0 284H782V306H0Z', u('Ch')) + ln('M0 285H782', 'rgba(255,255,255,.28)', 1.6) + pt('M540 304H620L980 334V348L560 320Z', '#59626f') + ci(988, 342, 10, '#59626f') + ci(988, 342, 5, '#0e1116') + bumper(-4) + rc(824, 330, 10, 50, u('Ga'), 1) + pt('M816 386H842L837 378H821Z', '#59626f') + guard(560, 760) + curtain(0, 782, 2, 284) + mudT([326, 462], 48) + axles([326, 462], 48) + '</g>';
+    },
+    agro() {
+      const p = 'M8 92H716L694 262Q690 288 660 288H64Q34 288 30 262Z';
+      let l = ''; for (let x = 96; x < 660; x += 94) l += rc(x, 102, 13, 182, u('Gr'), 2) + ln('M' + (x + 1) + ' 104V282', 'rgba(255,255,255,.35)', 1.4) + ln('M' + (x + 12.4) + ' 104V282', 'rgba(0,0,0,.35)', 1.4);
+      return '<g transform="translate(190 0)">' + shadow(10, 900) + pt('M20 292H700V314H20Z', u('Ch')) + pt('M640 298H704L900 336V350L660 320Z', '#59626f') + ci(908, 344, 11, '#59626f') + ci(908, 344, 5.5, '#0e1116') + rc(806, 326, 10, 54, u('Ga'), 1) + pt('M798 388H824L819 380H803Z', '#59626f') + ln('M330 300L520 250', '#c4ccd7', 12) + pt(p, u('Gr')) + pt(p, u('Fl')) + l + rc(0, 82, 724, 12, u('Gr'), 3) + ln('M2 83.5H722', 'rgba(255,255,255,.4)', 1.4) + ln('M14 132H710', 'rgba(0,0,0,.25)', 1.6) + tail(12, 296) + mudT([284, 432], 62) + axles([284, 432], 62) + '</g>';
+    },
+    laka(k = 2.26) {
+      return '<g transform="translate(' + (k > 1 ? 150 : 0) + ' ' + R1(400 - 400 * k) + ') scale(' + k + ')">' + '<ellipse cx="230" cy="401" rx="250" ry="6" fill="' + u('Sh') + '"/>' + rc(10, 328, 322, 9, u('Ga'), 1) + pt('M296 334 440 331V338L300 344Z', u('Ga')) + rc(438, 326, 26, 9, '#2b313c', 4) + ci(462, 334, 5, '#59626f') + rc(401, 322, 5, 58, u('Al'), 1) + ci(403.5, 390, 9.5, '#15181e') + ci(403.5, 390, 4, '#9aa4b3') + ln('M396 318H411', '#3b424f', 3) +
+        rc(8, 284, 324, 44, u('Al'), 2) + ln('M8 298H332M8 312H332', 'rgba(16,20,28,.28)', 1.2) + ln('M8 299.4H332M8 313.4H332', '#fff', 1) + [6, 86, 166, 246, 326].map(x => rc(x, 282, 6, 48, u('Ga'), 1)).join('') + pt('M8 284H332V250Q332 236 316 236H26Q8 236 8 252Z', u('Rd2')) + ln('M88 237V283M170 237V283M250 237V283', 'rgba(0,0,0,.3)', 1.2) + ln('M14 280H328', '#e9eef5', 1.6, ' stroke-dasharray="3 9"') + pt('M106 348Q108 316 142 316H208Q242 316 244 348H236Q234 324 206 324H144Q116 324 114 348Z', '#23272f') + W('t', 146, 30) + W('t', 206, 30) + rc(4, 316, 6, 12, '#d9142a', 1) + rc(4, 322, 6, 4, '#ff9d2e', 1) + '</g>';
+    }
+  };
+  const svg = (inner, box, cls = '') => '<svg class="vz-art' + (cls ? ' ' + cls : '') + '" viewBox="' + box + '" aria-hidden="true" focusable="false">' + inner + '</svg>';
+  const TBOX = {kiper: '340 58 1150 356', beton: '340 -4 1150 418', agro: '80 46 1140 368', laka: '110 10 1160 404', tandem: '-20 -12 1290 426', labudica: '-14 120 1400 294', modularna: '-14 120 1400 294'};
+  const TIGHT = {kiper: '516 84 806 330', beton: '516 2 806 412', agro: '180 62 940 352', laka: '142 20 1076 394', tandem: '100 -8 1030 422'};
+  const trailer = (cat, cls, tight) => svg(TR[cat](), (tight && TIGHT[cat]) || TBOX[cat] || '-14 -24 1428 438', cls);
+  const truckSvg = (v, cls) => { const t = truck(v); return svg(t.s, R1(t.a) + ' -8 ' + R1(t.b - t.a) + ' 422', cls); };
+  /* oba vozila zakačena na istom crtežu; ako se u stvarnosti ne kače, stoje jedno pored drugog */
+  const HITCH = {tandem: 1108, agro: 1098, laka: 462};
+  function combo(v, cat) {
+    const t = v && truck(v), one = (w, x) => '<span style="flex:' + Math.round(w) + ' 1 0">' + x + '</span>';
+    if (t && cat) {
+      const drag = HITCH[cat], tr = t.dx !== undefined;
+      if (tr && !drag) { const x0 = cat === 'kiper' || cat === 'beton' ? 516 : -14, x1 = t.b + t.dx + 4; return svg('<g>' + TR[cat]() + '</g><g transform="translate(' + R1(t.dx) + ' 0)">' + t.s + '</g>', x0 + ' -30 ' + R1(x1 - x0) + ' 444'); }
+      if (!tr && drag) { const dx = drag - t.a - 10, x0 = cat === 'laka' ? -10 : cat === 'agro' ? 180 : 100, x1 = t.b + dx + 4; return svg('<g>' + (cat === 'laka' ? TR.laka(1) : TR[cat]()) + '</g><g transform="translate(' + R1(dx) + ' 0)">' + t.s + '</g>', x0 + ' -8 ' + R1(x1 - x0) + ' 422'); }
+    }
+    return (cat ? one(cat === 'kiper' || cat === 'beton' ? 1150 : 1428, trailer(cat)) : '') + (v ? one(t.b - t.a, truckSvg(v)) : '');
+  }
+  document.body.insertAdjacentHTML('afterbegin', '<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">' + DEFS + '</svg>');
+  return {trailer, truck: truckSvg, combo};
+})();
+
 const Vozila = (() => {
   const {VEH, TCATS, SEGS, TRUCK_BRANDS, VS, vehName} = Konfig.catalog;
   const all = t => Object.values(VEH).filter(v => v.type === t);
@@ -5007,68 +5538,7 @@ const Vozila = (() => {
   const slugOf = v => v.brand;
   let F = {q: '', seg: ''}, cur = {kind: 'truck', key: ''};
 
-  /* Bočni crteži u stvarnim merama (1 jedinica = 1 cm): samo vrsta vozila, bez prikaza stvarnih modela */
-  const rc = (x, y, w, h, c, r) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '"' + (r ? ' rx="' + r + '"' : '') + ' class="' + c + '"/>';
-  const pt = (d, c) => '<path d="' + d + '" class="' + c + '"/>';
-  const wheel = (x, r = 52) => '<circle cx="' + x + '" cy="' + (400 - r) + '" r="' + r + '" class="ty"/><circle cx="' + x + '" cy="' + (400 - r) + '" r="' + (r * .56) + '" class="ri"/><circle cx="' + x + '" cy="' + (400 - r) + '" r="' + (r * .2) + '" class="hu"/>';
-  const wheels = (xs, r) => xs.map(x => wheel(x, r)).join('');
-  const ver = (a, b, st, y1, y2) => { let d = ''; for (let x = a; x <= b + .1; x += st) d += 'M' + x.toFixed(1) + ' ' + y1 + 'V' + y2; return pt(d, 'ln'); };
-  const legs = (x = 985) => pt('M' + x + ' 300V384M' + (x - 16) + ' 388h32', 'st') ;
-  const guard = (a, b) => pt('M' + a + ' 326H' + b + 'M' + a + ' 350H' + b, 'st2');
-  const tail = (x = 6) => pt('M' + (x + 12) + ' 300V352M' + (x + 2) + ' 354h24', 'st') + rc(x, 288, 5, 16, 'la');
-  const frame = (a = 20, b = 1300) => pt('M' + a + ' 288H' + b + 'V297H1090L1040 308H' + a + 'Z', 'ch') + pt('M1192 297h26v10h-26z', 'ch');
-  const T3 = [300, 431, 562];
-  const under = (a = 640, b = 940) => guard(a, b) + legs();
-  const boxy = inner => frame() + under() + tail() + inner + wheels(T3);
-  const ART = {
-    kiper: () => '<g transform="translate(-130 0)">' + frame(330, 1300) + guard(790, 950) + legs() +
-      pt('M318 96H1322L1300 250Q1296 286 1262 286H384Q352 286 346 256Z', 'bo') + pt('M334 190H1309M342 236H1303', 'ln') + pt('M312 86H1328V98H312Z', 'tr') + pt('M306 98 338 276', 'st') +
-      rc(1328, 92, 14, 196, 'ch', 3) + rc(1331, 74, 8, 20, 'tr') + rc(330, 292, 5, 14, 'la') + wheels([430, 561, 692]) + '</g>',
-    cerada: () => boxy(rc(5, 4, 1360, 284, 'bo', 3) + ver(66, 1330, 57.5, 22, 262) + pt('M5 20H1365M5 266H1365M1352 4V288M17 4V288', 'ln2') + ver(66, 1330, 57.5, 262, 278)),
-    mega: () => frame(20, 1300) + under() + tail() + rc(5, -16, 1360, 308, 'bo', 3) + ver(66, 1330, 57.5, 2, 268) + pt('M5 0H1365M5 272H1365M1352 -16V292M17 -16V292', 'ln2') + wheels(T3, 46),
-    frigo: () => boxy(rc(1365, 26, 34, 176, 'tr', 5) + pt('M1372 60h20M1372 72h20M1372 84h20M1372 96h20', 'ln') + rc(5, 4, 1360, 284, 'bo', 3) + pt('M5 18H1365M5 262H1365', 'ln2') + pt('M20 4V288', 'ln2') + rc(650, 312, 270, 46, 'ch', 5)),
-    klizni: () => boxy(rc(5, 8, 1360, 286, 'bo', 2) + ver(28, 1350, 22, 26, 272) + pt('M5 24H1365M5 274H1365', 'ln2') + rc(5, -2, 1360, 11, 'tr', 5)),
-    sanducar: () => boxy(rc(5, 4, 1360, 284, 'bo', 3) + ver(141, 1230, 136, 16, 268) + pt('M5 16H1365M5 268H1365M20 4V288', 'ln2')),
-    sticar: () => { let l = ''; [[34, 640], [700, 1322]].forEach(([a, b], k) => { for (let i = 0; i < 6; i++) l += rc(a + (i * 37 + k * 13) % 26, 78 + i * 33, b - a - (i * 53 + k * 29) % 40, 31, 'wo', 15); });
-      return frame(20, 1340) + under() + tail() + l + pt([90, 330, 580, 760, 1010, 1260].map(x => 'M' + x + ' 52V288').join(''), 'st') + pt('M1352 40V288', 'st') + wheels(T3); },
-    skeleton: () => pt('M40 292H1340V303H1090L1040 312H40Z', 'ch') + under() + tail(28) + rc(70, 26, 1219, 260, 'bo', 1) + ver(100, 1262, 27, 44, 268) + pt('M70 40H1289M70 272H1289', 'ln2') + [[70, 26], [1271, 26], [70, 274], [1271, 274]].map(([x, y]) => rc(x, y, 18, 12, 'ch')).join('') + wheels(T3),
-    plato: () => boxy(rc(5, 272, 1360, 16, 'tr') + [0, 1, 2, 3, 4].map(i => rc(8 + i * 269, 206, 262, 66, 'bo', 2) + pt('M' + (8 + i * 269) + ' 228h262M' + (8 + i * 269) + ' 250h262', 'ln')).join('') + rc(1352, 100, 13, 188, 'tr')),
-    coil: () => boxy(rc(5, 270, 1360, 18, 'tr') + [420, 650, 880].map(x => '<circle cx="' + x + '" cy="196" r="78" class="bo"/><circle cx="' + x + '" cy="196" r="64" class="lnc"/><circle cx="' + x + '" cy="196" r="50" class="lnc"/><circle cx="' + x + '" cy="196" r="28" class="ch"/>').join('') + pt([40, 535, 765, 1000, 1180].map(x => 'M' + x + ' 130V270').join(''), 'st') + rc(1352, 60, 13, 228, 'tr')),
-    cisterna: () => frame(20, 1300) + under(870, 950) + tail() + rc(640, 306, 200, 54, 'tr', 4) + pt('M690 306V360M740 306V360M790 306V360', 'ln') +
-      pt('M40 160Q40 58 96 58H1296Q1352 58 1352 160T1296 270H96Q40 270 40 160Z', 'bo') + pt([250, 460, 670, 880, 1090].map(x => 'M' + x + ' 58V270').join(''), 'ln2') + pt('M42 190H1350', 'ln') + [145, 355, 565, 775, 985, 1190].map(x => rc(x - 24, 46, 48, 12, 'ch', 3)).join('') + pt('M90 24H1290M90 24V58M390 24V58M690 24V58M990 24V58M1290 24V58', 'st2') + wheels(T3),
-    silos: () => pt('M20 292H640V304H20Z', 'ch') + pt('M1040 290H1300V300H1040Z', 'ch') + legs(1010) + tail() + pt('M640 344H1176', 'st') +
-      pt('M46 130Q46 34 150 34H1256Q1352 34 1352 130V160L1186 330H1130L968 178 806 330H750L640 214Q622 206 600 206H120Q46 206 46 130Z', 'bo') + pt('M360 34V206M640 34V214M968 34V178', 'ln2') + [220, 500, 800, 1130].map(x => rc(x - 28, 22, 56, 12, 'ch', 3)).join('') + pt('M110 2H1290M110 2V34M500 2V34M900 2V34M1290 2V34', 'st2') + wheels(T3),
-    labudica: () => pt('M14 296H1000L1046 214H1356Q1366 214 1366 224V244H1080L1034 326H14Z', 'bo') + pt('M14 308H1006', 'ln2') + pt([130, 260, 390, 520, 650, 780, 910].map(x => 'M' + x + ' 296v12').join(''), 'ln2') + rc(1190, 244, 26, 10, 'ch') + pt('M6 296 40 168M22 296 54 176M12 262h20M20 228h20M29 198h20', 'st') + pt('M960 326V388M944 390h32', 'st') + rc(8, 312, 6, 12, 'la') + wheels([150, 286, 422], 40),
-    modularna: () => pt('M10 290H1010L1064 206H1356Q1366 206 1366 216V240H1096L1040 324H10Z', 'bo') + pt('M10 306H1016', 'ln2') + pt([214, 418, 622, 826].map(x => 'M' + x + ' 290V324').join(''), 'ln2') + pt('M1040 230 1096 262', 'st') + rc(1190, 240, 26, 10, 'ch') + rc(5, 304, 5, 14, 'la') + wheels([60, 162, 264, 366, 468, 570, 672, 774, 876], 40),
-    autotransporter: () => { const car = (x, y) => '<g transform="translate(' + x + ' ' + y + ')">' + pt('M4 -34Q2 -62 30 -68L78 -76 122 -112Q130 -118 142 -118H226Q240 -118 250 -110L294 -78 318 -70Q330 -66 330 -50V-34Q330 -24 320 -24H14Q4 -24 4 -34Z', 'ca') + pt('M94 -78 130 -107H174V-78ZM184 -107H228L268 -78H184Z', 'gl') + '<circle cx="70" cy="-24" r="24" class="ty"/><circle cx="70" cy="-24" r="12" class="ri"/><circle cx="262" cy="-24" r="24" class="ty"/><circle cx="262" cy="-24" r="12" class="ri"/></g>';
-      return [20, 356, 692, 1028].map(x => car(x, 132)).join('') + [20, 356, 692].map(x => car(x, 304)).join('') + pt('M6 132H1366V143H6Z', 'tr') + pt('M6 304H1040L1080 262H1366V276H1092L1052 322H6Z', 'bo') + pt('M12 60V304M352 60V304M690 60V304M1030 60V304M1360 60V262', 'st2') + rc(1190, 276, 26, 10, 'ch') + legs(1000) + rc(6, 324, 6, 12, 'la') + wheels([420, 540], 40); },
-    stoka: () => boxy(rc(5, -6, 1360, 298, 'bo', 3) + pt('M5 92H1365M5 190H1365M20 -6V292', 'ln2') + [22, 120, 218].map(y => { let d = ''; for (let x = 52; x < 1270; x += 108) d += rc(x, y, 84, 20, 'sl', 10); return d; }).join('')),
-    staklo: () => pt('M8 4H1362Q1366 4 1366 8V272H1010V372H470V286H8Q5 286 5 282V8Q5 4 8 4Z', 'bo') + pt('M470 4V286M1010 4V272', 'ln2') + pt('M560 344 690 60H790L920 344Z', 'gp') + pt('M615 344 727 60M865 344 753 60M740 60V344', 'ln') + pt('M500 350H980', 'st') + rc(1190, 272, 26, 12, 'ch') + pt('M1060 272V386M1044 390h32', 'st') + rc(5, 262, 5, 16, 'la') + wheels([190, 340]),
-    beton: () => '<g transform="translate(-100 0)">' + frame(330, 1300) + guard(790, 950) + legs() + pt('M400 288V150M430 288 470 200M1240 288V190', 'st') + pt('M360 88 372 40 440 34Q640 10 800 26 980 44 1100 96L1236 168V236L1090 262Q900 290 700 250 540 214 372 118Z', 'bo') + pt('M560 21Q500 120 540 206M800 26Q742 140 800 266M1010 58Q958 160 1000 274', 'ln2') + rc(1236, 162, 34, 84, 'ch', 4) + pt('M366 34 330 20 316 34 352 92', 'st') + pt('M352 118 300 236 318 244 372 130Z', 'tr') + rc(330, 292, 5, 14, 'la') + wheels([430, 561, 692]) + '</g>',
-    tandem: () => '<g transform="translate(210 0)">' + pt('M0 290H782V304H0Z', 'ch') + pt('M560 304 960 336', 'st') + pt('M960 326h22v20h-22z', 'ch') + pt('M820 324V388M806 390h28', 'st') + rc(0, 10, 782, 280, 'bo', 3) + ver(56, 750, 57, 28, 262) + pt('M0 26H782M0 266H782M12 10V290M770 10V290', 'ln2') + rc(-5, 292, 5, 14, 'la') + wheels([326, 460], 48) + '</g>',
-    agro: () => '<g transform="translate(250 0)">' + pt('M20 296H700V312H20Z', 'ch') + pt('M690 304 880 330 930 330', 'st') + pt('M838 326V388M822 390h32', 'st') + pt('M8 100H712L690 262Q686 292 654 292H66Q34 292 30 262Z', 'bo') + ver(120, 610, 98, 116, 280) + pt('M12 132H708', 'ln2') + pt('M2 90H718V102H2Z', 'tr') + rc(12, 298, 5, 14, 'la') + wheels([284, 432], 62) + '</g>',
-    laka: () => '<g transform="translate(150 -520) scale(2.3)">' + pt('M10 330H330V340H10Z', 'ch') + pt('M300 336 430 336 452 330', 'st') + '<circle cx="455" cy="327" r="5" class="ch"/>' + pt('M404 336V388', 'st2') + '<circle cx="404" cy="390" r="9" class="ty"/>' + rc(8, 288, 324, 42, 'bo', 2) + pt('M8 302H332M8 316H332M90 288V330M170 288V330M250 288V330', 'ln') + pt('M112 346Q114 320 146 320H206Q238 320 240 346', 'st') + rc(5, 318, 4, 9, 'la') + wheels([146, 206], 27) + '</g>'
-  };
-  /* Tegljači i kamioni, okrenuti udesno; prednji kraj je na x = 1650 */
-  const cab = hi => { const b = hi ? 1424 : 1438, t = hi ? 14 : 96;
-    return pt('M' + b + ' 340V' + (t + 28) + 'Q' + b + ' ' + t + ' ' + (b + 28) + ' ' + t + 'H' + (hi ? 1536 : 1568) + (hi ? 'Q1580 16 1592 52L1628 176' : 'Q1604 97 1612 122L1628 176') + 'Q1644 204 1645 240V352Q1645 366 1631 366H1576Q1574 288 1510 288T1444 362H' + (b + 4) + 'Q' + b + ' 362 ' + b + ' 354Z', 'bo') +
-      pt('M1500 ' + (hi ? 112 : 124) + 'H' + (hi ? 1590 : 1596) + 'L1614 190H1500Z', 'gl') + pt('M' + (hi ? 1599 : 1606) + ' ' + (hi ? 80 : 118) + 'L1628 182 1622 190 ' + (hi ? 1592 : 1600) + ' ' + (hi ? 86 : 122) + 'Z', 'gl') +
-      pt('M1488 ' + (hi ? 100 : 112) + 'V292M1618 196V300M1488 212H1618M' + b + ' 300H1452M1572 312H1645', 'ln2') + rc(1498, 226, 26, 7, 'ch', 3) + rc(1622, 108, 13, 62, 'ch', 5) + rc(1620, 262, 24, 24, 'hl', 4) + pt('M1450 322h30M1450 340h30', 'ln2') + (hi ? pt('M1424 60H1572', 'ln') : ''); };
-  const chas = (a, b = 1470) => pt('M' + a + ' 290H' + b + 'V306H' + a + 'Z', 'ch');
-  const tank = (a, w) => rc(a, 308, w, 52, 'tr', 8) + pt('M' + (a + w / 2) + ' 308V360', 'ln');
-  const mud = x => pt('M' + (x - 62) + ' 330Q' + (x - 54) + ' 284 ' + x + ' 284T' + (x + 62) + ' 330', 'st');
-  const RIG = {
-    r: () => chas(1062) + pt('M1168 276H1250L1238 290H1180Z', 'ch') + tank(1226, 190) + pt('M1396 60 1424 40V290H1396Z', 'tr') + mud(1140) + cab(true) + rc(1058, 292, 5, 13, 'la') + wheels([1140, 1510]),
-    v: () => chas(900) + pt('M1010 276H1100L1088 290H1022Z', 'ch') + rc(1330, 60, 84, 230, 'tr', 4) + pt('M1330 110H1414M1330 160H1414M1330 210H1414', 'ln') + mud(990) + mud(1125) + cab(true) + rc(896, 292, 5, 13, 'la') + wheels([990, 1125, 1355, 1510]),
-    fap: () => chas(800) + rc(806, 196, 616, 94, 'bo', 2) + pt('M806 196V92Q806 76 822 76H1406Q1422 76 1422 92V196Z', 'tr') + pt('M934 76V196M1062 76V196M1190 76V196M1318 76V196', 'ln2') + pt('M806 228H1422M806 258H1422M1019 196V290M1232 196V290', 'ln') + cab(false) + rc(796, 292, 5, 13, 'la') + wheels([930, 1070, 1510], 56),
-    d: () => chas(790) + rc(792, 28, 630, 262, 'bo', 3) + pt('M792 42H1422M792 268H1422M806 28V290', 'ln2') + ver(912, 1400, 104, 42, 268) + tank(1230, 170) + guard(1050, 1200) + cab(false) + rc(788, 292, 5, 13, 'la') + wheels([950, 1510], 48),
-    g: () => chas(700) + pt('M676 120H1416L1404 256Q1400 284 1372 284H740Q712 284 706 260Z', 'bo') + ver(796, 1340, 108, 134, 278) + pt('M680 134H1414', 'ln2') + pt('M1412 122V80H1540V92H1424V122Z', 'tr') + tank(1090, 140) + mud(840) + mud(975) + cab(false) + rc(696, 292, 5, 13, 'la') + wheels([840, 975, 1320, 1510]),
-    k: () => chas(760) + pt('M870 60H1420V288H870Z', 'bo') + pt('M870 60 800 84 726 200V330H800L870 288Z', 'tr') + pt('M740 214H800V330', 'ln2') + ver(960, 1380, 105, 74, 276) + pt('M870 74H1420M870 276H1420', 'ln2') + tank(1210, 180) + cab(false) + rc(722, 300, 5, 16, 'la') + wheels([950, 1085, 1510])
-  };
-  const BOX = {r: '1040 -6 630 420', v: '880 -6 790 420', fap: '780 -6 890 420', d: '770 -6 900 420', g: '660 -6 1010 420', k: '706 -6 964 420'};
-  const svg = (inner, cls, box) => '<svg class="vz-art ' + (cls || '') + '" viewBox="' + (box || '-8 -30 1420 446') + '" aria-hidden="true" focusable="false">' + inner + '</svg>';
-  const rigOf = v => v.seg === 'v' && v.brand === 'fap' ? 'fap' : v.seg;
-  const artOf = v => v.type === 'trailer' ? svg(ART[v.cat]()) : svg(RIG[rigOf(v)](), '', BOX[rigOf(v)]);
+  const artOf = v => v.type === 'trailer' ? Crtez.trailer(v.cat, '', 1) : Crtez.truck(v);
 
   const years = v => (v.from || v.to) ? (v.from || '?') + '–' + (v.to || 'danas') : '';
   const word = s => norm(s).replace(/ı/g, 'i');
@@ -5080,6 +5550,9 @@ const Vozila = (() => {
   const row = (v, full) => '<a class="vz-row" href="#v-' + v.id + '"><span class="vz-t"><b>' + esc(full ? vehName(v) : v.name) + '</b><small>' +
     esc([v.type === 'trailer' ? TC[v.cat].name : SEGS[v.seg], years(v)].filter(Boolean).join(' · ')) + '</small></span>' + (v.electric ? '<span class="vz-tag">Električni</span>' : '') + UI.arrow + '</a>';
   const rows = (l, full) => '<div class="vz-list">' + l.map(v => row(v, full)).join('') + '</div>';
+  const card = v => '<a class="vz-tile vz-card" href="#v-' + v.id + '">' + artOf(v) + '<span><b>' + esc(v.name) + '</b><small>' + esc([SEGS[v.seg], years(v)].filter(Boolean).join(' · ')) + '</small>' + (v.electric ? '<span class="vz-tag">Električni</span>' : '') + '</span></a>';
+  const cards = (title, l) => '<section class="vz-group"><h2>' + esc(title) + ' <span>' + cnt(l.length) + '</span></h2><div class="vz-tiles vz-cards">' + l.map(card).join('') + '</div></section>';
+  const FLAG = {mercedes: 'mb-actros-mp4', man: 'man-tgx-ng', scania: 'sc-s', iveco: 'iv-s-way', ford: 'fo-f-max', volvo: 'vo-fh-2012', daf: 'daf-xgp', renault: 're-t-high', fap: 'fap-1921'};
   const group = (title, l, full) => '<section class="vz-group"><h2>' + esc(title) + ' <span>' + cnt(l.length) + '</span></h2>' + rows(l, full) + '</section>';
 
   function out() {
@@ -5090,13 +5563,13 @@ const Vozila = (() => {
     if (F.q.trim()) l = l.filter(v => hit(v, F.q));
     if (!l.length) return '<div class="empty"><h3>Nema takvog vozila u katalogu</h3><p>Probaj kraće, npr. samo marku, ili javi nam model pa ga dodajemo.</p><button class="btn btn-red" type="button" data-vz-clear>Prikaži sve</button></div>';
     if (!cur.key && !F.seg && !F.q.trim()) {
-      if (tr) return '<div class="vz-brands">' + TRUCK_BRANDS.map(b => { const n = list.filter(v => v.brand === b.id).length; return n ? '<a class="vz-brand" href="#kamioni-' + b.id + '"><b>' + esc(b.name) + '</b><small>' + cnt(n) + '</small></a>' : ''; }).join('') + '</div>';
+      if (tr) return '<div class="vz-brands">' + TRUCK_BRANDS.map(b => { const n = list.filter(v => v.brand === b.id).length; return n ? '<a class="vz-brand" href="#kamioni-' + b.id + '">' + (VEH[FLAG[b.id]] ? artOf(VEH[FLAG[b.id]]) : '') + '<b>' + esc(b.name) + '</b><small>' + cnt(n) + '</small></a>' : ''; }).join('') + '</div>';
       return tiles('h2');
     }
-    if (tr) return TRUCK_BRANDS.map(b => { const g = l.filter(v => v.brand === b.id).sort(byAge); return g.length ? group(b.name, g) : ''; }).join('');
+    if (tr) return TRUCK_BRANDS.map(b => { const g = l.filter(v => v.brand === b.id).sort(byAge); return g.length ? (l.length <= 40 ? cards : group)(b.name, g) : ''; }).join('');
     return TCATS.map(c => { const g = l.filter(v => v.cat === c.id).sort(byName); return g.length ? group(c.name, g, true) : ''; }).join('');
   }
-  const tiles = (h, only) => '<div class="vz-tiles">' + (only ? only.map(id => TC[id]) : TCATS).map(c => '<a class="vz-tile" href="#prikolice-' + c.id + '">' + svg(ART[c.id]()) + '<span><' + h + '>' + esc(c.name) + '</' + h + '><small>' + esc(c.sub) + '</small></span></a>').join('') + '</div>';
+  const tiles = (h, only) => '<div class="vz-tiles">' + (only ? only.map(id => TC[id]) : TCATS).map(c => '<a class="vz-tile" href="#prikolice-' + c.id + '">' + Crtez.trailer(c.id) + '<span><' + h + '>' + esc(c.name) + '</' + h + '><small>' + esc(c.sub) + '</small></span></a>').join('') + '</div>';
 
   function page(r) {
     const m = r.match(/^(kamioni|prikolice)(?:-(.+))?$/), kind = m[1] === 'kamioni' ? 'truck' : 'trailer', key = m[2] || '';
@@ -5110,7 +5583,7 @@ const Vozila = (() => {
     const back = b ? [['Kamioni', 'kamioni'], [b.name]] : c ? [['Prikolice', 'prikolice'], [c.name]] : [[tr ? 'Kamioni' : 'Prikolice']];
     const segs = tr ? [['', 'Svi']].concat(Object.entries(SEGS), [['e', 'Električni']]).filter(([k]) => !k || all('truck').some(v => (!key || v.brand === key) && (k === 'e' ? v.electric : v.seg === k))) : [];
     return '<div class="wrap pd-wrap vz">' + crumbs(back) +
-      '<header class="vz-top"><div><h1 class="h2" tabindex="-1">' + esc(title) + '</h1><p class="sub">' + esc(sub) + '</p></div>' + (c ? svg(ART[c.id](), 'big') : '') + '</header>' +
+      '<header class="vz-top"><div><h1 class="h2" tabindex="-1">' + esc(title) + '</h1><p class="sub">' + esc(sub) + '</p></div>' + (c ? Crtez.trailer(c.id, 'big') : '') + '</header>' +
       '<div class="vz-tools"><div class="vz-seg" role="group" aria-label="Vrsta vozila"><a href="#kamioni"' + (tr ? ' aria-current="page"' : '') + '>Kamioni</a><a href="#prikolice"' + (tr ? '' : ' aria-current="page"') + '>Prikolice</a></div>' +
       '<div class="vz-q">' + UI.search + '<label class="sr-only" for="vzQ">Pretraži vozila</label><input id="vzQ" type="search" autocomplete="off" placeholder="' + (tr ? 'Marka ili model, npr. Actros MP4' : 'Vrsta ili marka, npr. kiper Schmitz') + '" value="' + esc(F.q) + '"></div></div>' +
       (segs.length > 2 ? '<div class="chips vz-chips" role="group" aria-label="Namena">' + segs.map(([k, t]) => '<button type="button" class="chip" data-vz-seg="' + k + '" aria-pressed="' + (F.seg === k) + '">' + esc(t) + '</button>').join('') + '</div>' : '') +
@@ -5126,7 +5599,7 @@ const Vozila = (() => {
     return '<div class="wrap pd-wrap vz">' + crumbs(tr ? [['Kamioni', 'kamioni'], [v.brandName, 'kamioni-' + v.brand], [v.name]] : [['Prikolice', 'prikolice'], [c.name, 'prikolice-' + c.id], [vehName(v)]]) +
       '<div class="vz-hero"><div><h1 class="h2" tabindex="-1">' + esc(vehName(v)) + '</h1><dl class="vz-spec">' + spec.map(([k, t]) => '<div><dt>' + k + '</dt><dd>' + esc(t) + '</dd></div>').join('') + '</dl>' +
       '<div class="cta-row"><button type="button" class="btn btn-red btn-lg" data-vz-open="' + v.id + '">Složi opremu u konfiguratoru</button><button type="button" class="btn btn-ghost btn-lg" data-mv-veh="' + v.id + '">' + (tr ? 'Dodaj i prikolicu' : 'Dodaj i kamion') + '</button></div></div>' +
-      '<figure>' + artOf(v) + '<figcaption>Crtež prikazuje vrstu vozila, ne tačan model.</figcaption></figure></div>' +
+      '<figure>' + artOf(v) + '<figcaption>Crtež je po okvirnim merama vozila. Sitni detalji mogu da odstupaju.</figcaption></figure></div>' +
       '<section class="related"><div class="sec-head"><div><h2 class="h2">Oprema za ' + (tr ? 'ovaj kamion' : 'ovu prikolicu') + '</h2><p class="sub">Pre slanja proveravamo meru, pa u napomenu upiši model i godište.</p></div></div>' + grid(fits.slice(0, 12)) + '</section>' +
       (more.length ? '<section class="vz-group vz-more"><h2>' + (tr ? 'Još modela: ' : 'Još od proizvođača ') + esc(v.brandName) + '</h2>' + rows(more) + '</section>' : '') + '</div>';
   }
@@ -5137,14 +5610,7 @@ const Vozila = (() => {
     title: r => { const m = r.match(/^(kamioni|prikolice)(?:-(.+))?$/); return m[2] ? (m[1] === 'kamioni' ? TRUCK_BRANDS.find(b => b.id === m[2]).name + ' kamioni' : 'Prikolice: ' + TC[m[2]].name) : m[1] === 'kamioni' ? 'Kamioni' : 'Prikolice'; },
     find: q => Object.values(VEH).filter(v => hit(v, q)).sort((a, b) => (a.type === 'truck' ? 0 : 1) - (b.type === 'truck' ? 0 : 1) || byAge(a, b)).slice(0, 5),
     art: artOf,
-    /* tegljač i poluprikolica na istom crtežu; ostale kombinacije jedno pored drugog */
-    combo(t, p) {
-      const tractor = t && rigOf(t) === 'r', semi = p && !['tandem', 'agro', 'laka'].includes(p.cat);
-      if (tractor && semi) { const sh = {kiper: 130, beton: 100, frigo: -12, silos: -90}[p.cat] || 0, x = {kiper: 296, beton: 296, silos: -100}[p.cat] || -14;
-        return svg('<g transform="translate(' + sh + ' 0)">' + ART[p.cat]() + '</g>' + RIG.r().replace(rc(1058, 292, 5, 13, 'la'), ''), '', x + ' -34 ' + (1662 - x) + ' 436'); }
-      const one = (w, x) => '<span style="flex:' + w + ' 1 0">' + x + '</span>';
-      return (p ? one(1420, svg(ART[p.cat]())) : '') + (t ? one(+BOX[rigOf(t)].split(' ')[2], svg(RIG[rigOf(t)](), '', BOX[rigOf(t)])) : '');
-    },
+    combo: (t, p) => Crtez.combo(t, p && p.cat),
     line: v => v.type === 'trailer' ? TC[v.cat].name + ', prikolica' : [SEGS[v.seg], years(v)].filter(Boolean).join(', '),
     click(t) {
       let b;
@@ -5288,7 +5754,7 @@ const Moje = (() => {
     /* ono što je već u prikolici ne ponavljamo kod kamiona */
     const ltShow = lt && lp ? lt.filter(r => !lp.slice(0, N1).some(x => x.p.id === r.p.id)) : lt;
     return '<div class="mv-name"><h2 tabindex="-1" id="mvName">' + [t, p].filter(Boolean).map(v => esc(nameOf(v))).join(' <i>+</i> ') + '</h2><button type="button" class="btn btn-ghost" data-mv-link>' + UI.copy + 'Kopiraj link</button></div>' +
-      '<div class="mv-rig">' + Vozila.combo(t, p) + '</div><p class="mv-cap">Crtež prikazuje vrstu vozila, ne tačan model.</p>' +
+      '<div class="mv-rig">' + Vozila.combo(t, p) + '</div><p class="mv-cap">Crtež je po okvirnim merama vozila. Sitni detalji mogu da odstupaju.</p>' +
       (p && p.cat === 'cisterna' ? '<p class="mv-warn">' + UI.alert + '<span>Ako voziš ADR, svetla, kamere i drugu električnu opremu ugrađuj samo uz ADR odobrenje. Zato ih ovde ne predlažemo za cisternu.</span></p>' : '') +
       '<section class="mv-set"><h3>Prvo uzmi ovo</h3><div>' + l.map(r => '<label class="mv-row' + (off[r.p.id] ? ' off' : '') + '"><input type="checkbox" data-mv-ck="' + r.p.id + '"' + (off[r.p.id] ? '' : ' checked') + '><span class="art t-' + r.p.cat + '">' + ic(r.p.img) + '</span><span><b>' + esc(r.p.name) + '</b><small>' + esc(r.why) + '</small></span><span class="p">' + fmt(r.p.price) + '</span></label>').join('') +
         '</div><div class="mv-sum" id="mvSum" aria-live="polite">' + sumHTML(l) + '</div></section>' +
